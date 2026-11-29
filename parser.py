@@ -6,21 +6,9 @@ import re
 from pathlib import Path
 from typing import Any, Dict, Optional, Tuple
 
-from llm_utils import load_raw_input_from_file
+from .llm_utils import load_raw_input_from_file
 
 SUPPORTED_INPUT_EXTENSIONS = {".xml", ".pdf", ".md", ".markdown", ".txt"}
-
-
-class DocumentText(str):
-    """Plain text with exact caption/Markdown table spans for sentence readers.
-
-    Remains a string so existing WeldMiner consumers receive identical text.
-    """
-
-    def __new__(cls, text: str, table_spans: list[tuple[int, int]]):
-        obj = super().__new__(cls, text)
-        obj.table_spans = table_spans
-        return obj
 
 
 def sanitize_name(value: str) -> str:
@@ -182,7 +170,7 @@ def process_xml_file(xml_path: Path) -> Optional[Tuple[str, str]]:
         caption = re.sub(r"\s+", " ", caption)
         figure_text_parts.append(f"{label} {caption}".strip())
 
-    combined = "\n".join(
+    all_infos = "\n".join(
         [
             title,
             abstract,
@@ -190,25 +178,13 @@ def process_xml_file(xml_path: Path) -> Optional[Tuple[str, str]]:
             "\n".join(tables_text_parts),
             "\n".join(figure_text_parts),
         ]
-    )
-    all_infos = combined.strip()
-
-    # Keep authoritative XML table boundaries alongside the unchanged text.
-    # Captions can span lines or lack a "Table N" label; do not guess them later.
-    table_offset = len("\n".join([title, abstract, "\n".join(body_parts)])) + 1
-    leading_space = len(combined) - len(combined.lstrip())
-    table_spans = []
-    for table_text in tables_text_parts:
-        if table_text:
-            start = table_offset - leading_space
-            table_spans.append((start, start + len(table_text)))
-        table_offset += len(table_text) + 1
+    ).strip()
 
     if not all_infos:
         print(f"No usable XML content: {xml_path.name}")
         return None
 
-    return doi_folder, DocumentText(all_infos, table_spans)
+    return doi_folder, all_infos
 
 
 def process_markdown_file(markdown_path: Path) -> Optional[Tuple[str, str]]:
@@ -226,13 +202,10 @@ def process_markdown_file(markdown_path: Path) -> Optional[Tuple[str, str]]:
     return sanitize_name(markdown_path.stem), str(raw_input)
 
 
-def process_pdf_file(pdf_path: Path, max_pages: Optional[int] = None) -> Optional[Tuple[str, Any]]:
-    """Parse PDF text and tables; PDF input never becomes page images."""
-    from pdf_text import PDFParseError
+def process_pdf_file(pdf_path: Path, max_pages: int = 20) -> Optional[Tuple[str, Any]]:
+    """Parse PDF file into page image input and return document id plus image payload."""
     try:
         raw_input = load_raw_input_from_file(pdf_path, max_pages=max_pages)
-    except PDFParseError:
-        raise
     except Exception as e:
         print(f"Failed to parse PDF {pdf_path.name}: {e}")
         return None
@@ -244,12 +217,12 @@ def process_pdf_file(pdf_path: Path, max_pages: Optional[int] = None) -> Optiona
     return sanitize_name(pdf_path.stem), raw_input
 
 
-def load_document_input(file_path: Path, max_pdf_pages: Optional[int] = None) -> Optional[Tuple[str, Any]]:
+def load_document_input(file_path: Path, max_pdf_pages: int = 20) -> Optional[Tuple[str, Any]]:
     """
     Return (document_id, raw_input) for a file.
     XML -> document_id from DOI.
     Markdown/Text -> document_id from filename and plain text content.
-    PDF -> document_id from filename and parsed text/table content.
+    PDF -> document_id from filename and rendered page input.
     """
     suffix = file_path.suffix.lower()
     if suffix == ".xml":

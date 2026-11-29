@@ -40,33 +40,6 @@ class DatabaseManager:
             )
         """)
 
-        cursor.execute("""
-            CREATE TABLE IF NOT EXISTS papers (
-                id INTEGER PRIMARY KEY AUTOINCREMENT,
-                task_id INTEGER,
-                doi TEXT,
-                title TEXT,
-                abstract_en TEXT,
-                abstract_zh TEXT,
-                keywords TEXT,
-                language TEXT,
-                source_file TEXT,
-                metadata_json TEXT,
-                created_at TEXT,
-                updated_at TEXT,
-                FOREIGN KEY (task_id) REFERENCES extraction_tasks(id)
-            )
-        """)
-        cursor.execute("PRAGMA table_info(papers)")
-        paper_columns = [row[1] for row in cursor.fetchall()]
-        for column in (
-            "task_id", "doi", "title", "abstract_en", "abstract_zh",
-            "keywords", "language", "source_file", "metadata_json",
-            "created_at", "updated_at",
-        ):
-            if column not in paper_columns:
-                cursor.execute(f"ALTER TABLE papers ADD COLUMN {_quote_identifier(column)} TEXT")
-
         # Skeleton: matches SkeletonItemHash
         cursor.execute("""
             CREATE TABLE IF NOT EXISTS skeleton (
@@ -246,14 +219,13 @@ class DatabaseManager:
         conn.commit()
         conn.close()
 
-    def create_task(self, task_name: str, input_file: str, paper_metadata: Optional[Dict[str, Any]] = None) -> int:
+    def create_task(self, task_name: str, input_file: str) -> int:
         """
         Create new extraction task
 
         Args:
             task_name: Task name
             input_file: Input file path
-            paper_metadata: Optional DOI/title/abstract metadata for the paper
 
         Returns:
             Task ID
@@ -270,103 +242,7 @@ class DatabaseManager:
         conn.commit()
         conn.close()
 
-        if paper_metadata:
-            metadata = dict(paper_metadata)
-            metadata.setdefault("title", task_name)
-            metadata.setdefault("source_file", input_file)
-            known_keys = {
-                "doi", "title", "abstract_en", "abstract_zh",
-                "keywords", "language", "source_file", "metadata",
-            }
-            paper_kwargs = {key: metadata.pop(key) for key in list(metadata.keys()) if key in known_keys}
-            extra_metadata = paper_kwargs.pop("metadata", {}) or {}
-            if not isinstance(extra_metadata, dict):
-                extra_metadata = {"metadata": extra_metadata}
-            if metadata:
-                extra_metadata = {**extra_metadata, **metadata}
-            self.upsert_paper(task_id=task_id, metadata=extra_metadata, **paper_kwargs)
-
         return task_id
-
-    def upsert_paper(
-        self,
-        task_id: Optional[int] = None,
-        doi: str = "",
-        title: str = "",
-        abstract_en: str = "",
-        abstract_zh: str = "",
-        keywords: Any = "",
-        language: str = "",
-        source_file: str = "",
-        metadata: Optional[Dict[str, Any]] = None,
-    ) -> int:
-        """Insert or update paper metadata used by cross-paper GraphRAG."""
-        conn = sqlite3.connect(self.db_path)
-        cursor = conn.cursor()
-
-        now = datetime.now().isoformat()
-        doi_norm = str(doi or "").strip()
-        title_norm = str(title or "").strip()
-        source_norm = str(source_file or "").strip()
-        keyword_text = _normalize_db_value(keywords) or ""
-        metadata_json = json.dumps(metadata or {}, ensure_ascii=False)
-
-        existing_id = None
-        if task_id is not None:
-            cursor.execute("SELECT id FROM papers WHERE task_id = ? LIMIT 1", (task_id,))
-            row = cursor.fetchone()
-            existing_id = row[0] if row else None
-        if existing_id is None and doi_norm:
-            cursor.execute("SELECT id FROM papers WHERE doi = ? LIMIT 1", (doi_norm,))
-            row = cursor.fetchone()
-            existing_id = row[0] if row else None
-        if existing_id is None and title_norm:
-            cursor.execute("SELECT id FROM papers WHERE title = ? LIMIT 1", (title_norm,))
-            row = cursor.fetchone()
-            existing_id = row[0] if row else None
-
-        values = (
-            task_id,
-            doi_norm,
-            title_norm,
-            str(abstract_en or "").strip(),
-            str(abstract_zh or "").strip(),
-            keyword_text,
-            str(language or "").strip(),
-            source_norm,
-            metadata_json,
-            now,
-        )
-
-        if existing_id is None:
-            cursor.execute("""
-                INSERT INTO papers (
-                    task_id, doi, title, abstract_en, abstract_zh, keywords,
-                    language, source_file, metadata_json, created_at, updated_at
-                )
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            """, values + (now,))
-            paper_id = cursor.lastrowid
-        else:
-            cursor.execute("""
-                UPDATE papers
-                SET task_id = COALESCE(?, task_id),
-                    doi = COALESCE(NULLIF(?, ''), doi),
-                    title = COALESCE(NULLIF(?, ''), title),
-                    abstract_en = COALESCE(NULLIF(?, ''), abstract_en),
-                    abstract_zh = COALESCE(NULLIF(?, ''), abstract_zh),
-                    keywords = COALESCE(NULLIF(?, ''), keywords),
-                    language = COALESCE(NULLIF(?, ''), language),
-                    source_file = COALESCE(NULLIF(?, ''), source_file),
-                    metadata_json = ?,
-                    updated_at = ?
-                WHERE id = ?
-            """, values + (existing_id,))
-            paper_id = existing_id
-
-        conn.commit()
-        conn.close()
-        return paper_id
 
     def update_task_status(self, task_id: int, status: str, error_message: str = None):
         """Update task status"""

@@ -14,8 +14,6 @@ from __future__ import annotations
 import json
 import logging
 import re
-import threading
-from copy import deepcopy
 from typing import Any, Type
 
 from pydantic import BaseModel, TypeAdapter, ValidationError
@@ -34,75 +32,6 @@ from multimodal_input import (
 
 # Dedicated logger for LLM calls (configured by the caller, e.g. example_usage.py)
 llm_logger = logging.getLogger("llm_calls")
-
-
-class _TokenUsageTracker:
-    """Thread-safe API token accounting for one workflow run."""
-
-    def __init__(self) -> None:
-        self._lock = threading.Lock()
-        self.reset()
-
-    @staticmethod
-    def _empty_bucket() -> dict[str, int]:
-        return {
-            "calls": 0,
-            "input_tokens": 0,
-            "output_tokens": 0,
-            "total_tokens": 0,
-            "usage_unavailable_calls": 0,
-        }
-
-    def reset(self) -> None:
-        with getattr(self, "_lock", threading.Lock()):
-            self._current_document = "unassigned"
-            self._stats = {
-                "total": self._empty_bucket(),
-                "by_model": {},
-                "by_stage": {},
-                "by_document": {},
-            }
-
-    def set_document(self, document_id: str | None) -> None:
-        with self._lock:
-            self._current_document = document_id or "unassigned"
-
-    def record(self, model: str, stage: str, usage: dict[str, int] | None) -> None:
-        with self._lock:
-            document = self._current_document
-            buckets = [
-                self._stats["total"],
-                self._stats["by_model"].setdefault(model, self._empty_bucket()),
-                self._stats["by_stage"].setdefault(stage, self._empty_bucket()),
-                self._stats["by_document"].setdefault(document, self._empty_bucket()),
-            ]
-            for bucket in buckets:
-                bucket["calls"] += 1
-                if usage is None:
-                    bucket["usage_unavailable_calls"] += 1
-                    continue
-                bucket["input_tokens"] += usage["input_tokens"]
-                bucket["output_tokens"] += usage["output_tokens"]
-                bucket["total_tokens"] += usage["total_tokens"]
-
-    def snapshot(self) -> dict[str, Any]:
-        with self._lock:
-            return deepcopy(self._stats)
-
-
-_token_usage_tracker = _TokenUsageTracker()
-
-
-def reset_token_usage_stats() -> None:
-    _token_usage_tracker.reset()
-
-
-def set_token_usage_document(document_id: str | None) -> None:
-    _token_usage_tracker.set_document(document_id)
-
-
-def get_token_usage_stats() -> dict[str, Any]:
-    return _token_usage_tracker.snapshot()
 
 
 def _get_prompt_text_for_log(prompt: PromptInput) -> str:
@@ -219,98 +148,6 @@ def _extract_response_text(response: Any) -> str:
     return str(content)
 
 
-def _stringify_reasoning_value(value: Any) -> str:
-    """Convert a provider-specific reasoning payload to readable log text."""
-    if isinstance(value, str):
-        return value.strip()
-    if isinstance(value, list):
-        parts = [_stringify_reasoning_value(item) for item in value]
-        return "\n".join(part for part in parts if part).strip()
-    if isinstance(value, dict):
-        for key in ("text", "content", "reasoning_content", "reasoning", "thinking"):
-            if key in value:
-                text = _stringify_reasoning_value(value[key])
-                if text:
-                    return text
-    return ""
-
-
-def _extract_reasoning_text(response: Any) -> str:
-    """
-    Extract model-native reasoning when the provider and LangChain adapter expose it.
-
-    Common OpenAI-compatible adapters place this data in
-    ``additional_kwargs.reasoning_content``. Content-block and response-metadata
-    variants are supported as fallbacks.
-    """
-    for container_name in ("additional_kwargs", "response_metadata"):
-        container = getattr(response, container_name, None)
-        if not isinstance(container, dict):
-            continue
-        for key in ("reasoning_content", "reasoning", "thinking", "reasoning_details"):
-            if key in container:
-                text = _stringify_reasoning_value(container[key])
-                if text:
-                    return text
-
-    content = getattr(response, "content", None)
-    if isinstance(content, list):
-        reasoning_parts = []
-        for block in content:
-            if not isinstance(block, dict):
-                continue
-            block_type = str(block.get("type", "")).lower()
-            if block_type in {"reasoning", "thinking", "reasoning_content"}:
-                text = _stringify_reasoning_value(block)
-                if text:
-                    reasoning_parts.append(text)
-        return "\n".join(reasoning_parts).strip()
-
-    return ""
-
-
-def _extract_token_usage(response: Any) -> dict[str, int] | None:
-    """Normalize token usage returned by LangChain/provider adapters."""
-    candidates = []
-    usage_metadata = getattr(response, "usage_metadata", None)
-    if isinstance(usage_metadata, dict):
-        candidates.append(usage_metadata)
-
-    for container_name in ("response_metadata", "additional_kwargs"):
-        container = getattr(response, container_name, None)
-        if not isinstance(container, dict):
-            continue
-        for key in ("token_usage", "usage"):
-            value = container.get(key)
-            if isinstance(value, dict):
-                candidates.append(value)
-
-    for usage in candidates:
-        input_tokens = usage.get("input_tokens", usage.get("prompt_tokens"))
-        output_tokens = usage.get("output_tokens", usage.get("completion_tokens"))
-        total_tokens = usage.get("total_tokens")
-        if input_tokens is None and output_tokens is None and total_tokens is None:
-            continue
-        try:
-            input_value = int(input_tokens or 0)
-            output_value = int(output_tokens or 0)
-            total_value = int(total_tokens if total_tokens is not None else input_value + output_value)
-        except (TypeError, ValueError):
-            continue
-        return {
-            "input_tokens": input_value,
-            "output_tokens": output_value,
-            "total_tokens": total_value,
-        }
-    return None
-
-
-def _normalize_workflow_stage(workflow_stage: str) -> str:
-    """Keep the stage label single-line and reasonably sized for log headers."""
-    stage = re.sub(r"\s+", " ", str(workflow_stage or "unlabeled")).strip()
-    return stage[:200] or "unlabeled"
-
-
 def _detect_message_format(llm: Any) -> str:
     """
     Detect message format required by model provider.
@@ -329,12 +166,7 @@ def _detect_message_format(llm: Any) -> str:
     return "openai"
 
 
-def call_llm(
-    prompt: PromptInput,
-    llm=None,
-    call_id: str = "",
-    workflow_stage: str = "unlabeled",
-) -> str:
+def call_llm(prompt: PromptInput, llm=None, call_id: str = "") -> str:
     """
     Call LLM with a prompt.
     Logs the full prompt (truncated for brevity) and the complete response
@@ -349,13 +181,11 @@ def call_llm(
     prompt_text = _get_prompt_text_for_log(prompt)
     model_name = str(getattr(llm, "model_name", "unknown"))
     call_tag = f"[{call_id}]" if call_id else ""
-    stage = _normalize_workflow_stage(workflow_stage)
 
     # Log prompt (first 3000 chars to keep log size reasonable; full text still in node JSON)
     if llm_logger.isEnabledFor(logging.INFO):
         llm_logger.info(
-            "\n" + "=" * 60
-            + f"\nLLM CALL {call_tag} | Stage: {stage} | Model: {model_name}\n"
+            "\n" + "=" * 60 + f"\nLLM CALL {call_tag} | Model: {model_name}\n"
             + f"PROMPT:\n{prompt_text[:3000]}"
             + ("\n... [truncated]" if len(prompt_text) > 3000 else "")
             + "\n" + "=" * 60
@@ -363,25 +193,12 @@ def call_llm(
 
     response = llm.invoke([message])
     response_text = _extract_response_text(response)
-    reasoning_text = _extract_reasoning_text(response)
-    token_usage = _extract_token_usage(response)
-    _token_usage_tracker.record(model_name, stage, token_usage)
 
     # Log full response
     if llm_logger.isEnabledFor(logging.INFO):
         llm_logger.info(
-            f"\nLLM RESPONSE {call_tag} | Stage: {stage} | Model: {model_name}\n"
-            + "NATIVE REASONING (provider-returned):\n"
-            + (reasoning_text if reasoning_text else "[not returned by provider/adapter]")
-            + "\n\nTOKEN USAGE:\n"
-            + (
-                f"input={token_usage['input_tokens']}, "
-                f"output={token_usage['output_tokens']}, "
-                f"total={token_usage['total_tokens']}"
-                if token_usage
-                else "[not returned by provider/adapter]"
-            )
-            + f"\n\nFINAL RESPONSE:\n{response_text}\n"
+            f"\nLLM RESPONSE {call_tag} | Model: {model_name}\n"
+            + f"{response_text}\n"
             + "=" * 60
         )
 
@@ -428,7 +245,6 @@ def validate_llm_response(
     data_model: Type[BaseModel],
     llm=None,
     n_retry: int = 5,
-    workflow_stage: str = "unlabeled",
 ) -> tuple:
     """
     Call LLM and validate response with retry mechanism.
@@ -441,20 +257,14 @@ def validate_llm_response(
     current_prompt: PromptInput = normalized_prompt
     call_id = str(uuid.uuid4())[:8]
     model_name = str(getattr(llm, "model_name", "unknown")) if llm else "unknown"
-    stage = _normalize_workflow_stage(workflow_stage)
 
     try:
-        response_content = call_llm(
-            current_prompt,
-            llm=llm,
-            call_id=f"{call_id}-init",
-            workflow_stage=stage,
-        )
+        response_content = call_llm(current_prompt, llm=llm, call_id=f"{call_id}-init")
         preview = response_content[:200].replace("\n", " ")
         print(f"[LLM DEBUG] Initial response preview: {preview}")
     except Exception as e:
         llm_logger.warning(
-            f"\nLLM CALL FAILED [{call_id}] | Stage: {stage} | Model: {model_name}\n"
+            f"\nLLM CALL FAILED [{call_id}] | Model: {model_name}\n"
             f"Error: {str(e)}\n"
             + "=" * 60
         )
@@ -468,7 +278,7 @@ def validate_llm_response(
         if validation_error:
             is_empty_response = not response_content.strip()
             llm_logger.warning(
-                f"\nVALIDATION FAILED [{call_id}] | Stage: {stage} | Model: {model_name} | "
+                f"\nVALIDATION FAILED [{call_id}] | Model: {model_name} | "
                 f"Attempt: {attempt + 1}/{n_retry + 1}\n"
                 f"Error: {validation_error}\n"
                 + "=" * 60
@@ -479,7 +289,7 @@ def validate_llm_response(
             else:
                 print(f"  Max retries reached. Last error: {validation_error}")
                 llm_logger.error(
-                    f"\nMAX RETRIES REACHED [{call_id}] | Stage: {stage} | Model: {model_name}\n"
+                    f"\nMAX RETRIES REACHED [{call_id}] | Model: {model_name}\n"
                     f"Final error: {validation_error}\n"
                     + "=" * 60
                 )
@@ -488,7 +298,7 @@ def validate_llm_response(
             if is_empty_response:
                 current_prompt = normalized_prompt
                 llm_logger.warning(
-                    f"\nEMPTY LLM RESPONSE [{call_id}] | Stage: {stage} | Model: {model_name}\n"
+                    f"\nEMPTY LLM RESPONSE [{call_id}] | Model: {model_name}\n"
                     "Retrying with the original prompt instead of a structure-fix prompt.\n"
                     + "=" * 60
                 )
@@ -506,14 +316,11 @@ def validate_llm_response(
                 }
             try:
                 response_content = call_llm(
-                    current_prompt,
-                    llm=llm,
-                    call_id=f"{call_id}-retry-{attempt + 1}",
-                    workflow_stage=stage,
+                    current_prompt, llm=llm, call_id=f"{call_id}-retry-{attempt + 1}"
                 )
             except Exception as e:
                 llm_logger.error(
-                    f"\nLLM RETRY CALL FAILED [{call_id}] | Stage: {stage} | Model: {model_name} | "
+                    f"\nLLM RETRY CALL FAILED [{call_id}] | Model: {model_name} | "
                     f"Retry: {attempt + 1}\n"
                     f"Error: {str(e)}\n"
                     + "=" * 60
@@ -523,7 +330,7 @@ def validate_llm_response(
 
         # Success
         llm_logger.info(
-            f"\nVALIDATION PASSED [{call_id}] | Stage: {stage} | Model: {model_name} | "
+            f"\nVALIDATION PASSED [{call_id}] | Model: {model_name} | "
             f"Attempts: {attempt + 1}/{n_retry + 1}\n"
             + "=" * 60
         )
@@ -543,9 +350,6 @@ __all__ = [
     "load_raw_input_from_file",
     "parse_json_response",
     "pdf_to_base64_images",
-    "get_token_usage_stats",
-    "reset_token_usage_stats",
-    "set_token_usage_document",
     "_is_chinese",
     "validate_llm_response",
     "validate_with_model",
