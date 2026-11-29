@@ -1,127 +1,100 @@
-"""
-Data Mining Agent Framework
-Main entry file
-"""
+from typing import Any, Dict, List, Optional
+from .skeleton_extraction import get_prompt as get_skeleton_prompt_en
+from .material_dimension import get_prompt as get_material_dimension_prompt_en
+from .sample_fact import get_prompt as get_sample_fact_prompt_en
 
-from typing import List, Optional, Union
-from .layered_models import (
-    ExtractionWorkflowState,
-    DeepNestedResultItem,
-)
-from .layered_workflow import create_layered_workflow
-from .llm_utils import load_raw_input_from_file
-from langchain_community.chat_models.tongyi import ChatTongyi
+# English skeleton check/correction
+from .skeleton_check import get_skeleton_check_prompt as _get_skeleton_check_prompt_en
+from .skeleton_check import get_skeleton_correction_prompt as _get_skeleton_correction_prompt_en
 
-
-class DataMiningAgent:
-    """
-    Data Mining Agent
-
-    Usage:
-    agent = DataMiningAgent()
-    result = agent.run("raw text content")
-    """
-
-    def __init__(self, llm=None):
-        """
-        Initialize agent
-
-        Args:
-            llm: Optional LLM instance (for actual extraction)
-        """
-        self.llm = llm
-        self.graph = create_layered_workflow(llm=llm)
-
-    def run(self, text: Union[str, List[str]]) -> ExtractionWorkflowState:
-        """
-        Run agent to extract data
-
-        Args:
-            text: Raw text, or a list of base64-encoded page images
-
-        Returns:
-            ExtractionWorkflowState: Complete extraction result state
-        """
-        # Initialize state
-        initial_state = ExtractionWorkflowState(raw_text=text)
-
-        # Run graph
-        result_dict = self.graph.invoke(initial_state)
-
-        # Convert dict to ExtractionWorkflowState object
-        final_state = ExtractionWorkflowState(**result_dict)
-
-        return final_state
-
-    def run_file(self, file_path: str) -> ExtractionWorkflowState:
-        """
-        Run agent from a local file path.
-
-        Text files are loaded as plain text.
-        PDF files are converted to base64-encoded page images.
-        """
-        return self.run(load_raw_input_from_file(file_path))
-
-    def get_final_result(self, state: ExtractionWorkflowState) -> Optional[list]:
-        """Get final extraction result"""
-        return state.final_result
+# Chinese prompts
+from .骨架提取 import get_prompt as get_skeleton_prompt_zh
+from .材料实体数据提取 import get_prompt as get_material_dimension_prompt_zh
+from .样品性能提取 import get_prompt as get_sample_fact_prompt_zh
+from .骨架检查 import get_skeleton_check_prompt as _get_skeleton_check_prompt_zh
+from .骨架检查 import get_skeleton_correction_prompt as _get_skeleton_correction_prompt_zh
 
 
-def run_demo():
-    """Run demo"""
-    print("=" * 60)
-    print("Data Mining Agent Demo")
-    print("=" * 60)
-
-    # Sample welding data
-    sample_text = """
-    Welding Procedure Qualification Report
-
-    Base Material Grade: Q345R
-    Filler Material Grade: ER50-6, H08MnA
-    Welding Method: SMAW
-
-    Sample 1: Base material thickness 20mm, using ER50-6 filler, welding current 120A, room temperature test
-    - Base material tensile strength: 490MPa
-    - Base material yield strength: 345MPa
-    - Filler material tensile strength: 500MPa
-
-    Sample 2: Base material thickness 30mm, using H08MnA filler, welding current 150A, low temperature test
-    - Base material tensile strength: 510MPa
-    - Base material yield strength: 360MPa
-    - Filler material tensile strength: 520MPa
-    """
-
-    # Create agent (without LLM, using mock data)
-    agent = DataMiningAgent()
-
-    # Run extraction
-    result = agent.run(sample_text)
-
-    # Output result
-    print("\n" + "=" * 60)
-    print("Extraction Result")
-    print("=" * 60)
-
-    # Final result
-    if result.final_result:
-        print(f"\n[Final Result]")
-        print(f"Total samples: {len(result.final_result)}")
-
-        for i, item in enumerate(result.final_result):
-            print(f"\n  Sample {i+1}:")
-            print(f"    - Base Material: {item.base_material}")
-            print(f"    - Welding Method: {item.welding_method}")
-            print(f"    - Filler Material: {item.filler_material}")
-            print(f"    - Tensile Strength: {item.tensile_strength}")
-            print(f"    - Yield Strength: {item.yield_strength}")
-
-    # Completion status
-    print(f"\n[Status]")
-    print(f"Extraction Completed: {result.extraction_completed}")
-    if result.error_message:
-        print(f"Error Message: {result.error_message}")
+def get_skeleton_prompt(raw_text: str | None = None, lang: str = "en", sample_user_goal: Any = None, sample_direct_goal: Any = None):
+    """Get skeleton extraction prompt in specified language."""
+    if lang.lower() == "zh":
+        return get_skeleton_prompt_zh(raw_text, sample_user_goal=sample_user_goal, sample_direct_goal=sample_direct_goal)
+    return get_skeleton_prompt_en(raw_text, sample_user_goal=sample_user_goal, sample_direct_goal=sample_direct_goal)
 
 
-if __name__ == "__main__":
-    run_demo()
+def get_material_dimension_prompt(
+    grade: str,
+    material_type: str,
+    differentiation_factors: str,
+    raw_text: str | None = None,
+    lang: str = "en",
+    material_user_goal: Any = None,
+    material_direct_goal: Any = None,
+):
+    """Get material dimension extraction prompt in specified language."""
+    if lang.lower() == "zh":
+        return get_material_dimension_prompt_zh(grade, material_type, differentiation_factors, raw_text, material_user_goal=material_user_goal, material_direct_goal=material_direct_goal)
+    return get_material_dimension_prompt_en(grade, material_type, differentiation_factors, raw_text, material_user_goal=material_user_goal, material_direct_goal=material_direct_goal)
+
+
+def get_sample_fact_prompt(
+    base: str,
+    filler_json: str,
+    welding_method: str,
+    factors: str,
+    raw_text: str | None = None,
+    lang: str = "en",
+    sample_user_goal: Any = None,
+    sample_direct_goal: Any = None,
+):
+    """Get sample fact extraction prompt in specified language."""
+    if lang.lower() == "zh":
+        return get_sample_fact_prompt_zh(base, filler_json, welding_method, factors, raw_text, sample_user_goal=sample_user_goal, sample_direct_goal=sample_direct_goal)
+    return get_sample_fact_prompt_en(base, filler_json, welding_method, factors, raw_text, sample_user_goal=sample_user_goal, sample_direct_goal=sample_direct_goal)
+
+
+def get_skeleton_check_prompt(
+    skeleton_json: str,
+    source_text: Optional[str] = None,
+    diff_factors_example: str = "",
+    skeleton_cot: str = "",
+    lang: str = "en",
+    sample_user_goal: Any = None,
+    sample_direct_goal: Any = None,
+) -> str:
+    """Get skeleton check prompt in specified language."""
+    if lang.lower() == "zh":
+        return _get_skeleton_check_prompt_zh(
+            skeleton_json, source_text, skeleton_cot, diff_factors_example, sample_user_goal=sample_user_goal, sample_direct_goal=sample_direct_goal
+        )
+    return _get_skeleton_check_prompt_en(
+        skeleton_json, source_text, diff_factors_example, skeleton_cot, lang, sample_user_goal=sample_user_goal, sample_direct_goal=sample_direct_goal
+    )
+
+
+def get_skeleton_correction_prompt(
+    source_text: Optional[str] = None,
+    false_items_data: Optional[List[Dict[str, Any]]] = None,
+    problem_desc: str = "",
+    skeleton_json: str = "",
+    skeleton_cot: str = "",
+    inspection_data: Optional[Dict[str, Any]] = None,
+    lang: str = "en",
+) -> str:
+    """Get skeleton correction prompt in specified language."""
+    if lang.lower() == "zh":
+        return _get_skeleton_correction_prompt_zh(
+            skeleton_json, skeleton_cot, source_text, inspection_data or {}, "", lang
+        )
+    return _get_skeleton_correction_prompt_en(
+        skeleton_json, skeleton_cot, source_text, inspection_data or {}, lang
+    )
+
+
+__all__ = [
+    "get_skeleton_prompt",
+    "get_material_dimension_prompt",
+    "get_skeleton_check_prompt",
+    "get_skeleton_correction_prompt",
+    "get_sample_fact_prompt",
+]
