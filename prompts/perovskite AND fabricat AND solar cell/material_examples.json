@@ -1,0 +1,273 @@
+[
+  {
+    "material_name": "CMTA-treated FA0.875MA0.075Cs0.05PbI3",
+    "material_type": "absorber_material",
+    "material_state": "CMTA-modified absorber film; CMTA precursor-additive concentration 2 mg/mL (not final film composition)",
+    "processing_method": "CMTA precursor incorporation and absorber film formation",
+    "processing_params": [
+      {
+        "Perovskite precursor modification": {
+          "materials": [
+            {
+              "name": "FA0.875MA0.075Cs0.05PbI3 precursor",
+              "role": "absorber_material",
+              "state": "Before CMTA addition"
+            },
+            {
+              "name": "CMTA",
+              "state": "Precursor additive; 2 mg/ml"
+            }
+          ],
+          "modifier": "CMTA",
+          "concentration": "2 mg/ml"
+        }
+      },
+      {
+        "Perovskite film formation": {
+          "materials": [
+            {
+              "name": "CMTA-treated FA0.875MA0.075Cs0.05PbI3",
+              "role": "absorber_material",
+              "state": "Modified precursor before film formation"
+            },
+            {
+              "name": "CMTA-treated FA0.875MA0.075Cs0.05PbI3",
+              "state": "Output: absorber film; SEM grain-size measurement",
+              "role": "absorber_material",
+              "specification": "average grain size 852.9 nm"
+            }
+          ],
+          "atmosphere": "air"
+        }
+      }
+    ]
+  },
+  {
+    "material_name": "polyvinyl acetate (PVAC)",
+    "material_type": "interface_modifier",
+    "material_state": "Applied surface/interface modifier on CsPbBr3, from 0.6 mg/mL formulation",
+    "processing_method": "PVAC surface/interface treatment",
+    "processing_params": [
+      {
+        "CsPbBr3 surface modification": {
+          "materials": [
+            {
+              "name": "CsPbBr3",
+              "role": "absorber_material",
+              "state": "Unmodified film before PVAC surface treatment; SEM measurement",
+              "specification": "grain size approximately 0.1–0.5 μm; not modified-film grain size or layer thickness"
+            },
+            {
+              "name": "polyvinyl acetate (PVAC)",
+              "role": "interface_modifier",
+              "state": "0.6 mg mL−1 modifier formulation"
+            }
+          ],
+          "modifier": "PVAC",
+          "concentration": "0.6 mg mL−1"
+        }
+      }
+    ]
+  },
+  {
+    "material_name": "CP-modified perovskite",
+    "material_type": "absorber_material",
+    "material_state": "Absorber film formed from precursor containing pre-synthesized RbPb2Br5 crystalline powder (CP); reported precursor addition 2% molar ratio",
+    "processing_method": "CP precursor incorporation and absorber film formation",
+    "processing_params": [
+      {
+        "Perovskite precursor modification": {
+          "materials": [
+            {
+              "name": "perovskite precursor",
+              "role": "absorber_material",
+              "state": "Before CP addition"
+            },
+            {
+              "name": "RbPb2Br5 crystalline powder (CP)",
+              "state": "Pre-synthesized additive; reported 2% molar ratio"
+            },
+            {
+              "name": "CP-modified perovskite",
+              "state": "Output: precursor after CP addition; DLS colloidal-size measurement",
+              "role": "absorber_material",
+              "specification": "average colloidal size 1470 nm"
+            }
+          ],
+          "additive": "Pre-synthesized RbPb2Br5 crystalline powder (CP)",
+          "amount": "Reported 2% molar ratio; denominator not specified"
+        }
+      },
+      {
+        "Film formation": {
+          "materials": [
+            {
+              "name": "CP-modified perovskite",
+              "role": "absorber_material",
+              "state": "Precursor containing CP"
+            },
+            {
+              "name": "CP-modified perovskite",
+              "state": "Output: absorber film after crystallization; SEM grain-size measurement",
+              "role": "absorber_material",
+              "specification": "average grain size 1.15 μm"
+            }
+          ],
+          "operation": "Antisolvent-assisted drying and crystallization",
+          "phase transition": "Room-temperature phase transition"
+        }
+      }
+    ]
+  },
+  {
+    "material_name": "Perovskite",
+    "material_type": "absorber_material",
+    "material_state": "Converted absorber film after organic-halide spraying and annealing at 170 °C for 20 min in air",
+    "processing_method": "Vapor transport deposition, organic-halide conversion and annealing",
+    "processing_params": [
+      {
+        "Inorganic precursor vapor transport deposition": {
+          "materials": [
+            {
+              "name": "FTO/SnO2",
+              "state": "SnO2-coated FTO substrate"
+            },
+            {
+              "name": "CsI",
+              "state": "Output: vapor-deposited precursor layer",
+              "specification": "40 nm thick"
+            },
+            {
+              "name": "PbI2",
+              "state": "Output: vapor-deposited low-porosity precursor layer",
+              "specification": "400 nm thick"
+            }
+          ],
+          "substrate pretreatment": "UVO for 10 min",
+          "CsI thickness": "40 nm",
+          "PbI2 thickness": "400 nm",
+          "template": "Low-porosity PbI2"
+        }
+      },
+      {
+        "FAI/FABr solution preparation": {
+          "materials": [
+            {
+              "name": "formamidinium iodide (FAI)"
+            },
+            {
+              "name": "formamidinium bromide (FABr)"
+            },
+            {
+              "name": "isopropanol (IPA)",
+              "state": "Solvent"
+            }
+          ],
+          "solutes": "Formamidinium iodide (FAI) and formamidinium bromide (FABr)",
+          "molar ratio": "FAI:FABr = 1:1",
+          "reported solution concentration": "0.12 M",
+          "solvent": "Isopropanol (IPA)"
+        }
+      },
+      {
+        "Organic-halide spray conversion": {
+          "materials": [
+            {
+              "name": "CsI/PbI2 on SnO2-coated FTO",
+              "state": "Deposited precursor film before spray conversion",
+              "specification": "1.25 × 2 cm2"
+            },
+            {
+              "name": "FAI/FABr solution",
+              "state": "0.12 M in IPA; 1:1 molar ratio"
+            }
+          ],
+          "input": "FAI/FABr solution in IPA",
+          "relative humidity": "30%",
+          "nozzle distance": "2.5–3.5 cm adjustable range",
+          "path spacing": "3 mm",
+          "scan speed": "3 mm/s",
+          "liquid flow": "0.3 mL/min",
+          "N2 carrier pressure": "1.6 psi",
+          "spray cycles": "1",
+          "spray coverage": "4.6 × 4.6 cm2 for a 1.25 × 2 cm2 film"
+        }
+      },
+      {
+        "Perovskite annealing": {
+          "materials": [
+            {
+              "name": "Perovskite",
+              "role": "absorber_material",
+              "state": "Film after organic-halide spray conversion"
+            }
+          ],
+          "temperature": "170 °C",
+          "duration": "20 min",
+          "atmosphere": "Air, 30%–40% RH"
+        }
+      }
+    ]
+  },
+  {
+    "material_name": "copper phthalocyanine (CuPc)",
+    "material_type": "charge_transport_material",
+    "material_state": "Evaporated 25-nm film on the Spiro-OMeTAD interlayer (TE-S/C)",
+    "processing_method": "Vacuum thermal evaporation on Spiro-OMeTAD",
+    "processing_params": [
+      {
+        "Second HTL evaporation": {
+          "materials": [
+            {
+              "name": "Spiro-OMeTAD",
+              "role": "charge_transport_material",
+              "state": "Previously evaporated interlayer",
+              "specification": "10 nm thick"
+            },
+            {
+              "name": "copper phthalocyanine (CuPc)",
+              "role": "charge_transport_material",
+              "state": "Output: dopant-free evaporated layer on Spiro-OMeTAD",
+              "specification": "25 nm thick"
+            }
+          ],
+          "material": "CuPc",
+          "method": "Vacuum thermal evaporation",
+          "thickness": "25 nm",
+          "doping": "Dopant-free"
+        }
+      }
+    ]
+  },
+  {
+    "material_name": "potassium bromodifluoroacetate (KBDFA)",
+    "material_type": "interface_modifier",
+    "material_state": "Spray-applied interfacial modifier on CsPbBr3, from 5 mg/mL solution",
+    "processing_method": "Ultrasonic spray treatment and annealing",
+    "processing_params": [
+      {
+        "KBDFA surface modification": {
+          "materials": [
+            {
+              "name": "CsPbBr3",
+              "role": "absorber_material",
+              "state": "Annealed film before surface modification"
+            },
+            {
+              "name": "potassium bromodifluoroacetate (KBDFA)",
+              "role": "interface_modifier",
+              "state": "5 mg/mL spray formulation"
+            }
+          ],
+          "method": "Ultrasonic spray coating",
+          "solution concentration": "5 mg/mL",
+          "nozzle path spacing": "10 mm",
+          "scan speed": "10 mm/s",
+          "liquid flow": "0.38 mL/min",
+          "spray cycles": "Kept consistent across samples; count not specified",
+          "post-treatment": "90 °C for 15 min in air at approximately 40% RH"
+        }
+      }
+    ]
+  }
+]

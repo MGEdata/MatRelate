@@ -1,0 +1,983 @@
+[
+  {
+    "processing_params": [
+      {
+        "LFSB target: Vacuum milling": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4"
+            },
+            {
+              "name": "LiFeBO3"
+            }
+          ],
+          "inputs": "Li2FeSiO4 and LiFeBO3",
+          "molar ratio": "Li2FeSiO4:LiFeBO3 = 95:5",
+          "rotation speed": "200 rpm",
+          "duration": "5 h"
+        }
+      },
+      {
+        "LFSB target: Hot-press sintering": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4/LiFeBO3 mixture",
+              "state": "After vacuum milling; 95:5 molar ratio"
+            }
+          ],
+          "temperature": "600 °C",
+          "pressure": "400 bar",
+          "duration": "20 min",
+          "atmosphere": "Ar"
+        }
+      },
+      {
+        "LFSP target: Vacuum milling": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4"
+            },
+            {
+              "name": "LiFePO4"
+            }
+          ],
+          "inputs": "Li2FeSiO4 and LiFePO4",
+          "molar ratio": "Li2FeSiO4:LiFePO4 = 95:5",
+          "rotation speed": "200 rpm",
+          "duration": "5 h"
+        }
+      },
+      {
+        "LFSP target: Hot-press sintering": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4/LiFePO4 mixture",
+              "state": "After vacuum milling; 95:5 molar ratio"
+            }
+          ],
+          "temperature": "600 °C",
+          "pressure": "400 bar",
+          "duration": "20 min",
+          "atmosphere": "Ar"
+        }
+      },
+      {
+        "LFSB-layer RF magnetron sputtering": {
+          "materials": [
+            {
+              "name": "0.95Li2FeSiO4·0.05LiFeBO3",
+              "state": "Hot-pressed sputtering target"
+            }
+          ],
+          "target": "0.95Li2FeSiO4·0.05LiFeBO3",
+          "duration": "3 h",
+          "power": "120 W",
+          "chamber pressure": "2.0 Pa",
+          "atmosphere": "Ar",
+          "gas flow rate": "40 sccm"
+        }
+      },
+      {
+        "LFSP-layer RF magnetron sputtering": {
+          "materials": [
+            {
+              "name": "0.95Li2FeSiO4·0.05LiFePO4",
+              "state": "Hot-pressed sputtering target"
+            },
+            {
+              "name": "LFSB layer",
+              "state": "Previously sputtered layer"
+            }
+          ],
+          "target": "0.95Li2FeSiO4·0.05LiFePO4",
+          "duration": "3 h",
+          "power": "120 W",
+          "chamber pressure": "2.0 Pa",
+          "atmosphere": "Ar",
+          "gas flow rate": "40 sccm"
+        }
+      },
+      {
+        "Rapid thermal annealing": {
+          "materials": [
+            {
+              "name": "PN@LFS",
+              "role": "cathode_material",
+              "state": "As-deposited LFSB/LFSP layers before rapid thermal annealing"
+            }
+          ],
+          "temperature": "850 °C",
+          "duration": "300 s",
+          "atmosphere": "Ar"
+        }
+      },
+      {
+        "Electrolyte preparation": {
+          "materials": [
+            {
+              "name": "LiPF6",
+              "state": "Electrolyte salt"
+            },
+            {
+              "name": "EC",
+              "state": "Solvent"
+            },
+            {
+              "name": "DEC",
+              "state": "Solvent"
+            }
+          ],
+          "salt": "LiPF6",
+          "concentration": "1 M",
+          "solvents": "EC/DEC",
+          "solvent volume ratio": "1:1"
+        }
+      },
+      {
+        "Li-metal half-cell assembly": {
+          "materials": [
+            {
+              "name": "PN@LFS",
+              "role": "cathode_material",
+              "state": "After rapid thermal annealing"
+            },
+            {
+              "name": "Lithium",
+              "role": "anode_material",
+              "state": "High-purity sheet"
+            },
+            {
+              "name": "1 M LiPF6 in EC/DEC (1:1 v/v)",
+              "role": "electrolyte",
+              "state": "Prepared electrolyte solution"
+            }
+          ],
+          "cell format": "CR2032",
+          "cathode": "PN@LFS",
+          "anode": "High-purity lithium sheet",
+          "electrolyte": "1 M LiPF6 in EC/DEC (1:1 v/v)"
+        }
+      }
+    ],
+    "test_method": "Galvanostatic charge-discharge",
+    "test_target": "PN@LFS bilayer thin-film cathode in a Li-metal half-cell, initial cycle",
+    "performance_result_source": "Section 3.3; Fig. 6e–f",
+    "specific_capacity_name": "initial-cycle gravimetric discharge capacity",
+    "specific_capacity_value": "305.4",
+    "specific_capacity_unit": "mAh g−1",
+    "charge_specific_capacity_name": "initial-cycle gravimetric charge capacity",
+    "charge_specific_capacity_value": "322.7",
+    "charge_specific_capacity_unit": "mAh g−1",
+    "c_rate_name": "Charge/discharge rate",
+    "c_rate_value": "0.1",
+    "c_rate_unit": "C",
+    "cycle_number_name": "Cycle stage",
+    "cycle_number_value": "initial",
+    "cycle_number_unit": "cycle"
+  },
+  {
+    "processing_params": [
+      {
+        "Solution A preparation": {
+          "materials": [
+            {
+              "name": "sodium acetate"
+            },
+            {
+              "name": "distilled water",
+              "state": "Solvent"
+            }
+          ],
+          "solute": "sodium acetate",
+          "solvent": "distilled water",
+          "solvent volume": "30 mL",
+          "temperature": "ambient temperature"
+        }
+      },
+      {
+        "Solution B preparation": {
+          "materials": [
+            {
+              "name": "iron nitrate nonahydrate"
+            },
+            {
+              "name": "manganese chloride"
+            },
+            {
+              "name": "distilled water",
+              "state": "Solvent"
+            }
+          ],
+          "solutes": "iron nitrate nonahydrate and manganese chloride",
+          "solvent": "distilled water",
+          "solvent volume": "30 mL"
+        }
+      },
+      {
+        "Mixing": {
+          "materials": [
+            {
+              "name": "sodium acetate solution",
+              "state": "Solution A"
+            },
+            {
+              "name": "iron nitrate/manganese chloride solution",
+              "state": "Solution B"
+            }
+          ],
+          "operation": "Quickly mix the two solutions under stirring",
+          "stirring duration": "24 h"
+        }
+      },
+      {
+        "Washing and collection": {
+          "materials": [
+            {
+              "name": "FeMn cluster precursor",
+              "state": "After mixing and stirring"
+            },
+            {
+              "name": "water",
+              "state": "Washing medium"
+            },
+            {
+              "name": "ethanol",
+              "state": "Washing medium"
+            }
+          ],
+          "washing media": "water and ethanol",
+          "collection method": "filtration"
+        }
+      },
+      {
+        "Electrospinning solution preparation": {
+          "materials": [
+            {
+              "name": "FeMn cluster precursor",
+              "state": "Collected after washing"
+            },
+            {
+              "name": "polyvinyl pyrrolidone (PVP)"
+            },
+            {
+              "name": "polytetrafluoroethylene (PTFE)"
+            },
+            {
+              "name": "distilled water"
+            }
+          ],
+          "components": "FeMn cluster precursor, polyvinyl pyrrolidone (PVP), polytetra fluoroethylene (PTFE) and distilled water"
+        }
+      },
+      {
+        "Electrospinning": {
+          "materials": [
+            {
+              "name": "FeMn cluster precursor/PVP/PTFE solution",
+              "state": "Prepared electrospinning solution"
+            }
+          ],
+          "applied voltage": "18–21 kV",
+          "collection": "Film peeled off from the collector"
+        }
+      },
+      {
+        "Stabilization": {
+          "materials": [
+            {
+              "name": "FeMn-containing precursor fibers",
+              "state": "As-electrospun film"
+            }
+          ],
+          "temperature": "230 °C",
+          "atmosphere": "air"
+        }
+      },
+      {
+        "Carbonization": {
+          "materials": [
+            {
+              "name": "FeMn-containing precursor fibers",
+              "state": "After stabilization at 230 °C"
+            }
+          ],
+          "temperature": "800 °C",
+          "atmosphere": "N2"
+        }
+      },
+      {
+        "Acid etching": {
+          "materials": [
+            {
+              "name": "FeMn-containing carbon fibers",
+              "state": "After carbonization at 800 °C"
+            },
+            {
+              "name": "HCl",
+              "state": "1 mol L−1 aqueous etchant"
+            }
+          ],
+          "etchant": "HCl aqueous solution",
+          "concentration": "1 mol L−1"
+        }
+      },
+      {
+        "Final annealing": {
+          "materials": [
+            {
+              "name": "FeMn-containing carbon fibers",
+              "state": "After HCl etching"
+            },
+            {
+              "name": "def-FeMn/CNF",
+              "role": "cathode_material",
+              "state": "Output: fibers after final annealing at 900 °C",
+              "specification": "Fibers (SEM): diameter approximately 0.3 μm; length several micrometers; internal pores (TEM): 30–100 nm; pore shell thickness 3–10 nm"
+            }
+          ],
+          "temperature": "900 °C",
+          "atmosphere": "mixed N2 and NH3"
+        }
+      },
+      {
+        "Aqueous Zn-air cell assembly": {
+          "materials": [
+            {
+              "name": "def-FeMn/CNF",
+              "role": "cathode_material",
+              "state": "After final annealing at 900 °C",
+              "specification": "diameter approximately 0.3 μm; length several micrometers"
+            },
+            {
+              "name": "Zn",
+              "role": "anode_material",
+              "state": "Foil"
+            },
+            {
+              "name": "aqueous alkaline solution",
+              "role": "electrolyte"
+            }
+          ],
+          "cathode": "def-FeMn/CNF",
+          "anode": "Zn foil",
+          "electrolyte": "aqueous alkaline solution"
+        }
+      }
+    ],
+    "test_method": "Galvanostatic discharge",
+    "test_target": "Aqueous rechargeable Zn-air battery with def-FeMn/CNF cathode",
+    "performance_result_source": "Section 3.5; Fig. 7d",
+    "specific_capacity_name": "specific capacity",
+    "specific_capacity_value": "805",
+    "specific_capacity_unit": "mAh gZn−1",
+    "current_density_name": "Applied areal discharge current density",
+    "current_density_value": "10",
+    "current_density_unit": "mA cm−2"
+  },
+  {
+    "processing_params": [
+      {
+        "Solution A preparation": {
+          "materials": [
+            {
+              "name": "Zn(NO3)2·6H2O"
+            },
+            {
+              "name": "cetyltrimethylammonium bromide (CTAB)"
+            },
+            {
+              "name": "methanol",
+              "state": "Solvent",
+              "specification": "amount: 125 mL"
+            }
+          ],
+          "Zn(NO3)2·6H2O": "8.4 mmol",
+          "cetyltrimethylammonium bromide (CTAB)": "0.3 mmol",
+          "methanol": "125 mL"
+        }
+      },
+      {
+        "Solution B preparation": {
+          "materials": [
+            {
+              "name": "2-methylimidazole"
+            },
+            {
+              "name": "methanol",
+              "state": "Solvent",
+              "specification": "amount: 125 mL"
+            }
+          ],
+          "2-methylimidazole": "40 mmol",
+          "methanol": "125 mL"
+        }
+      },
+      {
+        "ZIF-8 precursor synthesis": {
+          "materials": [
+            {
+              "name": "Zn(NO3)2·6H2O/CTAB in methanol",
+              "state": "Solution A"
+            },
+            {
+              "name": "2-methylimidazole in methanol",
+              "state": "Solution B; added dropwise to A"
+            }
+          ],
+          "addition order": "Solution B added dropwise into solution A",
+          "mixing": "vigorous stirring",
+          "stirring duration": "24 h"
+        }
+      },
+      {
+        "Precursor recovery": {
+          "materials": [
+            {
+              "name": "ZIF-8",
+              "state": "Precursor in reaction mixture"
+            },
+            {
+              "name": "methanol",
+              "state": "Washing medium"
+            }
+          ],
+          "collection method": "centrifugation",
+          "washing medium": "methanol",
+          "drying method": "vacuum drying"
+        }
+      },
+      {
+        "Pyrolysis": {
+          "materials": [
+            {
+              "name": "ZIF-8",
+              "state": "Recovered and vacuum-dried precursor"
+            },
+            {
+              "name": "ZDC–900",
+              "state": "Output: host after pyrolysis at 900 °C; measured pore sizes",
+              "specification": "micropores centered at 0.5 and 1.2 nm; mesopores at 2.2 nm"
+            }
+          ],
+          "temperature": "900 °C",
+          "heating rate": "2 °C min−1",
+          "holding time": "3 h",
+          "atmosphere": "N2"
+        }
+      },
+      {
+        "Sulfur melt infusion": {
+          "materials": [
+            {
+              "name": "Sulfur",
+              "state": "Powder"
+            },
+            {
+              "name": "ZDC–900",
+              "state": "Host after pyrolysis at 900 °C"
+            }
+          ],
+          "inputs": "Sulfur powder and ZDC–900",
+          "mass ratio": "sulfur:ZDC–900 = 7:3",
+          "temperature": "155 °C",
+          "duration": "12 h",
+          "atmosphere": "Ar",
+          "equipment": "tube furnace"
+        }
+      },
+      {
+        "Slurry preparation": {
+          "materials": [
+            {
+              "name": "S@ZDC–900",
+              "role": "cathode_material",
+              "state": "After sulfur melt infusion"
+            },
+            {
+              "name": "carbon nanotubes (CNTs)"
+            },
+            {
+              "name": "polytetrafluoroethylene (PTFE)"
+            }
+          ],
+          "components": "S@ZDC–900, carbon nanotubes (CNTs), polytetrafluoroethylene (PTFE)",
+          "mass ratio": "S@ZDC–900:CNTs:PTFE = 7:2:1"
+        }
+      },
+      {
+        "Coating": {
+          "materials": [
+            {
+              "name": "S@ZDC–900/CNT/PTFE slurry",
+              "state": "Prepared at 7:2:1 mass ratio"
+            },
+            {
+              "name": "Ti",
+              "state": "Mesh current collector"
+            }
+          ],
+          "current collector": "Ti mesh"
+        }
+      },
+      {
+        "Vacuum drying": {
+          "materials": [
+            {
+              "name": "S@ZDC–900 electrode",
+              "role": "cathode_material",
+              "state": "Slurry coated on Ti mesh"
+            }
+          ],
+          "temperature": "80 °C",
+          "duration": "12 h"
+        }
+      },
+      {
+        "Disk punching": {
+          "materials": [
+            {
+              "name": "S@ZDC–900 electrode",
+              "role": "cathode_material",
+              "state": "After vacuum drying at 80 °C for 12 h"
+            },
+            {
+              "name": "S@ZDC–900 electrode",
+              "state": "Output: punched disk",
+              "role": "cathode_material",
+              "specification": "diameter 12 mm"
+            }
+          ],
+          "diameter": "12 mm"
+        }
+      },
+      {
+        "Cu–S cell assembly": {
+          "materials": [
+            {
+              "name": "S@ZDC–900 electrode",
+              "role": "cathode_material",
+              "state": "Punched disk",
+              "specification": "diameter 12 mm"
+            },
+            {
+              "name": "Cu",
+              "role": "anode_material",
+              "state": "Counter-electrode foil"
+            },
+            {
+              "name": "glass fiber membrane",
+              "role": "separator_or_interlayer"
+            },
+            {
+              "name": "CuSO4 aqueous solution",
+              "role": "electrolyte",
+              "state": "0.5 M"
+            }
+          ],
+          "cell format": "CR2032",
+          "counter electrode": "Cu foil",
+          "separator": "glass fiber membrane",
+          "electrolyte": "0.5 M CuSO4 aqueous solution",
+          "electrolyte volume": "160 μL"
+        }
+      }
+    ],
+    "test_method": "Galvanostatic charge-discharge cycling",
+    "test_target": "S@ZDC–900 sulfur cathode in the Cu–S two-electrode cell, after 200 cycles",
+    "performance_result_source": "Section 2; Fig. 2a–c; Section 4.2.1.2",
+    "specific_capacity_name": "reversible capacity after 200 cycles",
+    "specific_capacity_value": "2012",
+    "specific_capacity_unit": "mAh g−1",
+    "discharge_voltage_plateau_name": "discharge voltage plateau at the 200th cycle",
+    "discharge_voltage_plateau_value": "0.167",
+    "discharge_voltage_plateau_unit": "V",
+    "voltage_hysteresis_name": "voltage hysteresis (difference between charge and discharge plateaus)",
+    "voltage_hysteresis_value": "61",
+    "voltage_hysteresis_unit": "mV",
+    "coulombic_efficiency_name": "Coulombic efficiency after 200 cycles",
+    "coulombic_efficiency_value": "97.61",
+    "coulombic_efficiency_unit": "%",
+    "current_density_name": "Applied mass-normalized cycling current density",
+    "current_density_value": "0.5",
+    "current_density_unit": "A g−1",
+    "cycle_number_name": "Cycle index of the reported capacity",
+    "cycle_number_value": "200",
+    "cycle_number_unit": "cycle"
+  },
+  {
+    "processing_params": [
+      {
+        "Solution A preparation": {
+          "materials": [
+            {
+              "name": "K3Fe(CN)6·3H2O",
+              "specification": "amount: 0.383 g"
+            },
+            {
+              "name": "PVP (K30)",
+              "specification": "amount: 3.0 g"
+            },
+            {
+              "name": "deionized water",
+              "state": "Solvent",
+              "specification": "amount: 50 mL"
+            }
+          ]
+        }
+      },
+      {
+        "Solution B preparation": {
+          "materials": [
+            {
+              "name": "MnCl2·4H2O",
+              "specification": "amount: 0.297 g"
+            },
+            {
+              "name": "deionized water",
+              "state": "Solvent",
+              "specification": "amount: 50 mL"
+            }
+          ]
+        }
+      },
+      {
+        "Complexation and precipitation": {
+          "materials": [
+            {
+              "name": "Solution A"
+            },
+            {
+              "name": "Solution B"
+            }
+          ],
+          "operation": "Transfer B into A under magnetic stirring",
+          "stirring duration": "10 min",
+          "aging": "overnight at room temperature"
+        }
+      },
+      {
+        "Washing and drying": {
+          "materials": [
+            {
+              "name": "FeMn-P precipitate",
+              "state": "After aging"
+            },
+            {
+              "name": "deionized water",
+              "state": "Washing medium"
+            },
+            {
+              "name": "absolute ethanol",
+              "state": "Washing medium"
+            },
+            {
+              "name": "FeMn PBA (FeMn-P NDs)",
+              "state": "Output: after vacuum drying at 60 °C"
+            }
+          ],
+          "collection": "centrifugation",
+          "drying": "vacuum drying at 60 °C"
+        }
+      },
+      {
+        "Phosphorization": {
+          "materials": [
+            {
+              "name": "NaH2PO2",
+              "state": "Phosphorus source, placed upstream"
+            },
+            {
+              "name": "FeMn-P NDs",
+              "state": "Precursor, placed downstream"
+            },
+            {
+              "name": "FMP NDs",
+              "role": "cathode_material",
+              "state": "Output: after phosphorization"
+            }
+          ],
+          "mass ratio": "NaH2PO2:FeMn-P = 20:1",
+          "temperature": "300 °C",
+          "duration": "2 h",
+          "atmosphere": "argon",
+          "equipment": "tubular furnace"
+        }
+      },
+      {
+        "Electrolyte preparation": {
+          "materials": [
+            {
+              "name": "AlCl3"
+            },
+            {
+              "name": "[EMIm]Cl"
+            },
+            {
+              "name": "AlCl3/[EMIm]Cl",
+              "role": "electrolyte",
+              "state": "Output: 1.3:1 molar ratio"
+            }
+          ],
+          "molar ratio": "AlCl3:[EMIm]Cl = 1.3:1",
+          "duration": "12 h",
+          "conditions": "Continuous argon flow and intervening agitation"
+        }
+      },
+      {
+        "Cathode slurry preparation": {
+          "materials": [
+            {
+              "name": "FMP NDs",
+              "role": "cathode_material"
+            },
+            {
+              "name": "acetylene black"
+            },
+            {
+              "name": "PVDF"
+            },
+            {
+              "name": "NMP",
+              "state": "Solvent"
+            }
+          ],
+          "mass ratio": "FMP:acetylene black:PVDF = 7:2:1",
+          "dry mixing": "15 min",
+          "slurry mixing": "10 h"
+        }
+      },
+      {
+        "Coating and curing": {
+          "materials": [
+            {
+              "name": "FMP slurry",
+              "state": "After 10 h mixing"
+            },
+            {
+              "name": "Mo foil",
+              "state": "Pre-treated current collector"
+            }
+          ],
+          "coating method": "controlled-thickness doctor blade technique",
+          "curing": "vacuum-oven curing"
+        }
+      },
+      {
+        "Pouch cell assembly": {
+          "materials": [
+            {
+              "name": "FMP cathode",
+              "role": "cathode_material",
+              "state": "After vacuum-oven curing"
+            },
+            {
+              "name": "Al",
+              "role": "anode_material",
+              "state": "Aluminum anode"
+            },
+            {
+              "name": "AlCl3/[EMIm]Cl",
+              "role": "electrolyte",
+              "state": "1.3:1 molar ratio"
+            }
+          ],
+          "cell format": "pouch cell"
+        }
+      }
+    ],
+    "test_method": "Galvanostatic charge-discharge",
+    "performance_result_source": "Section 3 Results and discussion; Fig. 4e",
+    "test_target": "FMP cathode in the assembled pouch cell, initial stage of the cycling test",
+    "specific_capacity_name": "specific capacity, initial stage of the cycling test",
+    "specific_capacity_value": "255",
+    "specific_capacity_unit": "mAh/g"
+  },
+  {
+    "processing_params": [
+      {
+        "Solution A preparation": {
+          "materials": [
+            {
+              "name": "K3Fe(CN)6·3H2O",
+              "specification": "amount: 0.383 g"
+            },
+            {
+              "name": "PVP (K30)",
+              "specification": "amount: 3.0 g"
+            },
+            {
+              "name": "deionized water",
+              "state": "Solvent",
+              "specification": "amount: 50 mL"
+            }
+          ]
+        }
+      },
+      {
+        "Solution B preparation": {
+          "materials": [
+            {
+              "name": "MnCl2·4H2O",
+              "specification": "amount: 0.297 g"
+            },
+            {
+              "name": "deionized water",
+              "state": "Solvent",
+              "specification": "amount: 50 mL"
+            }
+          ]
+        }
+      },
+      {
+        "Complexation and precipitation": {
+          "materials": [
+            {
+              "name": "Solution A"
+            },
+            {
+              "name": "Solution B"
+            }
+          ],
+          "operation": "Transfer B into A under magnetic stirring",
+          "stirring duration": "10 min",
+          "aging": "overnight at room temperature"
+        }
+      },
+      {
+        "Washing and drying": {
+          "materials": [
+            {
+              "name": "FeMn-P precipitate",
+              "state": "After aging"
+            },
+            {
+              "name": "deionized water",
+              "state": "Washing medium"
+            },
+            {
+              "name": "absolute ethanol",
+              "state": "Washing medium"
+            },
+            {
+              "name": "FeMn PBA (FeMn-P NDs)",
+              "state": "Output: after vacuum drying at 60 °C"
+            }
+          ],
+          "collection": "centrifugation",
+          "drying": "vacuum drying at 60 °C"
+        }
+      },
+      {
+        "Phosphorization": {
+          "materials": [
+            {
+              "name": "NaH2PO2",
+              "state": "Phosphorus source, placed upstream"
+            },
+            {
+              "name": "FeMn-P NDs",
+              "state": "Precursor, placed downstream"
+            },
+            {
+              "name": "FMP NDs",
+              "role": "cathode_material",
+              "state": "Output: after phosphorization"
+            }
+          ],
+          "mass ratio": "NaH2PO2:FeMn-P = 20:1",
+          "temperature": "300 °C",
+          "duration": "2 h",
+          "atmosphere": "argon",
+          "equipment": "tubular furnace"
+        }
+      },
+      {
+        "Electrolyte preparation": {
+          "materials": [
+            {
+              "name": "AlCl3"
+            },
+            {
+              "name": "[EMIm]Cl"
+            },
+            {
+              "name": "AlCl3/[EMIm]Cl",
+              "role": "electrolyte",
+              "state": "Output: 1.3:1 molar ratio"
+            }
+          ],
+          "molar ratio": "AlCl3:[EMIm]Cl = 1.3:1",
+          "duration": "12 h",
+          "conditions": "Continuous argon flow and intervening agitation"
+        }
+      },
+      {
+        "Cathode slurry preparation": {
+          "materials": [
+            {
+              "name": "FMP NDs",
+              "role": "cathode_material"
+            },
+            {
+              "name": "acetylene black"
+            },
+            {
+              "name": "PVDF"
+            },
+            {
+              "name": "NMP",
+              "state": "Solvent"
+            }
+          ],
+          "mass ratio": "FMP:acetylene black:PVDF = 7:2:1",
+          "dry mixing": "15 min",
+          "slurry mixing": "10 h"
+        }
+      },
+      {
+        "Coating and curing": {
+          "materials": [
+            {
+              "name": "FMP slurry",
+              "state": "After 10 h mixing"
+            },
+            {
+              "name": "Mo foil",
+              "state": "Pre-treated current collector"
+            }
+          ],
+          "coating method": "controlled-thickness doctor blade technique",
+          "curing": "vacuum-oven curing"
+        }
+      },
+      {
+        "Pouch cell assembly": {
+          "materials": [
+            {
+              "name": "FMP cathode",
+              "role": "cathode_material",
+              "state": "After vacuum-oven curing"
+            },
+            {
+              "name": "Al",
+              "role": "anode_material",
+              "state": "Aluminum anode"
+            },
+            {
+              "name": "AlCl3/[EMIm]Cl",
+              "role": "electrolyte",
+              "state": "1.3:1 molar ratio"
+            }
+          ],
+          "cell format": "pouch cell"
+        }
+      }
+    ],
+    "test_method": "Galvanostatic charge-discharge",
+    "performance_result_source": "Section 3 Results and discussion; Fig. 4e",
+    "test_target": "FMP cathode in the assembled pouch cell, after 200 cycles",
+    "specific_capacity_name": "specific capacity, after 200 cycles",
+    "specific_capacity_value": "148",
+    "specific_capacity_unit": "mAh/g"
+  }
+]

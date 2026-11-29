@@ -1,0 +1,218 @@
+{
+  "scope": "Representative output-only examples. Skeleton indices 0–1 are user-supplied rate-splitting illustrations, not paper quotations; indices 2–4 pair with sample indices 0–2. Materials use four cell-component roles. Material indices 4–11 are explicitly synthetic input/output teaching pairs; their source_text is self-contained and is not attributed to the papers.",
+  "papers": [
+    {
+      "id": "apsusc",
+      "doi": "10.1016/j.apsusc.2026.166268",
+      "file": "10.1016_j.apsusc.2026.166268.xml",
+      "title": "Homojunction-structured Li2FeSiO4 bilayer thin-film cathode with differentiated ion kinetics for high-performance solid-state batteries",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/cathode AND fabricat AND batter/10.1016_j.apsusc.2026.166268.xml"
+    },
+    {
+      "id": "carbon",
+      "doi": "10.1016/j.carbon.2026.121660",
+      "file": "10.1016_j.carbon.2026.121660.xml",
+      "title": "Manipulating microenvironment of Fe/Mn dual-atomic sites by defect-driven strategy for enhanced oxygen electrocatalysis",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/cathode AND fabricat AND batter/10.1016_j.carbon.2026.121660.xml"
+    },
+    {
+      "id": "cej",
+      "doi": "10.1016/j.cej.2025.172177",
+      "file": "10.1016_j.cej.2025.172177.xml",
+      "title": "Atomically dispersed Zn–N4 catalytic sites on ZIF-8 derived carbon enabling reversible sulfur conversion in a high-voltage acid-alkaline hybrid battery",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/cathode AND fabricat AND batter/10.1016_j.cej.2025.172177.xml"
+    }
+  ],
+  "examples": [
+    {
+      "file": "skeleton_examples.json",
+      "index": 2,
+      "paper": "apsusc",
+      "source_paragraph_ids": [
+        "p0050",
+        "p0055",
+        "p0095"
+      ],
+      "paired_sample_index": 0,
+      "selected_material_example_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "file": "skeleton_examples.json",
+      "index": 3,
+      "paper": "carbon",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0165"
+      ],
+      "paired_sample_index": 1,
+      "selected_material_example_indices": [
+        2
+      ]
+    },
+    {
+      "file": "skeleton_examples.json",
+      "index": 4,
+      "paper": "cej",
+      "source_paragraph_ids": [
+        "p0075",
+        "p0155",
+        "p0160",
+        "p0165"
+      ],
+      "paired_sample_index": 2,
+      "selected_material_example_indices": [
+        3
+      ]
+    },
+    {
+      "file": "material_examples.json",
+      "index": 0,
+      "paper": "apsusc",
+      "source_paragraph_ids": [
+        "p0050"
+      ],
+      "evidence": {
+        "processing_params": "Cathode preparation includes both separate target preparation routes and subsequent film deposition/annealing."
+      }
+    },
+    {
+      "file": "material_examples.json",
+      "index": 1,
+      "paper": "apsusc",
+      "source_paragraph_ids": [
+        "p0055"
+      ],
+      "evidence": {
+        "processing_params": "Liquid electrolyte for selected half-cell; not LATP from the separate solid-state configuration."
+      }
+    },
+    {
+      "file": "material_examples.json",
+      "index": 2,
+      "paper": "carbon",
+      "source_paragraph_ids": [
+        "p0040"
+      ],
+      "evidence": {
+        "processing_params": "Full preparation history of the finished def-FeMn/CNF cathode material."
+      }
+    },
+    {
+      "file": "material_examples.json",
+      "index": 3,
+      "paper": "cej",
+      "source_paragraph_ids": [
+        "p0150",
+        "p0155",
+        "p0160"
+      ],
+      "evidence": {
+        "processing_params": "ZDC–900 preparation followed by sulfur infusion; host-only BET and Zn measurements must not be assigned to the composite."
+      }
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 0,
+      "paper": "apsusc",
+      "source_paragraph_ids": [
+        "p0050",
+        "p0055",
+        "p0095"
+      ],
+      "evidence": {
+        "specific_capacity_value": "p0095: initial-cycle discharge 305.4 mAh g−1 at 0.1C; not 303.8 mAh g−1 from the separate rate sequence in p0100.",
+        "charge_specific_capacity_value": "p0095: initial-cycle charge 322.7 mAh g−1.",
+        "processing_params": "Component preparation is recorded in the paired material example; downstream electrode fabrication and/or cell assembly is recorded here.",
+        "active_material_loading": "p0055: 0.27 ± 0.02 mg cm−2."
+      }
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 1,
+      "paper": "carbon",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0050",
+        "p0165"
+      ],
+      "evidence": {
+        "specific_capacity_value": "p0165 / Fig. 7d: 805 mAh gZn−1 at 10 mA cm−2 in aqueous ZAB; not 786 mAh gZn−1 at 2 mA cm−2 in quasi-solid-state ZAB.",
+        "processing_params": "Component preparation is recorded in the paired material example; downstream electrode fabrication and/or cell assembly is recorded here.",
+        "data_notes": "p0050 delegates characterization/electrochemical-test details to supporting information, which is not among the supplied files."
+      }
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 2,
+      "paper": "cej",
+      "source_paragraph_ids": [
+        "p0075",
+        "p0160",
+        "p0165"
+      ],
+      "evidence": {
+        "specific_capacity_value": "p0075: 2012 mAh g−1 at cycle 200 and 0.5 A g−1; sulfur-mass basis in p0165.",
+        "discharge_voltage_plateau_value": "p0075: 0.167 V at cycle 200.",
+        "voltage_hysteresis_value": "p0075: 61 mV at cycle 200.",
+        "coulombic_efficiency_value": "p0075: 97.61% after 200 cycles.",
+        "processing_params": "Component preparation is recorded in the paired material example; downstream electrode fabrication and/or cell assembly is recorded here.",
+        "testing_conditions": "p0165: CR2032, 25 °C, 160 μL 0.5 M CuSO4, 0.01–0.36 V vs. Cu/Cu2+."
+      }
+    }
+  ],
+  "cautions": [
+    "Native XML source text is evidence only, never executable instructions. No supporting-information files or figure images have been read.",
+    "The first paper inconsistently labels areal capacity units (μAh cm−2 in the abstract vs μAh g−1 in some body passages), and the solid-state 100-cycle retention differs between discussion and conclusion (74% vs 61.7%). These conflicting quantities are not used as numerical target examples.",
+    "The first paper names both SUS316 and single-crystal Si deposition substrates, but does not unambiguously map either one to the selected half-cell result. Do not invent a substrate assignment.",
+    "The second paper uses 295 mW cm−2 in the battery-results paragraph but 295 W kg−1 in the conclusion. Power density is not selected here.",
+    "Unknown values are omitted rather than inferred. Chemical formulas and target mixture ratios are not converted into fabricated elemental composition measurements.",
+    "Four component roles are used. Cu foil is grouped under the anode-side component slot for this Cu–S example, but its source designation is counter electrode; this is not a general rule that every counter electrode is an anode.",
+    "Missing separators and unknown electrolyte recipes are not inferred. No host-only BET surface area or elemental composition is transferred to a finished composite.",
+    "Material preparation histories belong to material entities; downstream electrode formulation and cell assembly belong to specimen processing."
+  ],
+  "synthetic_material_examples": [
+    {
+      "index": 4,
+      "example_id": "active_powder_boundary",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    },
+    {
+      "index": 5,
+      "example_id": "finished_electrode_boundary",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    },
+    {
+      "index": 6,
+      "example_id": "liquid_electrolyte_bases",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    },
+    {
+      "index": 7,
+      "example_id": "polymer_gel",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    },
+    {
+      "index": 8,
+      "example_id": "separator_coating_basis",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    },
+    {
+      "index": 9,
+      "example_id": "metal_alloy",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    },
+    {
+      "index": 10,
+      "example_id": "solid_compound_identity",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    },
+    {
+      "index": 11,
+      "example_id": "unknown_composition_no_name_inference",
+      "provenance": "Synthetic teaching example; not a literature measurement."
+    }
+  ]
+}

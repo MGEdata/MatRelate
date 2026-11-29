@@ -1,0 +1,156 @@
+[
+  {
+    "root_pass": {
+      "polarity": "DCEP",
+      "current /A": "80~100",
+      "voltage /V": "21~26",
+      "travel_speed /(cm·min-1)": "6~8",
+      "heat_input /(kJ·cm-1)": "16.2~20.1"
+    },
+    "hot_pass": {
+      "polarity": "DCEP",
+      "current /A": "80~100",
+      "voltage /V": "21~26",
+      "travel_speed /(cm·min-1)": "6~8",
+      "heat_input /(kJ·cm-1)": "16.2~20.1"
+    },
+    "fill_pass": {
+      "polarity": "DCEP",
+      "current /A": "170~230",
+      "voltage /V": "20~27",
+      "travel_speed /(cm·min-1)": "15~20",
+      "heat_input /(kJ·cm-1)": "13.7~18.5"
+    },
+    "cap_pass": {
+      "polarity": "DCEP",
+      "current /A": "170~230",
+      "voltage /V": "20~27",
+      "travel_speed /(cm·min-1)": "12~16",
+      "heat_input /(kJ·cm-1)": "17.1~23.1"
+    }
+  },
+  {
+    "pre-weld conditions": {
+      "groove type": "single-sided 30° V-groove",
+      "number of layers": "6",
+      "number of passes": "9",
+      "preheat temperature /°C": "105~110",
+      "interpass temperature (peak) /°C": "105~132",
+      "ambient temperature /°C": "20"
+    }
+  },
+  {
+    "pass 1": {
+      "current /A": "132~137",
+      "voltage /V": "12.6~14.7"
+    }
+  },
+  {
+    "pass 2": {
+      "current /A": "106",
+      "voltage /V": "20.0"
+    }
+  },
+  {
+    "passes 3-6": {
+      "current /A": "118",
+      "voltage /V": "22.1"
+    }
+  },
+  {
+    "pre-weld conditions": {
+      "groove type": "X-groove",
+      "groove angle /°": "45",
+      "number of passes": "2",
+      "annealing temperature /°C": "560–575"
+    }
+  },
+  {
+    "Submerged Arc Welding": {
+      "voltage /V": "28–30",
+      "current /A": "430~530",
+      "heat_input /(kJ·cm-1)": "35",
+      "welding_speed /(cm·min-1)": "33"
+    }
+  },
+  {
+    "rotation_rate_rpm": "100",
+    "traverse_speed_mm_per_min": "100",
+    "tool_tilt_angle_deg": "3",
+    "axial_load_kN": "41.2",
+    "peak_temperature_C": "632"
+  },
+  {
+    "Pre-weld Preparation": {
+      "Groove Type": "V-groove",
+      "Preparation Method": "Machining",
+      "Cleaning Requirement": "Both sides of the groove, within 20 mm, free of oil, rust, oxide scale, and other contaminants",
+      "Assembly Method": "Manual assembly, tack welding for fixation",
+      "Preheating Method": "Flame heating"
+    },
+    "Root Pass": {
+      "Polarity": "DCEP",
+      "Welding Current /A": "150~160",
+      "Arc Voltage /V": "9~11",
+      "Gas Flow Rate /(L·min⁻¹)": "9~11",
+      "Average Travel Speed /(cm·min⁻¹)": "5.5",
+      "Heat Input /(kJ·mm⁻¹)": "1.47~1.75",
+      "Preheat/Interpass Temperature /°C": "100~110",
+      "Thickness Control": "2.5~3.5 mm"
+    },
+    "Filler Pass": {
+      "Polarity": "DCEN",
+      "Welding Current /A": "100~110",
+      "Arc Voltage /V": "20~24",
+      "Average Travel Speed /(cm·min⁻¹)": "11.2",
+      "Heat Input /(kJ·mm⁻¹)": "1.07~1.42",
+      "Preheat/Interpass Temperature /°C": "120~130"
+    },
+    "Cap Pass": {
+      "Polarity": "DCEN",
+      "Welding Current /A": "90~100",
+      "Arc Voltage /V": "18~22",
+      "Average Travel Speed /(cm·min⁻¹)": "6.7",
+      "Heat Input /(kJ·mm⁻¹)": "1.45~1.97",
+      "Preheat/Interpass Temperature /°C": "140~160"
+    },
+    "Post-weld Heat Treatment": {
+      "Heating Method": "Electric heating tape",
+      "Heating Process (300~630°C)": "Heating rate ≤ 130 °C/h",
+      "Holding": "630 °C, hold for 1 h",
+      "Cooling Process (630~300°C)": "Cooling rate ≤ 110 °C/h",
+      "Final Cooling": "Free cooling to room temperature after power-off below 300°C"
+    }
+  },
+  {
+    "Laser-MAG hybrid welding": {
+      "laser_power /W": "3700",
+      "MAG_current /A": "150",
+      "defocus_distance /mm": "-1",
+      "laser_wire_distance /mm": "2",
+      "welding_speed /(mm·min⁻¹)": "1000",
+      "root_face /mm": "3",
+      "upper_groove_angle /°": "30",
+      "lower_groove_angle /°": "20",
+      "shielding_gas": "80% Ar + 20% CO₂",
+      "gas_flow_rate /(L/min)": "20",
+      "welding_wire_type": "ER80S-G",
+      "wire_diameter /mm": "1.2"
+    }
+  },
+  {
+    "thermal_simulation": {
+      "first_peak_temperature_degC": "1350",
+      "second_peak_temperature_degC": "1100"
+    }
+  },
+  {
+    "Thermal Simulation": {
+      "heat_input /(kJ·cm⁻¹)": "20",
+      "heating_rate /(°C·s⁻¹)": "130",
+      "peak_temperature /°C": "1300",
+      "residence_time_at_high_temperature /s": "1",
+      "t8/5 /s": "7.57"
+    }
+  }
+]

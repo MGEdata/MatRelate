@@ -1,0 +1,965 @@
+[
+  {
+    "processing_params": [
+      {
+        "Kapok delignification": {
+          "materials": [
+            {
+              "name": "kapok",
+              "role": "polymer_matrix",
+              "state": "Micronized fibers",
+              "specification": "amount: 8 g"
+            },
+            {
+              "name": "ethanol/water",
+              "state": "Delignification medium"
+            },
+            {
+              "name": "NaClO2",
+              "specification": "amount: 16 g"
+            },
+            {
+              "name": "acetic acid",
+              "specification": "amount: 5 mL"
+            }
+          ],
+          "micronized kapok": "8 g",
+          "ethanol": "100 mL",
+          "water": "700 mL",
+          "NaClO2": "16 g",
+          "acetic acid": "5 mL",
+          "temperature": "75 °C",
+          "stirring": "500 rpm for 2.5 h"
+        }
+      },
+      {
+        "Cellulose swelling": {
+          "materials": [
+            {
+              "name": "kapok cellulose",
+              "role": "polymer_matrix",
+              "state": "After delignification and washing to neutrality"
+            },
+            {
+              "name": "NaOH",
+              "state": "4 wt% aqueous solution"
+            }
+          ],
+          "pre-washing": "Wash to neutrality",
+          "NaOH solution": "1000 mL, 4 wt%",
+          "temperature": "90 °C",
+          "stirring": "500 rpm for 4 h"
+        }
+      },
+      {
+        "kCNF preparation": {
+          "materials": [
+            {
+              "name": "kapok cellulose",
+              "role": "polymer_matrix",
+              "state": "After alkaline swelling and washing"
+            },
+            {
+              "name": "kCNF",
+              "state": "Output: nanofibers after ultrasonic preparation; reported morphology",
+              "role": "polymer_matrix",
+              "specification": "diameter approximately 10 nm (reported morphology)"
+            }
+          ],
+          "washing": "Wash to neutrality",
+          "dilution": "0.5 wt%",
+          "ultrasonication": "1500 W for 15 min in ice-water bath"
+        }
+      },
+      {
+        "C dispersion": {
+          "materials": [
+            {
+              "name": "kCNF",
+              "role": "polymer_matrix",
+              "state": "Prepared dispersion",
+              "specification": "dispersion amount: 100 g; diameter approximately 10 nm"
+            },
+            {
+              "name": "Fe3O4",
+              "role": "magnetic_or_dielectric_filler",
+              "state": "Nanoparticles",
+              "specification": "amount: 0.5 g; particle size 200 nm"
+            }
+          ],
+          "kCNF dispersion": "100 g",
+          "Fe3O4": "0.5 g",
+          "sonication": "20 min"
+        }
+      },
+      {
+        "M dispersion": {
+          "materials": [
+            {
+              "name": "MWCNT",
+              "role": "conductive_loss_filler",
+              "specification": "diameter approximately 50 nm"
+            },
+            {
+              "name": "Fe3O4",
+              "role": "magnetic_or_dielectric_filler",
+              "state": "Nanoparticles",
+              "specification": "particle size 200 nm"
+            },
+            {
+              "name": "SDS",
+              "role": "interfacial_or_structural_modifier",
+              "state": "Dispersing agent"
+            },
+            {
+              "name": "water",
+              "state": "Dispersion medium"
+            }
+          ],
+          "water": "100 g",
+          "MWCNT": "0.5 g",
+          "SDS": "approximately 0.05 g",
+          "initial sonication": "10 min",
+          "Fe3O4": "0.25 g",
+          "MWCNT:Fe3O4 mass ratio": "2:1",
+          "final sonication": "20 min"
+        }
+      },
+      {
+        "Layer assembly": {
+          "materials": [
+            {
+              "name": "kCNF/Fe3O4 dispersion",
+              "state": "Prepared C dispersion"
+            },
+            {
+              "name": "MWCNT/Fe3O4 dispersion",
+              "state": "Prepared M dispersion"
+            },
+            {
+              "name": "CMC-5 film",
+              "state": "Output: assembled composite film",
+              "specification": "thickness approximately 400 μm"
+            },
+            {
+              "name": "kCNF/Fe3O4",
+              "state": "Output: C layers in the assembled film",
+              "specification": "thickness approximately 10 μm"
+            },
+            {
+              "name": "MWCNT/Fe3O4",
+              "state": "Output: M layers in the assembled film",
+              "specification": "thickness greater than 50 μm"
+            }
+          ],
+          "method": "Alternating vacuum filtration of C and M dispersions, 3 g per deposition",
+          "M layers": "5",
+          "total layers": "11",
+          "finishing": "Drying, peeling from filter membrane and cold pressing"
+        }
+      }
+    ],
+    "test_method": "EMI shielding measurement",
+    "test_target": "Finished CMC-5 composite",
+    "performance_result_source": "p0100; Fig. 4a",
+    "emi_total_shielding_effectiveness_name": "Band-average total EMI shielding effectiveness",
+    "emi_total_shielding_effectiveness_value": "45.3",
+    "emi_total_shielding_effectiveness_unit": "dB"
+  },
+  {
+    "processing_params": [
+      {
+        "Alloy preparation": {
+          "materials": [
+            {
+              "name": "Ga"
+            },
+            {
+              "name": "In"
+            }
+          ],
+          "Ga:In mass ratio": "3:1"
+        }
+      },
+      {
+        "Microsphere dispersion": {
+          "materials": [
+            {
+              "name": "Ga-In liquid metal",
+              "role": "conductive_loss_filler",
+              "state": "Prepared alloy; Ga:In mass ratio 3:1"
+            },
+            {
+              "name": "DMF",
+              "state": "Dispersion medium"
+            },
+            {
+              "name": "Ga-In liquid metal",
+              "state": "Output: microspheres after ultrasonic dispersion",
+              "role": "conductive_loss_filler",
+              "specification": "1–10 µm"
+            }
+          ],
+          "solvent": "DMF",
+          "LM:DMF mass ratio": "1:5",
+          "ultrasonication": "30 W for 5 min"
+        }
+      },
+      {
+        "TPU solution": {
+          "materials": [
+            {
+              "name": "TPU",
+              "role": "polymer_matrix",
+              "state": "Before dissolution"
+            },
+            {
+              "name": "DMF",
+              "state": "Solvent"
+            }
+          ],
+          "concentration": "25 wt% in DMF",
+          "stirring": "12 h"
+        }
+      },
+      {
+        "Paste formulation": {
+          "materials": [
+            {
+              "name": "Ag",
+              "role": "conductive_loss_filler",
+              "state": "Flakes",
+              "specification": "3–5 µm"
+            },
+            {
+              "name": "Ga-In liquid metal",
+              "role": "conductive_loss_filler",
+              "state": "Microspheres after ultrasonication",
+              "specification": "1–10 µm"
+            },
+            {
+              "name": "TPU",
+              "role": "polymer_matrix",
+              "state": "25 wt% solution in DMF"
+            }
+          ],
+          "layer sequence": "Ag/TPU / LM/TPU / Ag/TPU",
+          "reported filling ratios": "80 wt% / 90 wt% / 80 wt%",
+          "reported_materials": "Ag flakes, LM microspheres, TPU/DMF"
+        }
+      },
+      {
+        "Blade coating": {
+          "materials": [
+            {
+              "name": "Ag/TPU paste",
+              "state": "Prepared for outer layers"
+            },
+            {
+              "name": "LM/TPU paste",
+              "state": "Prepared for middle layer"
+            },
+            {
+              "name": "PET",
+              "state": "Temporary release film"
+            }
+          ],
+          "support": "PET release film",
+          "sequence": "Ag/TPU then LM/TPU then Ag/TPU",
+          "drying after each layer": "80 °C for 20 min"
+        }
+      }
+    ],
+    "test_method": "VNA waveguide EMI shielding measurement",
+    "test_target": "Finished S8LM9 composite at 0% strain",
+    "performance_result_source": "para0030; Fig. 4",
+    "emi_total_shielding_effectiveness_name": "Band-average total EMI shielding effectiveness at 0% strain",
+    "emi_total_shielding_effectiveness_value": "110",
+    "emi_total_shielding_effectiveness_unit": "dB"
+  },
+  {
+    "processing_params": [
+      {
+        "Alloy preparation": {
+          "materials": [
+            {
+              "name": "Ga"
+            },
+            {
+              "name": "In"
+            }
+          ],
+          "Ga:In mass ratio": "3:1"
+        }
+      },
+      {
+        "Microsphere dispersion": {
+          "materials": [
+            {
+              "name": "Ga-In liquid metal",
+              "role": "conductive_loss_filler",
+              "state": "Prepared alloy; Ga:In mass ratio 3:1"
+            },
+            {
+              "name": "DMF",
+              "state": "Dispersion medium"
+            },
+            {
+              "name": "Ga-In liquid metal",
+              "state": "Output: microspheres after ultrasonic dispersion",
+              "role": "conductive_loss_filler",
+              "specification": "1–10 µm"
+            }
+          ],
+          "solvent": "DMF",
+          "LM:DMF mass ratio": "1:5",
+          "ultrasonication": "30 W for 5 min"
+        }
+      },
+      {
+        "TPU solution": {
+          "materials": [
+            {
+              "name": "TPU",
+              "role": "polymer_matrix",
+              "state": "Before dissolution"
+            },
+            {
+              "name": "DMF",
+              "state": "Solvent"
+            }
+          ],
+          "concentration": "25 wt% in DMF",
+          "stirring": "12 h"
+        }
+      },
+      {
+        "Paste formulation": {
+          "materials": [
+            {
+              "name": "Ag",
+              "role": "conductive_loss_filler",
+              "state": "Flakes",
+              "specification": "3–5 µm"
+            },
+            {
+              "name": "Ga-In liquid metal",
+              "role": "conductive_loss_filler",
+              "state": "Microspheres after ultrasonication",
+              "specification": "1–10 µm"
+            },
+            {
+              "name": "TPU",
+              "role": "polymer_matrix",
+              "state": "25 wt% solution in DMF"
+            }
+          ],
+          "layer sequence": "Ag/TPU / LM/TPU / Ag/TPU",
+          "reported filling ratios": "80 wt% / 90 wt% / 80 wt%",
+          "reported_materials": "Ag flakes, LM microspheres, TPU/DMF"
+        }
+      },
+      {
+        "Blade coating": {
+          "materials": [
+            {
+              "name": "Ag/TPU paste",
+              "state": "Prepared for outer layers"
+            },
+            {
+              "name": "LM/TPU paste",
+              "state": "Prepared for middle layer"
+            },
+            {
+              "name": "PET",
+              "state": "Temporary release film"
+            }
+          ],
+          "support": "PET release film",
+          "sequence": "Ag/TPU then LM/TPU then Ag/TPU",
+          "drying after each layer": "80 °C for 20 min"
+        }
+      }
+    ],
+    "test_method": "VNA waveguide EMI shielding measurement",
+    "test_target": "Finished S8LM9 composite at 200% strain",
+    "performance_result_source": "para0024; Fig. 4",
+    "emi_total_shielding_effectiveness_name": "Band-average total EMI shielding effectiveness at 200% strain",
+    "emi_total_shielding_effectiveness_value": "92",
+    "emi_total_shielding_effectiveness_unit": "dB"
+  },
+  {
+    "processing_params": [
+      {
+        "V2C preparation": {
+          "materials": [
+            {
+              "name": "V2AlC",
+              "state": "MAX precursor"
+            },
+            {
+              "name": "HCl",
+              "state": "Concentrated etchant"
+            },
+            {
+              "name": "LiF",
+              "state": "Etchant component"
+            }
+          ],
+          "precursor": "V2AlC, 0.5 g",
+          "etchant": "20 mL concentrated HCl and 0.55 g LiF",
+          "reaction": "38 °C for 72 h at 500 rpm",
+          "delamination": "10 min probe ultrasonication under nitrogen with one-minute on/off cycles",
+          "drying": "70 °C under vacuum for 4 h"
+        }
+      },
+      {
+        "APTES functionalization": {
+          "materials": [
+            {
+              "name": "V2C",
+              "state": "Prepared MXene before functionalization"
+            },
+            {
+              "name": "APTES",
+              "state": "Functionalization reagent"
+            },
+            {
+              "name": "ethanol/water",
+              "state": "20:1 v/v medium"
+            }
+          ],
+          "V2C": "1.0 g",
+          "medium": "60 mL ethanol/water, 20:1 v/v",
+          "APTES": "1.0 mL",
+          "stirring": "25 °C for 24 h",
+          "thermal treatment": "85 °C for 1 h"
+        }
+      },
+      {
+        "BZIF growth on A@MX": {
+          "materials": [
+            {
+              "name": "A@MX",
+              "state": "APTES-functionalized V2C"
+            },
+            {
+              "name": "cobalt acetate tetrahydrate"
+            },
+            {
+              "name": "zinc acetate dihydrate"
+            },
+            {
+              "name": "benzimidazole",
+              "state": "Ligand"
+            }
+          ],
+          "A@MX": "1.0 g",
+          "metal precursors": "0.125 g cobalt acetate tetrahydrate and 0.12 g zinc acetate dihydrate",
+          "ligand": "0.25 g benzimidazole",
+          "mixing": "Ambient temperature for 24 h",
+          "hydrothermal treatment": "140 °C for 6 h",
+          "washing": "Methanol four times",
+          "drying": "85 °C"
+        }
+      },
+      {
+        "Zinc-dopamine modification": {
+          "materials": [
+            {
+              "name": "BZIF/A@MX",
+              "state": "After BZIF growth"
+            },
+            {
+              "name": "zinc nitrate hexahydrate"
+            },
+            {
+              "name": "dopamine hydrochloride"
+            },
+            {
+              "name": "deionized water",
+              "state": "Reaction medium"
+            }
+          ],
+          "BZIF/A@MX": "0.1 g in 50 mL DI water",
+          "modifier solution": "Source reports 0.6 g zinc nitrate hexahydrate and dopamine hydrochloride at 1:1 mass ratio in 50 mL water; allocation of 0.6 g is not resolved",
+          "pH": "approximately 7",
+          "mixing": "Room temperature under vacuum for 1 h",
+          "washing": "DI water/methanol four times",
+          "drying": "86 °C"
+        }
+      },
+      {
+        "Nanocarrier pre-dispersion": {
+          "materials": [
+            {
+              "name": "ZD/BZIF/A@MX",
+              "role": "magnetic_or_dielectric_filler",
+              "state": "Prepared hybrid before pre-dispersion"
+            },
+            {
+              "name": "anhydrous methanol",
+              "state": "Washing medium"
+            }
+          ],
+          "washing": "anhydrous methanol",
+          "ultrasonic probe": "200 W for 4 min"
+        }
+      },
+      {
+        "Filler dispersion": {
+          "materials": [
+            {
+              "name": "ZD/BZIF/A@MX",
+              "role": "magnetic_or_dielectric_filler",
+              "state": "Pre-dispersed hybrid; 1 wt% relative to base resin"
+            },
+            {
+              "name": "epoxy resin",
+              "role": "polymer_matrix",
+              "state": "Base resin before hardener addition"
+            },
+            {
+              "name": "toluene",
+              "state": "Added dropwise"
+            }
+          ],
+          "hybrid": "ZD/BZIF/A@MX",
+          "loading": "1 wt% relative to 20 g base resin",
+          "probe dispersion": "154 W in ice bath for 12 min",
+          "mixing": "1900 rpm for 24 h",
+          "solvent": "Toluene added dropwise",
+          "degassing": "300 W bath sonication for 10 min"
+        }
+      },
+      {
+        "Matrix curing and coating": {
+          "materials": [
+            {
+              "name": "epoxy resin with ZD/BZIF/A@MX",
+              "role": "polymer_matrix",
+              "state": "Dispersed and degassed before curing"
+            },
+            {
+              "name": "polyamide hardener",
+              "state": "Curing agent; resin:hardener mass ratio 2:1"
+            },
+            {
+              "name": "metal substrate",
+              "state": "Coating support; EMI measurement support status unspecified"
+            },
+            {
+              "name": "epoxy resin with ZD/BZIF/A@MX",
+              "state": "Output: coating after polyamide curing",
+              "role": "polymer_matrix",
+              "specification": "thickness 50 ± 10 μm"
+            }
+          ],
+          "resin:polyamide hardener mass ratio": "2:1",
+          "application": "Film applicator; source reports metal-supported coating preparation",
+          "ambient pre-cure": "6 days",
+          "thermal cure": "86 °C for 2 h",
+          "cured coating thickness": "50 ± 10 μm"
+        }
+      }
+    ],
+    "test_method": "VNA waveguide EMI shielding measurement",
+    "test_target": "Finished E-ZD/BZIF/A@MX composite",
+    "performance_result_source": "para0046; Fig. 6",
+    "emi_total_shielding_effectiveness_name": "Reported total EMI shielding effectiveness in X-band",
+    "emi_total_shielding_effectiveness_value": "47",
+    "emi_total_shielding_effectiveness_unit": "dB",
+    "emi_absorption_shielding_effectiveness_name": "Absorption shielding effectiveness",
+    "emi_absorption_shielding_effectiveness_value": "37",
+    "emi_absorption_shielding_effectiveness_unit": "dB"
+  },
+  {
+    "processing_params": [
+      {
+        "MAX precursor blending": {
+          "materials": [
+            {
+              "name": "Ti",
+              "state": "Powder",
+              "specification": "325 mesh"
+            },
+            {
+              "name": "Al",
+              "state": "Powder",
+              "specification": "100–200 mesh"
+            },
+            {
+              "name": "graphite",
+              "state": "Powder",
+              "specification": "325 mesh"
+            }
+          ],
+          "powders": "Ti, Al, graphite",
+          "molar ratio": "3:1.1:1.88"
+        }
+      },
+      {
+        "Ti3AlC2 synthesis": {
+          "materials": [
+            {
+              "name": "Ti/Al/graphite blend",
+              "state": "Precursor powders; molar ratio 3:1.1:1.88"
+            }
+          ],
+          "temperature": "1550 °C",
+          "duration": "140 min",
+          "atmosphere": "Ar"
+        }
+      },
+      {
+        "MAX etching": {
+          "materials": [
+            {
+              "name": "Ti3AlC2",
+              "state": "Synthesized MAX precursor"
+            },
+            {
+              "name": "LiCl"
+            },
+            {
+              "name": "HCl",
+              "state": "9 M solution"
+            }
+          ],
+          "Ti3AlC2": "0.3 g",
+          "LiCl": "0.48 g",
+          "HCl": "6 mL, 9 M",
+          "temperature": "35 °C",
+          "duration": "36 h",
+          "stirring": "200 rpm"
+        }
+      },
+      {
+        "MXene washing and delamination": {
+          "materials": [
+            {
+              "name": "MXene",
+              "role": "conductive_loss_filler",
+              "state": "After MAX etching"
+            },
+            {
+              "name": "deionized water",
+              "state": "Washing and redispersion medium"
+            }
+          ],
+          "washing": "DI water, 4–5 times to pH approximately 7",
+          "redispersion": "20 mL DI water",
+          "manual shaking": "15 min",
+          "ultrasonication": "10 min",
+          "mechanical shaking": "1 h",
+          "centrifugation": "3500 rpm for 30 min"
+        }
+      },
+      {
+        "MXene size adjustment before assembly": {
+          "materials": [
+            {
+              "name": "MXene",
+              "role": "conductive_loss_filler",
+              "state": "Delaminated nanosheets before ultrasonic size adjustment"
+            },
+            {
+              "name": "MXene",
+              "state": "Output: nanosheets after ultrasonic size adjustment",
+              "role": "conductive_loss_filler",
+              "specification": "lateral dimensions approximately 0.5–2 μm"
+            }
+          ],
+          "method": "Ultrasonic processing"
+        }
+      },
+      {
+        "Microfiber preparation": {
+          "materials": [
+            {
+              "name": "TLCP fibers",
+              "role": "polymer_matrix",
+              "state": "Cut fibers before crushing",
+              "specification": "average diameter approximately 39 µm"
+            },
+            {
+              "name": "deionized water",
+              "state": "Crushing medium"
+            },
+            {
+              "name": "TLCP fibers",
+              "state": "Output: microfibers after crushing",
+              "role": "polymer_matrix",
+              "specification": "diameter 0.3–3.0 µm"
+            }
+          ],
+          "input": "Cut TLCP fibers",
+          "medium": "Deionized water",
+          "equipment": "Liquid-phase emulsification crusher",
+          "duration": "60 min"
+        }
+      },
+      {
+        "Dispersion and coupling": {
+          "materials": [
+            {
+              "name": "TLCP microfibers",
+              "role": "polymer_matrix",
+              "state": "After crushing",
+              "specification": "diameter 0.3–3.0 µm"
+            },
+            {
+              "name": "6-aminohexanoic acid",
+              "role": "interfacial_or_structural_modifier",
+              "state": "20 mg/mL coupling formulation"
+            },
+            {
+              "name": "acetic acid",
+              "state": "Dispersion medium"
+            },
+            {
+              "name": "MXene",
+              "role": "conductive_loss_filler",
+              "state": "Size-adjusted nanosheets; added after initial 12 h stirring",
+              "specification": "lateral dimensions approximately 0.5–2 μm"
+            }
+          ],
+          "TLCP microfibers": "100 mg",
+          "acetic acid": "20 mL",
+          "6-aminohexanoic acid solution": "2.5 mL of 20 mg/mL",
+          "initial stirring": "12 h",
+          "MXene addition": "Dropwise; 50 wt% branch",
+          "subsequent stirring": "12 h"
+        }
+      },
+      {
+        "Filtration and pressing": {
+          "materials": [
+            {
+              "name": "TLCP/MXene dispersion",
+              "state": "After coupling and mixing; 50 wt% MXene branch"
+            },
+            {
+              "name": "TLCP/MXene membrane",
+              "state": "Output: filtered, dried and cold-pressed membrane; 50 wt% MXene branch",
+              "specification": "thickness approximately 0.150 mm"
+            }
+          ],
+          "method": "Vacuum filtration and drying",
+          "temperature": "25 °C",
+          "pressure": "10 MPa",
+          "duration": "5 min",
+          "thickness": "approximately 0.150 mm"
+        }
+      },
+      {
+        "EMI specimen geometry": {
+          "materials": [
+            {
+              "name": "TLCP/MXene membrane",
+              "state": "Cold-pressed membrane; 50 wt% MXene; coupon for EMI measurement",
+              "specification": "diameter 40 mm"
+            }
+          ],
+          "source": "EMI characterization; no cutting procedure inferred"
+        }
+      }
+    ],
+    "test_method": "VNA EMI shielding measurement",
+    "test_target": "Finished 50%MXene-TLCP composite, cold-pressed at 25 °C",
+    "performance_result_source": "p0180; Fig. 9",
+    "emi_total_shielding_effectiveness_name": "Reported total EMI shielding effectiveness in X-band",
+    "emi_total_shielding_effectiveness_value": "36.7",
+    "emi_total_shielding_effectiveness_unit": "dB",
+    "thickness_normalized_specific_shielding_effectiveness_name": "Thickness-normalized specific shielding effectiveness",
+    "thickness_normalized_specific_shielding_effectiveness_value": "3495.2",
+    "thickness_normalized_specific_shielding_effectiveness_unit": "dB cm2/g"
+  },
+  {
+    "processing_params": [
+      {
+        "MAX precursor blending": {
+          "materials": [
+            {
+              "name": "Ti",
+              "state": "Powder",
+              "specification": "325 mesh"
+            },
+            {
+              "name": "Al",
+              "state": "Powder",
+              "specification": "100–200 mesh"
+            },
+            {
+              "name": "graphite",
+              "state": "Powder",
+              "specification": "325 mesh"
+            }
+          ],
+          "powders": "Ti, Al, graphite",
+          "molar ratio": "3:1.1:1.88"
+        }
+      },
+      {
+        "Ti3AlC2 synthesis": {
+          "materials": [
+            {
+              "name": "Ti/Al/graphite blend",
+              "state": "Precursor powders; molar ratio 3:1.1:1.88"
+            }
+          ],
+          "temperature": "1550 °C",
+          "duration": "140 min",
+          "atmosphere": "Ar"
+        }
+      },
+      {
+        "MAX etching": {
+          "materials": [
+            {
+              "name": "Ti3AlC2",
+              "state": "Synthesized MAX precursor"
+            },
+            {
+              "name": "LiCl"
+            },
+            {
+              "name": "HCl",
+              "state": "9 M solution"
+            }
+          ],
+          "Ti3AlC2": "0.3 g",
+          "LiCl": "0.48 g",
+          "HCl": "6 mL, 9 M",
+          "temperature": "35 °C",
+          "duration": "36 h",
+          "stirring": "200 rpm"
+        }
+      },
+      {
+        "MXene washing and delamination": {
+          "materials": [
+            {
+              "name": "MXene",
+              "role": "conductive_loss_filler",
+              "state": "After MAX etching"
+            },
+            {
+              "name": "deionized water",
+              "state": "Washing and redispersion medium"
+            }
+          ],
+          "washing": "DI water, 4–5 times to pH approximately 7",
+          "redispersion": "20 mL DI water",
+          "manual shaking": "15 min",
+          "ultrasonication": "10 min",
+          "mechanical shaking": "1 h",
+          "centrifugation": "3500 rpm for 30 min"
+        }
+      },
+      {
+        "MXene size adjustment before assembly": {
+          "materials": [
+            {
+              "name": "MXene",
+              "role": "conductive_loss_filler",
+              "state": "Delaminated nanosheets before ultrasonic size adjustment"
+            },
+            {
+              "name": "MXene",
+              "state": "Output: nanosheets after ultrasonic size adjustment",
+              "role": "conductive_loss_filler",
+              "specification": "lateral dimensions approximately 0.5–2 μm"
+            }
+          ],
+          "method": "Ultrasonic processing"
+        }
+      },
+      {
+        "Microfiber preparation": {
+          "materials": [
+            {
+              "name": "TLCP fibers",
+              "role": "polymer_matrix",
+              "state": "Cut fibers before crushing",
+              "specification": "average diameter approximately 39 µm"
+            },
+            {
+              "name": "deionized water",
+              "state": "Crushing medium"
+            },
+            {
+              "name": "TLCP fibers",
+              "state": "Output: microfibers after crushing",
+              "role": "polymer_matrix",
+              "specification": "diameter 0.3–3.0 µm"
+            }
+          ],
+          "input": "Cut TLCP fibers",
+          "medium": "Deionized water",
+          "equipment": "Liquid-phase emulsification crusher",
+          "duration": "60 min"
+        }
+      },
+      {
+        "Dispersion and coupling": {
+          "materials": [
+            {
+              "name": "TLCP microfibers",
+              "role": "polymer_matrix",
+              "state": "After crushing",
+              "specification": "diameter 0.3–3.0 µm"
+            },
+            {
+              "name": "6-aminohexanoic acid",
+              "role": "interfacial_or_structural_modifier",
+              "state": "20 mg/mL coupling formulation"
+            },
+            {
+              "name": "acetic acid",
+              "state": "Dispersion medium"
+            },
+            {
+              "name": "MXene",
+              "role": "conductive_loss_filler",
+              "state": "Size-adjusted nanosheets; added after initial 12 h stirring",
+              "specification": "lateral dimensions approximately 0.5–2 μm"
+            }
+          ],
+          "TLCP microfibers": "100 mg",
+          "acetic acid": "20 mL",
+          "6-aminohexanoic acid solution": "2.5 mL of 20 mg/mL",
+          "initial stirring": "12 h",
+          "MXene addition": "Dropwise; 50 wt% branch",
+          "subsequent stirring": "12 h"
+        }
+      },
+      {
+        "Filtration and pressing": {
+          "materials": [
+            {
+              "name": "TLCP/MXene dispersion",
+              "state": "After coupling and mixing; 50 wt% MXene branch"
+            },
+            {
+              "name": "TLCP/MXene membrane",
+              "state": "Output: filtered, dried and cold-pressed membrane; 50 wt% MXene branch",
+              "specification": "thickness approximately 0.150 mm"
+            }
+          ],
+          "method": "Vacuum filtration and drying",
+          "temperature": "25 °C",
+          "pressure": "10 MPa",
+          "duration": "5 min",
+          "thickness": "approximately 0.150 mm"
+        }
+      }
+    ],
+    "test_method": "Four-point probe conductivity measurement",
+    "test_target": "Finished 50%MXene-TLCP composite, cold-pressed at 25 °C",
+    "performance_result_source": "p0145; Fig. 6a",
+    "electrical_conductivity_name": "Composite electrical conductivity",
+    "electrical_conductivity_value": "732.6",
+    "electrical_conductivity_unit": "S/m"
+  }
+]

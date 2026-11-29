@@ -1,0 +1,170 @@
+[
+  {
+    "data_features": "母材: [X80M], 焊材: [ER70S, ER80S], 焊接方法: automatic welding, 焊接试样编号: 801101:(原文编号), 测试方法和条件: 横向拉伸, 测试区域: 整个焊接接头",
+    "source_quote": [
+      "焊接工艺见表2",
+      "拉伸性能见表3"
+    ],
+    "materials": [
+      {
+        "name": "X80M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "ER70S",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "ER80S",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "ER80S",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "ER80S",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "SMAW"
+  },
+  {
+    "data_features": "母材: [X80M], 焊材: [Kobe Steel LB52U, Bohler E10018, Bohler E10018], 焊接方法: SMAW, 焊接试样编号: 801101:(原文编号), 测试方法和条件: -40°C低温冲击, 平焊位焊缝中心",
+    "source_quote": [
+      "从X80管线钢焊接接头的母材、热影响区和焊缝处线切割取样。",
+      "采用MX-0580微机控制电子万能材料试验机测试管线钢及其焊接接头试样的室温拉伸性能。"
+    ],
+    "materials": [
+      {
+        "name": "X80M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "Kobe Steel LB52U",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "Bohler E10018",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "Bohler E10018",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "SMAW"
+  },
+  {
+    "data_features": "母材: [X80], 焊材: [], 焊接方法: Submerged Arc Welding, 焊接试样编号: SAW001, 测试方法和条件: 慢应变速率拉伸, 应变速率5e-7 s-1, SRB接种介质, 开路电位, 温度32±2°C, 断裂区域: HAZ, 测试区域: 整个焊接接头",
+    "source_quote": [
+      "The welded joints used in this study were sourced from a decommissioned submerged arc welded pipeline in China.",
+      "Most of the SSRT samples fractured within WZ",
+      "A constant-temperature water bath was used to maintain the experimental temperature at 32 ± 2 °C",
+      "The strain rate was set at 5 × 10-7 s-1"
+    ],
+    "materials": [
+      {
+        "name": "X80",
+        "role": "base_metal",
+        "state": ""
+      }
+    ],
+    "processing_method": "Submerged Arc Welding"
+  },
+  {
+    "data_features": "母材:[L450M], 焊材:[E6010,E81T8-Ni2JH8], 焊接方法:SMAW+FCAW-S, 焊接试样编号:SMAWFCAW-S001, 测试方法和条件:横向拉伸试验(GB/T 228.1-2021), 试样区域:整个焊接接头",
+    "source_quote": [
+      "表3 采用的复合焊接工艺",
+      "表4 焊接试验所用焊材",
+      "表7 横向拉伸试验结果"
+    ],
+    "materials": [
+      {
+        "name": "L450M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "E6010",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "E81T8-Ni2JH8",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "SMAW+FCAW-S"
+  },
+  {
+    "data_features": "母材:[L450M], 焊材:[ER70S-6,E8018-C3H4R], 焊接方法:GTAW+SMAW, 焊接试样编号:02, 测试方法和条件:-10°C夏比冲击试验(GB/T 229-2020), 试样区域:熔合线",
+    "source_quote": [
+      "表3 采用的复合焊接工艺",
+      "表4 焊接试验所用焊材",
+      "表10 冲击试验结果"
+    ],
+    "materials": [
+      {
+        "name": "L450M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "ER70S-6",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "E8018-C3H4R",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "GTAW+SMAW"
+  },
+  {
+    "data_features": "母材: [X80 Nb58], 焊材: [], 焊接方法: Submerged Arc Welding, 焊接试样编号: SAW001:(Nb58), 测试方法和条件: ASTM E2298 -40°C夏比V型缺口冲击试验, 试样尺寸55 mm×10 mm×10 mm, 缺口位于熔合线, 测试区域: CGHAZ",
+    "source_quote": [
+      "To investigate the effect of Nb content on the low-temperature impact toughness of the CGHAZs...",
+      "The equivalent notching positions in the welded joints of the three X80 pipeline steels are specifically located at the equivalent FL.",
+      "At FL notching positions, the impact energies are 66 J, 133 J, and 194 J at -40°C",
+      "Fig. 6. Impact toughness of three studied samples (Nb58, Nb76 and Nb91)."
+    ],
+    "materials": [
+      {
+        "name": "X80 Nb58",
+        "role": "base_metal",
+        "state": ""
+      }
+    ],
+    "processing_method": "Submerged Arc Welding"
+  },
+  {
+    "data_features": "母材: [X80 Nb76], 焊材: [], 焊接方法: Submerged Arc Welding, 焊接试样编号: SAW002:(Nb76), 测试方法和条件: ASTM E2298 -40°C夏比V型缺口冲击试验, 试样尺寸55 mm×10 mm×10 mm, 缺口位于熔合线, 测试区域: CGHAZ",
+    "source_quote": [
+      "To investigate the effect of Nb content on the low-temperature impact toughness of the CGHAZs...",
+      "The equivalent notching positions in the welded joints of the three X80 pipeline steels are specifically located at the equivalent FL.",
+      "At FL notching positions, the impact energies are 66 J, 133 J, and 194 J at -40°C",
+      "Fig. 6. Impact toughness of three studied samples (Nb58, Nb76 and Nb91)."
+    ],
+    "materials": [
+      {
+        "name": "X80 Nb76",
+        "role": "base_metal",
+        "state": ""
+      }
+    ],
+    "processing_method": "Submerged Arc Welding"
+  }
+]

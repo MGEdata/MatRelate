@@ -1,0 +1,400 @@
+[
+  {
+    "skeleton_index": 0,
+    "material_name": "kCNF",
+    "state": "Aqueous dispersion (0.5 wt%) after ultrasonication",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.ijbiomac.2026.153228",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0100",
+        "source_quote": "The EMI SE results are shown in Fig. 4a. CMC-0, which consists of only CNF and Fe3O4, exhibits almost no SE. As the number of M layers increases, the EMI SE of the multilayer films progressively rises. CMC-1 displays a maximum EMI SE of 25.5 dB, whereas CMC-5 achieves a maximum SE of approximately 46 dB, averaging 45.3 dB in the X-band. Hence, the increase in EMI SE is closely related to the increasing MWCNT content (Fig. S7). Furthermore, the EMI SE of each sample is highly stable in the X-band, exhibiting no significant fluctuations."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Raw kapok fibers were obtained from Nanning, China. NaClO2 (≥80%) and Fe3O4 (99.5%, 200 nm particle size) were purchased from Shanghai Macklin Biochemical Co., Ltd. Sodium dodecyl sulfate (SDS, C12H25SO4Na, AR ≥92.5%) was purchased from Shanghai Aladdin Biochemical Technology Co., Ltd. NaOH (AR), anhydrous ethanol (C2H5OH, AR) and acetic acid (CH3COOH, AR) were purchased from Tianli Chemical Reagent Co., Ltd. MWCNT were bought from Chengdu Timesnano Co., Ltd. All chemicals were used as received without further purification."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "Following a previously reported method [25], lignin and hemicellulose were removed from the kapok fibers. Then, 8 g of micronized kapok was placed in a 1000 mL flask, followed by the sequential addition of anhydrous ethanol (100 mL), distilled water (700 mL), NaClO2 (16 g), and acetic acid (5 mL). The flask was heated in a 75 °C water bath and stirred at 500 rpm for 2.5 h to complete the reaction. Next, the kapok fibers were washed to neutrality, and 1000 mL of 4 wt% NaOH solution was added to the product and stirred at 500 rpm in a 90 °C water bath for 4 h to achieve complete fiber swelling. Finally, the cellulose fibers were washed to neutrality, diluted to a concentration of 0.5 wt%, and then treated through ultrasonication in an ice-water bath with a power of 1500 W for 15 min, yielding the kCNFs used in subsequent experiments."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 0,
+    "material_name": "Fe3O4",
+    "state": "As-received nanoparticles (200 nm)",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.ijbiomac.2026.153228",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0100",
+        "source_quote": "The EMI SE results are shown in Fig. 4a. CMC-0, which consists of only CNF and Fe3O4, exhibits almost no SE. As the number of M layers increases, the EMI SE of the multilayer films progressively rises. CMC-1 displays a maximum EMI SE of 25.5 dB, whereas CMC-5 achieves a maximum SE of approximately 46 dB, averaging 45.3 dB in the X-band. Hence, the increase in EMI SE is closely related to the increasing MWCNT content (Fig. S7). Furthermore, the EMI SE of each sample is highly stable in the X-band, exhibiting no significant fluctuations."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Raw kapok fibers were obtained from Nanning, China. NaClO2 (≥80%) and Fe3O4 (99.5%, 200 nm particle size) were purchased from Shanghai Macklin Biochemical Co., Ltd. Sodium dodecyl sulfate (SDS, C12H25SO4Na, AR ≥92.5%) was purchased from Shanghai Aladdin Biochemical Technology Co., Ltd. NaOH (AR), anhydrous ethanol (C2H5OH, AR) and acetic acid (CH3COOH, AR) were purchased from Tianli Chemical Reagent Co., Ltd. MWCNT were bought from Chengdu Timesnano Co., Ltd. All chemicals were used as received without further purification."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "Following a previously reported method [25], lignin and hemicellulose were removed from the kapok fibers. Then, 8 g of micronized kapok was placed in a 1000 mL flask, followed by the sequential addition of anhydrous ethanol (100 mL), distilled water (700 mL), NaClO2 (16 g), and acetic acid (5 mL). The flask was heated in a 75 °C water bath and stirred at 500 rpm for 2.5 h to complete the reaction. Next, the kapok fibers were washed to neutrality, and 1000 mL of 4 wt% NaOH solution was added to the product and stirred at 500 rpm in a 90 °C water bath for 4 h to achieve complete fiber swelling. Finally, the cellulose fibers were washed to neutrality, diluted to a concentration of 0.5 wt%, and then treated through ultrasonication in an ice-water bath with a power of 1500 W for 15 min, yielding the kCNFs used in subsequent experiments."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 1,
+    "material_name": "TPU",
+    "state": "Solution in DMF (25 wt%)",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.jmst.2025.08.071",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "para0030",
+        "source_quote": "In this work, we present a high-performance stretchable EMI shielding material featuring a trilayer solid-liquid-solid structure via step-by-step blade coating, where Ag outer layers encapsulate an adaptive LM core layer. The LM interlayer ensures continuous conductive pathways during deformation, while the Ag layers prevent LM leakage and establish vertical electrical interconnects. The Ag/LM/TPU composite film achieves an exceptional elongation at break (> 600 %) while maintaining a high electrical conductivity of 2.36 × 10⁵ S m−1, together with a robust mechanical-electrical stability over 100 stretching-releasing cycles at 100 % strain. Moreover, the Ag/LM/TPU composite film delivers a high EMI SE value of 110 dB in the X-band (8.2–12.4 GHz) under static conditions, with only a marginal reduction to 92 dB at 200 % strain. Critically, the Ag/LM/TPU composite film demonstrates full conformal coverage on complex electronic assemblies, achieving an NF-SE value exceeding 62 dB across 0.5–6 GHz. This work not only establishes a paradigm for designing high-performance LM-based composites, but also provides an alternative strategy for PCB-level advancing EMI shielding technologies."
+      },
+      {
+        "paragraph_id": "para0010",
+        "source_quote": "Eutectic liquid metal (LM) was synthesized by combining gallium and indium metals (99.99 %, Dingtai metal materials, China) at a mass ratio of 3:1. The resultant liquid metal was subsequently dispersed in dimethyl formamide (DMF) solvent at a 1:5 mass ratio. Ultrasonic treatment of this mixture was performed using a cell disruptor (30 W) for 5 min, yielding a dispersion of LM microspheres in supernatant liquid. Concurrently, a thermoplastic polyurethane (TPU, Elastollan 1185A10, BASF) solution (25 wt% in DMF) was prepared by dissolving TPU granules in DMF under magnetic stirring for 12 h. The Ag/LM/TPU conductive paste was ultimately fabricated by blending silver flake (3–5 µm, Ningxia Zhongshi New Material Co., LTD, Fig. S1 in Supplementary materials) and LM microspheres (1–10 µm, Fig. S2) with the TPU/DMF solution in designated proportions, respectively."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 1,
+    "material_name": "Ag flakes",
+    "state": "Flakes (3–5 µm)",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.jmst.2025.08.071",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "para0030",
+        "source_quote": "In this work, we present a high-performance stretchable EMI shielding material featuring a trilayer solid-liquid-solid structure via step-by-step blade coating, where Ag outer layers encapsulate an adaptive LM core layer. The LM interlayer ensures continuous conductive pathways during deformation, while the Ag layers prevent LM leakage and establish vertical electrical interconnects. The Ag/LM/TPU composite film achieves an exceptional elongation at break (> 600 %) while maintaining a high electrical conductivity of 2.36 × 10⁵ S m−1, together with a robust mechanical-electrical stability over 100 stretching-releasing cycles at 100 % strain. Moreover, the Ag/LM/TPU composite film delivers a high EMI SE value of 110 dB in the X-band (8.2–12.4 GHz) under static conditions, with only a marginal reduction to 92 dB at 200 % strain. Critically, the Ag/LM/TPU composite film demonstrates full conformal coverage on complex electronic assemblies, achieving an NF-SE value exceeding 62 dB across 0.5–6 GHz. This work not only establishes a paradigm for designing high-performance LM-based composites, but also provides an alternative strategy for PCB-level advancing EMI shielding technologies."
+      },
+      {
+        "paragraph_id": "para0010",
+        "source_quote": "Eutectic liquid metal (LM) was synthesized by combining gallium and indium metals (99.99 %, Dingtai metal materials, China) at a mass ratio of 3:1. The resultant liquid metal was subsequently dispersed in dimethyl formamide (DMF) solvent at a 1:5 mass ratio. Ultrasonic treatment of this mixture was performed using a cell disruptor (30 W) for 5 min, yielding a dispersion of LM microspheres in supernatant liquid. Concurrently, a thermoplastic polyurethane (TPU, Elastollan 1185A10, BASF) solution (25 wt% in DMF) was prepared by dissolving TPU granules in DMF under magnetic stirring for 12 h. The Ag/LM/TPU conductive paste was ultimately fabricated by blending silver flake (3–5 µm, Ningxia Zhongshi New Material Co., LTD, Fig. S1 in Supplementary materials) and LM microspheres (1–10 µm, Fig. S2) with the TPU/DMF solution in designated proportions, respectively."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 1,
+    "material_name": "Ga-In liquid metal",
+    "state": "Microspheres dispersed in DMF after ultrasonication",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.jmst.2025.08.071",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "para0030",
+        "source_quote": "In this work, we present a high-performance stretchable EMI shielding material featuring a trilayer solid-liquid-solid structure via step-by-step blade coating, where Ag outer layers encapsulate an adaptive LM core layer. The LM interlayer ensures continuous conductive pathways during deformation, while the Ag layers prevent LM leakage and establish vertical electrical interconnects. The Ag/LM/TPU composite film achieves an exceptional elongation at break (> 600 %) while maintaining a high electrical conductivity of 2.36 × 10⁵ S m−1, together with a robust mechanical-electrical stability over 100 stretching-releasing cycles at 100 % strain. Moreover, the Ag/LM/TPU composite film delivers a high EMI SE value of 110 dB in the X-band (8.2–12.4 GHz) under static conditions, with only a marginal reduction to 92 dB at 200 % strain. Critically, the Ag/LM/TPU composite film demonstrates full conformal coverage on complex electronic assemblies, achieving an NF-SE value exceeding 62 dB across 0.5–6 GHz. This work not only establishes a paradigm for designing high-performance LM-based composites, but also provides an alternative strategy for PCB-level advancing EMI shielding technologies."
+      },
+      {
+        "paragraph_id": "para0010",
+        "source_quote": "Eutectic liquid metal (LM) was synthesized by combining gallium and indium metals (99.99 %, Dingtai metal materials, China) at a mass ratio of 3:1. The resultant liquid metal was subsequently dispersed in dimethyl formamide (DMF) solvent at a 1:5 mass ratio. Ultrasonic treatment of this mixture was performed using a cell disruptor (30 W) for 5 min, yielding a dispersion of LM microspheres in supernatant liquid. Concurrently, a thermoplastic polyurethane (TPU, Elastollan 1185A10, BASF) solution (25 wt% in DMF) was prepared by dissolving TPU granules in DMF under magnetic stirring for 12 h. The Ag/LM/TPU conductive paste was ultimately fabricated by blending silver flake (3–5 µm, Ningxia Zhongshi New Material Co., LTD, Fig. S1 in Supplementary materials) and LM microspheres (1–10 µm, Fig. S2) with the TPU/DMF solution in designated proportions, respectively."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 2,
+    "material_name": "TPU",
+    "state": "Solution in DMF (25 wt%)",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.jmst.2025.08.071",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "para0024",
+        "source_quote": "The average SE values exhibit a strain-dependent attenuation across all specimens, primarily attributed to the progressive disruption of conductive pathways and concomitant elevation in electrical resistance induced by tensile deformation. Monolithic S8 films (electrical conductivity is 8.3 × 105 S m−1) exhibit catastrophic EMI shielding failure (Fig. 4(b, c)) where the initial SE value of 102 dB at 0 % strain plummets to only 3 dB at 200 % strain, representing a 97 % reduction in SE that correlates directly with the fragmentation of the Ag conductive network. In contrast, trilayered Ag/LM/TPU films sustain robust EMI shielding performance through hierarchical conduction mechanisms (Fig. 4(d–g)). The S8LM9 film maintains an average SE value of 110 dB up to 100 % strain (< 1 % variation), outperforming S7LM9 (78 dB) and S8LM8 (50 dB) counterparts. Even at 200 % strain, an average SE value of 92 dB was retained, corresponding to the nine-order-of-magnitude EMW attenuation (exceeding 99.9999999 % blocking), which is superior to many previous reports about stretchable EMI shielding materials (Table S1). This exceptional retention is enabled by liquid-phase LM bridging that repairs fractured Ag pathways (Fig. 3(d))."
+      },
+      {
+        "paragraph_id": "para0010",
+        "source_quote": "Eutectic liquid metal (LM) was synthesized by combining gallium and indium metals (99.99 %, Dingtai metal materials, China) at a mass ratio of 3:1. The resultant liquid metal was subsequently dispersed in dimethyl formamide (DMF) solvent at a 1:5 mass ratio. Ultrasonic treatment of this mixture was performed using a cell disruptor (30 W) for 5 min, yielding a dispersion of LM microspheres in supernatant liquid. Concurrently, a thermoplastic polyurethane (TPU, Elastollan 1185A10, BASF) solution (25 wt% in DMF) was prepared by dissolving TPU granules in DMF under magnetic stirring for 12 h. The Ag/LM/TPU conductive paste was ultimately fabricated by blending silver flake (3–5 µm, Ningxia Zhongshi New Material Co., LTD, Fig. S1 in Supplementary materials) and LM microspheres (1–10 µm, Fig. S2) with the TPU/DMF solution in designated proportions, respectively."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 2,
+    "material_name": "Ag flakes",
+    "state": "Flakes (3–5 µm)",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.jmst.2025.08.071",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "para0024",
+        "source_quote": "The average SE values exhibit a strain-dependent attenuation across all specimens, primarily attributed to the progressive disruption of conductive pathways and concomitant elevation in electrical resistance induced by tensile deformation. Monolithic S8 films (electrical conductivity is 8.3 × 105 S m−1) exhibit catastrophic EMI shielding failure (Fig. 4(b, c)) where the initial SE value of 102 dB at 0 % strain plummets to only 3 dB at 200 % strain, representing a 97 % reduction in SE that correlates directly with the fragmentation of the Ag conductive network. In contrast, trilayered Ag/LM/TPU films sustain robust EMI shielding performance through hierarchical conduction mechanisms (Fig. 4(d–g)). The S8LM9 film maintains an average SE value of 110 dB up to 100 % strain (< 1 % variation), outperforming S7LM9 (78 dB) and S8LM8 (50 dB) counterparts. Even at 200 % strain, an average SE value of 92 dB was retained, corresponding to the nine-order-of-magnitude EMW attenuation (exceeding 99.9999999 % blocking), which is superior to many previous reports about stretchable EMI shielding materials (Table S1). This exceptional retention is enabled by liquid-phase LM bridging that repairs fractured Ag pathways (Fig. 3(d))."
+      },
+      {
+        "paragraph_id": "para0010",
+        "source_quote": "Eutectic liquid metal (LM) was synthesized by combining gallium and indium metals (99.99 %, Dingtai metal materials, China) at a mass ratio of 3:1. The resultant liquid metal was subsequently dispersed in dimethyl formamide (DMF) solvent at a 1:5 mass ratio. Ultrasonic treatment of this mixture was performed using a cell disruptor (30 W) for 5 min, yielding a dispersion of LM microspheres in supernatant liquid. Concurrently, a thermoplastic polyurethane (TPU, Elastollan 1185A10, BASF) solution (25 wt% in DMF) was prepared by dissolving TPU granules in DMF under magnetic stirring for 12 h. The Ag/LM/TPU conductive paste was ultimately fabricated by blending silver flake (3–5 µm, Ningxia Zhongshi New Material Co., LTD, Fig. S1 in Supplementary materials) and LM microspheres (1–10 µm, Fig. S2) with the TPU/DMF solution in designated proportions, respectively."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 2,
+    "material_name": "Ga-In liquid metal",
+    "state": "Microspheres dispersed in DMF after ultrasonication",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.jmst.2025.08.071",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "para0024",
+        "source_quote": "The average SE values exhibit a strain-dependent attenuation across all specimens, primarily attributed to the progressive disruption of conductive pathways and concomitant elevation in electrical resistance induced by tensile deformation. Monolithic S8 films (electrical conductivity is 8.3 × 105 S m−1) exhibit catastrophic EMI shielding failure (Fig. 4(b, c)) where the initial SE value of 102 dB at 0 % strain plummets to only 3 dB at 200 % strain, representing a 97 % reduction in SE that correlates directly with the fragmentation of the Ag conductive network. In contrast, trilayered Ag/LM/TPU films sustain robust EMI shielding performance through hierarchical conduction mechanisms (Fig. 4(d–g)). The S8LM9 film maintains an average SE value of 110 dB up to 100 % strain (< 1 % variation), outperforming S7LM9 (78 dB) and S8LM8 (50 dB) counterparts. Even at 200 % strain, an average SE value of 92 dB was retained, corresponding to the nine-order-of-magnitude EMW attenuation (exceeding 99.9999999 % blocking), which is superior to many previous reports about stretchable EMI shielding materials (Table S1). This exceptional retention is enabled by liquid-phase LM bridging that repairs fractured Ag pathways (Fig. 3(d))."
+      },
+      {
+        "paragraph_id": "para0010",
+        "source_quote": "Eutectic liquid metal (LM) was synthesized by combining gallium and indium metals (99.99 %, Dingtai metal materials, China) at a mass ratio of 3:1. The resultant liquid metal was subsequently dispersed in dimethyl formamide (DMF) solvent at a 1:5 mass ratio. Ultrasonic treatment of this mixture was performed using a cell disruptor (30 W) for 5 min, yielding a dispersion of LM microspheres in supernatant liquid. Concurrently, a thermoplastic polyurethane (TPU, Elastollan 1185A10, BASF) solution (25 wt% in DMF) was prepared by dissolving TPU granules in DMF under magnetic stirring for 12 h. The Ag/LM/TPU conductive paste was ultimately fabricated by blending silver flake (3–5 µm, Ningxia Zhongshi New Material Co., LTD, Fig. S1 in Supplementary materials) and LM microspheres (1–10 µm, Fig. S2) with the TPU/DMF solution in designated proportions, respectively."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 3,
+    "material_name": "MWCNT",
+    "state": "Nanotubes, 5–15 nm diameter and 30–50 µm length",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.coco.2026.102766",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0115",
+        "source_quote": "The complex permittivity (εr = ε′-jε'′) and EMI SE of EP/PVP30/MC foams after treated by EDOT and NH4OH at K-band are shown in Fig. 4 . As illustrated in Fig. 4a, the real permittivity (ε′) of EP/PVP30/MC foams (step Ⅱ) maintains positive over the 18-26.5 GHz frequency range at low FeCl3 concentration. However, when the FeCl3 concentration is higher than 0.2 M, the ε′ changes from positive to negative as the frequency increases, which can be referred to as a typical epsilon-negative (EN, ε′ < 0) response of dielectric resonance type [34–36]. The resonance frequency, at which emerges the ε′-near-zero (ENZ, ε′ ≈ 0) state, shifts to the low frequency and the EN bandwidth enlarges as the FeCl3 concentration increases from 0.3 to 0.9 M, attributing to the increased electric dipoles within these composite foams (step Ⅱ). Upon exposure to an electric field, the strong polarization of the internal electric dipoles will trigger an electric dipole resonance, thus resulting in the EN response of the material [34,35]. This resonant state necessitates high energy consumption, which can be evaluated by the imaginary permittivity (ε″) [35]. A high ε″ leads to an excellent ability for material to attenuate and absorb the incident electromagnetic waves (EMW). Furthermore, the ε″ exhibits a gradual descent as frequency escalates when the FeCl3 concentration surpasses 0.2 M and this reduction trend becomes more obviously at high FeCl3 concentration (Fig. 4b), meaning the enhanced conduction loss [36]. This result is attributed to the formation of “island-chain” segregated conductive networks in the foam skeleton beyond a critical FeCl3 concentration (Fig. 4h). Denser PEDOT/MC networks are formed at higher FeCl3 concentration, endowing such foams with higher conductivity for attenuating EMW. Therefore, the total EMI SE (SET) of EP/PVP30/MC foams (step Ⅱ) shows an obvious percolation effect as a function of FeCl3 concentration and the threshold value is 0.2 M (Fig. 4g). At the percolation threshold, the SET value widely changes with a mild difference in the FeCl3 solution absorption, depending on whether to establish the strong PEDOT/MC networks in the foam skeleton for electron transport. When the FeCl3 concentration increases to 0.3 M, a significantly increased SET of 32.15 dB is achieved due to the formation of robust PEDOT/MC conductive networks. The SET then gradually increases to 42.83 dB as the FeCl3 concentration further increases to 0.9 M, showing a comparable EMI shielding performance as previous reports [1,2,7,37–41] (Table S1). As shown in Fig. 4c, irrespective of the FeCl3 concentration (≥0.3 M), the SEA is much higher than SER and the effective absorbance (Aeff) of the entered EMW is higher than 99.5%, meaning the absorption is the dominant attenuation mechanism for EMI shielding [1–3,31]. Except above-mentioned super-high polarization loss and conduction loss, the multiple reflection and scattering of EMW in the closed-cells can play an important role to enhance the absorption of EMW (Fig. 4h) [1–3,31,37]."
+      },
+      {
+        "paragraph_id": "p0050",
+        "source_quote": "Epoxy powder composed of bisphenol-A epoxy resin, hardener MeTHPA and curing aid DMP-30 was fabricated in our laboratory [28,29]. Polyvinyl pyrrolidone (PVP, K25) was provided by Shanghai Gongbike New Material Company, China. 3,4-Ethylenedioxythiophene (EDOT, 97%) monomer, iron (III) chloride (FeCl3, 99%), hydrochloric acid (HCl, 36-38%) and aqueous ammonia (NH4OH, 25-28%) were purchased from Aladdin Reagent Company. Multi-walled carbon nanotube (MWCNT, 99%) with a diameter of 5-15 nm and a length of 30-50 μm was provided by Chengdu Institute of Organic Chemistry, Chinese Academy of Sciences. Carbon black (CB) with an average diameter of 40 nm was purchased from Tianjin Huayuan Company, China. The chemical foaming agent (CFA, 3,7-dinitro-1,3,5,7-tetraazobicyclonononane) was purchased from Guangzhou Longsheng Technology Company, China."
+      },
+      {
+        "paragraph_id": "p0055",
+        "source_quote": "A two-step foaming process was used to prepare microcellular epoxy composite foams [29]. First, the epoxy powder, PVP, carbon nanofillers, and CFA (1 wt% of EP/PVP weight) were ball-milled at a speed of 600 rpm for 12 min. Subsequently, the hybrid powder with accurate weight was compressed into a dense tablet with a diameter of 35 mm at room temperature. Finally, the resulting tablet was placed into a mold with a fixed cavity of 35.5 mm × 8 mm (diameter and height, respectively) for the two-step foaming. That involved (a) foaming the tablet within the mold in an oven at 90 °C for 45 min to obtain a preformed foam with a fixed density of 0.6 g/cm3 after demoulding, (b) foaming the preformed foam again on a glass sheet in an oven at 110 °C for 3 h, and post-curing it at 150 °C and 200 °C both for 2 h, respectively. The components of epoxy composite foams were listed in Table 1 ."
+      },
+      {
+        "paragraph_id": "p0060",
+        "source_quote": "A three-step method was used to in-situ formation of PEDOT/Fe3O4 composites in the closed-cells of epoxy composite foams (Fig. 2a). Firstly, the samples were immersed into aqueous solution of FeCl3 for 48 h (step Ⅰ). After the samples were dried in an oven at 35 °C overnight, the obtained samples were placed into an airtight container containing EDOT monomer at 100 °C for 3 h (step Ⅱ). The EDOT was used as received and its dosage was about 6 times of sample weight. Finally, the above samples were treated by aqueous ammonia (NH4OH) in the same container at 70 °C for 1 h (step Ⅲ). The mass fraction of NH4OH was 5-5.6% and its dosage was about 10 times of sample weight. EP/PVP30/MC foams were chose to discuss the effect of FeCl3 concentration. The FeCl3 concentration was fixed at 0.3 M when analyzing the effect of material components. Epoxy composite foams after EDOT (step Ⅱ) and NH4OH (step Ⅲ) treatment were respectively marked as EDOT-x and NH3-x, in which x represented the FeCl3 concentration used in step Ⅰ."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 3,
+    "material_name": "carbon black",
+    "state": "Particles with average diameter 40 nm",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.coco.2026.102766",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0115",
+        "source_quote": "The complex permittivity (εr = ε′-jε'′) and EMI SE of EP/PVP30/MC foams after treated by EDOT and NH4OH at K-band are shown in Fig. 4 . As illustrated in Fig. 4a, the real permittivity (ε′) of EP/PVP30/MC foams (step Ⅱ) maintains positive over the 18-26.5 GHz frequency range at low FeCl3 concentration. However, when the FeCl3 concentration is higher than 0.2 M, the ε′ changes from positive to negative as the frequency increases, which can be referred to as a typical epsilon-negative (EN, ε′ < 0) response of dielectric resonance type [34–36]. The resonance frequency, at which emerges the ε′-near-zero (ENZ, ε′ ≈ 0) state, shifts to the low frequency and the EN bandwidth enlarges as the FeCl3 concentration increases from 0.3 to 0.9 M, attributing to the increased electric dipoles within these composite foams (step Ⅱ). Upon exposure to an electric field, the strong polarization of the internal electric dipoles will trigger an electric dipole resonance, thus resulting in the EN response of the material [34,35]. This resonant state necessitates high energy consumption, which can be evaluated by the imaginary permittivity (ε″) [35]. A high ε″ leads to an excellent ability for material to attenuate and absorb the incident electromagnetic waves (EMW). Furthermore, the ε″ exhibits a gradual descent as frequency escalates when the FeCl3 concentration surpasses 0.2 M and this reduction trend becomes more obviously at high FeCl3 concentration (Fig. 4b), meaning the enhanced conduction loss [36]. This result is attributed to the formation of “island-chain” segregated conductive networks in the foam skeleton beyond a critical FeCl3 concentration (Fig. 4h). Denser PEDOT/MC networks are formed at higher FeCl3 concentration, endowing such foams with higher conductivity for attenuating EMW. Therefore, the total EMI SE (SET) of EP/PVP30/MC foams (step Ⅱ) shows an obvious percolation effect as a function of FeCl3 concentration and the threshold value is 0.2 M (Fig. 4g). At the percolation threshold, the SET value widely changes with a mild difference in the FeCl3 solution absorption, depending on whether to establish the strong PEDOT/MC networks in the foam skeleton for electron transport. When the FeCl3 concentration increases to 0.3 M, a significantly increased SET of 32.15 dB is achieved due to the formation of robust PEDOT/MC conductive networks. The SET then gradually increases to 42.83 dB as the FeCl3 concentration further increases to 0.9 M, showing a comparable EMI shielding performance as previous reports [1,2,7,37–41] (Table S1). As shown in Fig. 4c, irrespective of the FeCl3 concentration (≥0.3 M), the SEA is much higher than SER and the effective absorbance (Aeff) of the entered EMW is higher than 99.5%, meaning the absorption is the dominant attenuation mechanism for EMI shielding [1–3,31]. Except above-mentioned super-high polarization loss and conduction loss, the multiple reflection and scattering of EMW in the closed-cells can play an important role to enhance the absorption of EMW (Fig. 4h) [1–3,31,37]."
+      },
+      {
+        "paragraph_id": "p0050",
+        "source_quote": "Epoxy powder composed of bisphenol-A epoxy resin, hardener MeTHPA and curing aid DMP-30 was fabricated in our laboratory [28,29]. Polyvinyl pyrrolidone (PVP, K25) was provided by Shanghai Gongbike New Material Company, China. 3,4-Ethylenedioxythiophene (EDOT, 97%) monomer, iron (III) chloride (FeCl3, 99%), hydrochloric acid (HCl, 36-38%) and aqueous ammonia (NH4OH, 25-28%) were purchased from Aladdin Reagent Company. Multi-walled carbon nanotube (MWCNT, 99%) with a diameter of 5-15 nm and a length of 30-50 μm was provided by Chengdu Institute of Organic Chemistry, Chinese Academy of Sciences. Carbon black (CB) with an average diameter of 40 nm was purchased from Tianjin Huayuan Company, China. The chemical foaming agent (CFA, 3,7-dinitro-1,3,5,7-tetraazobicyclonononane) was purchased from Guangzhou Longsheng Technology Company, China."
+      },
+      {
+        "paragraph_id": "p0055",
+        "source_quote": "A two-step foaming process was used to prepare microcellular epoxy composite foams [29]. First, the epoxy powder, PVP, carbon nanofillers, and CFA (1 wt% of EP/PVP weight) were ball-milled at a speed of 600 rpm for 12 min. Subsequently, the hybrid powder with accurate weight was compressed into a dense tablet with a diameter of 35 mm at room temperature. Finally, the resulting tablet was placed into a mold with a fixed cavity of 35.5 mm × 8 mm (diameter and height, respectively) for the two-step foaming. That involved (a) foaming the tablet within the mold in an oven at 90 °C for 45 min to obtain a preformed foam with a fixed density of 0.6 g/cm3 after demoulding, (b) foaming the preformed foam again on a glass sheet in an oven at 110 °C for 3 h, and post-curing it at 150 °C and 200 °C both for 2 h, respectively. The components of epoxy composite foams were listed in Table 1 ."
+      },
+      {
+        "paragraph_id": "p0060",
+        "source_quote": "A three-step method was used to in-situ formation of PEDOT/Fe3O4 composites in the closed-cells of epoxy composite foams (Fig. 2a). Firstly, the samples were immersed into aqueous solution of FeCl3 for 48 h (step Ⅰ). After the samples were dried in an oven at 35 °C overnight, the obtained samples were placed into an airtight container containing EDOT monomer at 100 °C for 3 h (step Ⅱ). The EDOT was used as received and its dosage was about 6 times of sample weight. Finally, the above samples were treated by aqueous ammonia (NH4OH) in the same container at 70 °C for 1 h (step Ⅲ). The mass fraction of NH4OH was 5-5.6% and its dosage was about 10 times of sample weight. EP/PVP30/MC foams were chose to discuss the effect of FeCl3 concentration. The FeCl3 concentration was fixed at 0.3 M when analyzing the effect of material components. Epoxy composite foams after EDOT (step Ⅱ) and NH4OH (step Ⅲ) treatment were respectively marked as EDOT-x and NH3-x, in which x represented the FeCl3 concentration used in step Ⅰ."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 3,
+    "material_name": "PEDOT",
+    "state": "In-situ-polymerized conducting phase in the closed-cell foam after EDOT treatment (step II); before NH3 treatment",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.coco.2026.102766",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0115",
+        "source_quote": "The complex permittivity (εr = ε′-jε'′) and EMI SE of EP/PVP30/MC foams after treated by EDOT and NH4OH at K-band are shown in Fig. 4 . As illustrated in Fig. 4a, the real permittivity (ε′) of EP/PVP30/MC foams (step Ⅱ) maintains positive over the 18-26.5 GHz frequency range at low FeCl3 concentration. However, when the FeCl3 concentration is higher than 0.2 M, the ε′ changes from positive to negative as the frequency increases, which can be referred to as a typical epsilon-negative (EN, ε′ < 0) response of dielectric resonance type [34–36]. The resonance frequency, at which emerges the ε′-near-zero (ENZ, ε′ ≈ 0) state, shifts to the low frequency and the EN bandwidth enlarges as the FeCl3 concentration increases from 0.3 to 0.9 M, attributing to the increased electric dipoles within these composite foams (step Ⅱ). Upon exposure to an electric field, the strong polarization of the internal electric dipoles will trigger an electric dipole resonance, thus resulting in the EN response of the material [34,35]. This resonant state necessitates high energy consumption, which can be evaluated by the imaginary permittivity (ε″) [35]. A high ε″ leads to an excellent ability for material to attenuate and absorb the incident electromagnetic waves (EMW). Furthermore, the ε″ exhibits a gradual descent as frequency escalates when the FeCl3 concentration surpasses 0.2 M and this reduction trend becomes more obviously at high FeCl3 concentration (Fig. 4b), meaning the enhanced conduction loss [36]. This result is attributed to the formation of “island-chain” segregated conductive networks in the foam skeleton beyond a critical FeCl3 concentration (Fig. 4h). Denser PEDOT/MC networks are formed at higher FeCl3 concentration, endowing such foams with higher conductivity for attenuating EMW. Therefore, the total EMI SE (SET) of EP/PVP30/MC foams (step Ⅱ) shows an obvious percolation effect as a function of FeCl3 concentration and the threshold value is 0.2 M (Fig. 4g). At the percolation threshold, the SET value widely changes with a mild difference in the FeCl3 solution absorption, depending on whether to establish the strong PEDOT/MC networks in the foam skeleton for electron transport. When the FeCl3 concentration increases to 0.3 M, a significantly increased SET of 32.15 dB is achieved due to the formation of robust PEDOT/MC conductive networks. The SET then gradually increases to 42.83 dB as the FeCl3 concentration further increases to 0.9 M, showing a comparable EMI shielding performance as previous reports [1,2,7,37–41] (Table S1). As shown in Fig. 4c, irrespective of the FeCl3 concentration (≥0.3 M), the SEA is much higher than SER and the effective absorbance (Aeff) of the entered EMW is higher than 99.5%, meaning the absorption is the dominant attenuation mechanism for EMI shielding [1–3,31]. Except above-mentioned super-high polarization loss and conduction loss, the multiple reflection and scattering of EMW in the closed-cells can play an important role to enhance the absorption of EMW (Fig. 4h) [1–3,31,37]."
+      },
+      {
+        "paragraph_id": "p0050",
+        "source_quote": "Epoxy powder composed of bisphenol-A epoxy resin, hardener MeTHPA and curing aid DMP-30 was fabricated in our laboratory [28,29]. Polyvinyl pyrrolidone (PVP, K25) was provided by Shanghai Gongbike New Material Company, China. 3,4-Ethylenedioxythiophene (EDOT, 97%) monomer, iron (III) chloride (FeCl3, 99%), hydrochloric acid (HCl, 36-38%) and aqueous ammonia (NH4OH, 25-28%) were purchased from Aladdin Reagent Company. Multi-walled carbon nanotube (MWCNT, 99%) with a diameter of 5-15 nm and a length of 30-50 μm was provided by Chengdu Institute of Organic Chemistry, Chinese Academy of Sciences. Carbon black (CB) with an average diameter of 40 nm was purchased from Tianjin Huayuan Company, China. The chemical foaming agent (CFA, 3,7-dinitro-1,3,5,7-tetraazobicyclonononane) was purchased from Guangzhou Longsheng Technology Company, China."
+      },
+      {
+        "paragraph_id": "p0055",
+        "source_quote": "A two-step foaming process was used to prepare microcellular epoxy composite foams [29]. First, the epoxy powder, PVP, carbon nanofillers, and CFA (1 wt% of EP/PVP weight) were ball-milled at a speed of 600 rpm for 12 min. Subsequently, the hybrid powder with accurate weight was compressed into a dense tablet with a diameter of 35 mm at room temperature. Finally, the resulting tablet was placed into a mold with a fixed cavity of 35.5 mm × 8 mm (diameter and height, respectively) for the two-step foaming. That involved (a) foaming the tablet within the mold in an oven at 90 °C for 45 min to obtain a preformed foam with a fixed density of 0.6 g/cm3 after demoulding, (b) foaming the preformed foam again on a glass sheet in an oven at 110 °C for 3 h, and post-curing it at 150 °C and 200 °C both for 2 h, respectively. The components of epoxy composite foams were listed in Table 1 ."
+      },
+      {
+        "paragraph_id": "p0060",
+        "source_quote": "A three-step method was used to in-situ formation of PEDOT/Fe3O4 composites in the closed-cells of epoxy composite foams (Fig. 2a). Firstly, the samples were immersed into aqueous solution of FeCl3 for 48 h (step Ⅰ). After the samples were dried in an oven at 35 °C overnight, the obtained samples were placed into an airtight container containing EDOT monomer at 100 °C for 3 h (step Ⅱ). The EDOT was used as received and its dosage was about 6 times of sample weight. Finally, the above samples were treated by aqueous ammonia (NH4OH) in the same container at 70 °C for 1 h (step Ⅲ). The mass fraction of NH4OH was 5-5.6% and its dosage was about 10 times of sample weight. EP/PVP30/MC foams were chose to discuss the effect of FeCl3 concentration. The FeCl3 concentration was fixed at 0.3 M when analyzing the effect of material components. Epoxy composite foams after EDOT (step Ⅱ) and NH4OH (step Ⅲ) treatment were respectively marked as EDOT-x and NH3-x, in which x represented the FeCl3 concentration used in step Ⅰ."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 4,
+    "material_name": "ZD/BZIF/A@MX",
+    "state": "Preformed zinc/dopamine-functionalized BZIF/APTES-functionalized V2C MXene hybrid; washed and dried at 86 °C",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.jtice.2026.106633",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "para0046",
+        "source_quote": "The main parameter of evaluation of EMI shielding potential is the calculation of shielding effectiveness (SE) for five prepared film samples of E-Pure, E-BZIF, E-V2C, E-BZIF/A@MX, and E-ZD/BZIF/A@MX to find the optimum sample with further EM waves attenuation (see Fig. 6 -a, 6-b, 6-c). Epoxy resins are widely utilized as a matrix in the synthesis of polymeric composites with EMI shielding capability [17]. Dispersion of nanocomposites into epoxy resin improves mechanical resistance, chemical stability, and processing facility in EMI shielding performance. Adding nano-fillers compensates electrical insulation of epoxy resin. Total shielding effectiveness is stated by SET and demonstrated by the magnitude of blocked incoming waves. According to Figs. 6-a, 6-b, 6-c, EMI SET of E-Pure, E-BZIF, E-V2C, E-BZIF/A@MX, and E-ZD/BZIF/A@MX was calculated 2.0, 7.0, 28, 33, and 47 dB, respectively, in the frequency region of X-band. E-ZD/BZIF/A@MX demonstrated better SET than other samples due to more porosity. This upward elevation in SET is related to the synergistic effects of added nano-fillers and ZnO/dopamine complexes with a blending of conductive nature, porous structure, and intercalated network, which dissipate electromagnetic waves (EMW) and enhance mobile charge carriers effectively."
+      },
+      {
+        "paragraph_id": "para0047",
+        "source_quote": "According to Fig. 6-b, EMI SEA of E-Pure, E-BZIF, E-V2C, E-BZIF/A@MX, and E-ZD/BZIF/A@MX was calculated at 0.92, 5.5, 22.4, 26, and 37 dB, respectively, in the frequency region of X-band. It was concluded that the dominant mechanistic route of EMI Shielding was absorption, which resulted from EMW attenuation rather than reflection. This mechanistic route diminishes secondary reflections and facilitates the entrance and absorption of EMW into the material by reaching free space impedance. The results confirm that E-ZD/BZIF/A@MX as EMI shielding is frequency independent and demonstrates shielding performance in the broadband frequency domain."
+      },
+      {
+        "paragraph_id": "para0018",
+        "source_quote": "To synthesize V₂C MXene from its V2AlC MAX phase precursor, a selective etching strategy was employed [48]. Specifically, 0.5 g of MAX powder was gradually introduced over approximately 5 min into a polypropylene container holding 20 mL of HCl (conc) and 0.55 g of LiF powder. The resulting suspension was stirred at 38 °C for 72 h at 500 rpm continuously to facilitate the removal of the aluminum atomic layer. After etching, the reaction mixture was transferred into centrifuge tubes and centrifuged at 4000 rpm for 5 min to collect the sediment. To promote delamination and enhance the purity of the V₂C layers, the sediment was successively washed twice with dilute hydrochloric acid, four times with ethanol, four times with an ethanol-water mixture (1:1), and approximately twenty times with DI water to reach the neutral pH. Then, the final material was treated with ultrasonication under a nitrogen atmosphere to further exfoliate the layered structure. A probe-type ultrasonic system was employed for 10 min, operating at one-minute on/off cycles. The delaminated product was washed and rinsed twice with ethanol, placed into a Petri dish to dry under vacuum at 70 °C for 4 h. To introduce surface functional groups, the obtained few-layer V₂C-MXene was silanized. At this point, 1.0 g of the exfoliated V₂C was homogeneously suspended in a 60 mL solution of absolute ethanol and water (v/v = 20:1) containing a 1.0 mL portion of APTES. The mixture was agitated at 25 °C for 24 h, followed by thermal treatment at 85 °C for 1 hour to complete the grafting process. The obtained silanized compound was isolated by centrifugation and washed with a 60:40 v/v mixture of ethanol and water to remove residual silane species. The synthesized product is composed of APTES-functionalized V₂C nanosheets, hereafter referred to as A@MX (see Scheme 1)."
+      },
+      {
+        "paragraph_id": "para0019",
+        "source_quote": "To fabricate the BZIF/A@MX nanohybrid, 1.0 g of the previously prepared APTES-functionalized V2C MXene (A@MX) was suspended in 10 mL of methanol and sonicated for 5 min to ensure uniform exfoliation and dispersion. Separately, 0.125 g of cobalt(II) acetate tetrahydrate and 0.12 g of zinc(II) acetate dihydrate were each brought into solution in 3.3 g of methanol. The two metal precursor solutions were then combined and ultrasonicated once more to facilitate the intercalation of Co²⁺ and Zn²⁺ ions into the interlayer spaces of the MXene sheets. In another reaction vessel, 0.25 g of bIm was dispersed in a solvent mixture composed of 6.5 g of toluene, 9.3 g of methanol, and 1.27 g of ammonium hydroxide. Stirring was applied to the solution at 25 °C for 15 min to activate the ligand. The prepared ligand solution was subsequently added to the metal-ion-loaded MXene dispersion and stirred continuously at ambient temperature for 24 h, following a sol–sol-gel-assisted assembly route. During this step, the reaction mixture gradually turned dark blue, indicating coordination complex formation and nucleation of the framework on the surface of the MXene. To improve the integration between the bimetallic ZIF and the MXene matrix, the prepared suspension was poured into a Teflon-lined autoclave and followed by hydrothermal treatment at 140 °C for 6 h. Upon completion, the resulting solid was collected, rinsed thoroughly with methanol (four times) to remove residual impurities, and dried at 85 °C to yield the final BZIF/A@MX composite (see Scheme 1)."
+      },
+      {
+        "paragraph_id": "para0020",
+        "source_quote": "To functionalize the BZIF/A@MX nanocomposite with scatterings (i.e., Zinc/Dopamine), 0.1 g of the as-synthesized BZIF/A@MX was suspended in 50 mL of DI water by magnetic stirring for 1 hour. Separately, a solution containing 0.6 g of zinc nitrate hexahydrate and dopamine hydrochloride (1:1 mass ratio) was prepared in 50 mL of water, and the pH was adjusted to ∼7. Then, the two solutions were mixed in an Erlenmeyer flask and magnetically stirred under vacuum at room temperature for 1 hour to facilitate coordination and surface deposition. The resulting precipitate was collected, washed four times with DI water/methanol, and followed by drying at 86 °C. The synthesized product was designated as ZD/BZIF/A@MX (see Scheme 1)."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 5,
+    "material_name": "TLCP microfibers",
+    "state": "6-aminohexanoic-acid-treated microfibers in the cold-pressed MXene-TLCP membrane",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.compositesa.2026.109673",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0180",
+        "source_quote": "The EMI shielding performance of the MXene-TLCP composite membranes is strongly governed by their architecture, which is in turn influenced by the pressing temperature (25 °C vs. 260 °C). As shown in Fig. 9a-d , both cold-pressed and hot-pressed membranes exhibit stable shielding effectiveness across the X-band frequency range (8.2–12.4 GHz), with only minor frequency dependence. For samples of identical thickness, the shielding effectiveness increases monotonically with MXene loading. In the cold-pressed series (thickness ∼ 0.150 mm), the total shielding effectiveness (SET) reaches 14.8 dB, 29.5 dB, and 36.7 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. Correspondingly, the hot-pressed membranes (thickness ∼ 0.125 mm) exhibit SET values of 13.2 dB, 25.3 dB, and 35.4 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. To enable meaningful comparison between samples with different thicknesses and densities, the shielding performance was further evaluated using the surface-specific shielding effectiveness normalized by thickness (SSE/t) [34–37]. Owing to their low bulk density (0.70–0.85 g/cm3) and thin geometry, the 50 wt% MXene-TLCP membrane achieves a high SSE/t value of 3495.2 dB·cm2·g−1, while the corresponding hot-pressed sample reaches 3331.8 dB·cm2·g−1 (Fig. 9e). The EMI shielding performance of the cold-pressed membranes can be attributed primarily to (i) their higher electrical conductivity, which facilitates effective dissipation of incident electromagnetic energy, and (ii) their relatively porous microstructure, which increases internal scattering events and prolongs the propagation path of electromagnetic waves within the material. Both reflection (SER) and absorption (SEA) contribute to the overall shielding behavior."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Ti3AlC2 MAX phase was prepared by mixing Ti powder (325 mesh, 99.5%, Rhawn Reagent), Al powder (100–200 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.), and graphite powder (325 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.) in a molar ratio of 3:1.1:1.88. [29–31] The mixture was sintered at 1550 °C for 140 min under an Ar atmosphere. Ti3C2Tx MXene was synthesized following a previously reported method. In brief, 0.3 g of Ti3AlC2 was slowly added to an etchant containing 0.48 g LiCl (98.5%, Sinopharm) and 6 mL 9 M HCl (diluted from 12 M). The reaction proceeded at 35 °C for 36 h under stirring (200 rpm). The product was washed with deionized water 4–5 times until pH≈7, redispersed in 20 mL deionized water, manually shaken for 15 min, ultrasonicated for 10 min, and mechanically shaked for 1 h. Finally, the suspension was centrifuged at 3500 rpm for 30 min, and the MXene concentration was determined."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "TLCP fibers were cut into short segments and blended with deionized water in a liquid-phase emulsification crusher for 60 min to obtain TLCP microfibers."
+      },
+      {
+        "paragraph_id": "p0045",
+        "source_quote": "For modified composites, 100 mg of TLCP microfibers was dispersed in 20 mL acetic acid, followed by the addition of 2.5 mL of 20 mg/mL 6-aminohexanoic acid. After stirring for 12 h, MXene solution was added dropwise and stirred for another 12 h. The suspension was vacuum-filtered and dried. The resulting membranes were pressed under a pressure of 10 MPa for 5 min, either at 25 °C (cold pressing) or 260 °C (hot pressing). The obtained membranes exhibited uniform thicknesses of ∼ 0.150 mm for cold-pressed samples and ∼ 0.125 mm for hot-pressed samples, respectively. Samples were labeled x%MXene-TLCP (cold-pressed) or H-x%MXene-TLCP (hot-pressed), where x = 15, 30, or 50 wt%."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 5,
+    "material_name": "Ti3C2Tx MXene",
+    "state": "MXene phase assembled with 6-aminohexanoic-acid-treated TLCP microfibers in the cold-pressed membrane",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.compositesa.2026.109673",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0180",
+        "source_quote": "The EMI shielding performance of the MXene-TLCP composite membranes is strongly governed by their architecture, which is in turn influenced by the pressing temperature (25 °C vs. 260 °C). As shown in Fig. 9a-d , both cold-pressed and hot-pressed membranes exhibit stable shielding effectiveness across the X-band frequency range (8.2–12.4 GHz), with only minor frequency dependence. For samples of identical thickness, the shielding effectiveness increases monotonically with MXene loading. In the cold-pressed series (thickness ∼ 0.150 mm), the total shielding effectiveness (SET) reaches 14.8 dB, 29.5 dB, and 36.7 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. Correspondingly, the hot-pressed membranes (thickness ∼ 0.125 mm) exhibit SET values of 13.2 dB, 25.3 dB, and 35.4 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. To enable meaningful comparison between samples with different thicknesses and densities, the shielding performance was further evaluated using the surface-specific shielding effectiveness normalized by thickness (SSE/t) [34–37]. Owing to their low bulk density (0.70–0.85 g/cm3) and thin geometry, the 50 wt% MXene-TLCP membrane achieves a high SSE/t value of 3495.2 dB·cm2·g−1, while the corresponding hot-pressed sample reaches 3331.8 dB·cm2·g−1 (Fig. 9e). The EMI shielding performance of the cold-pressed membranes can be attributed primarily to (i) their higher electrical conductivity, which facilitates effective dissipation of incident electromagnetic energy, and (ii) their relatively porous microstructure, which increases internal scattering events and prolongs the propagation path of electromagnetic waves within the material. Both reflection (SER) and absorption (SEA) contribute to the overall shielding behavior."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Ti3AlC2 MAX phase was prepared by mixing Ti powder (325 mesh, 99.5%, Rhawn Reagent), Al powder (100–200 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.), and graphite powder (325 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.) in a molar ratio of 3:1.1:1.88. [29–31] The mixture was sintered at 1550 °C for 140 min under an Ar atmosphere. Ti3C2Tx MXene was synthesized following a previously reported method. In brief, 0.3 g of Ti3AlC2 was slowly added to an etchant containing 0.48 g LiCl (98.5%, Sinopharm) and 6 mL 9 M HCl (diluted from 12 M). The reaction proceeded at 35 °C for 36 h under stirring (200 rpm). The product was washed with deionized water 4–5 times until pH≈7, redispersed in 20 mL deionized water, manually shaken for 15 min, ultrasonicated for 10 min, and mechanically shaked for 1 h. Finally, the suspension was centrifuged at 3500 rpm for 30 min, and the MXene concentration was determined."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "TLCP fibers were cut into short segments and blended with deionized water in a liquid-phase emulsification crusher for 60 min to obtain TLCP microfibers."
+      },
+      {
+        "paragraph_id": "p0045",
+        "source_quote": "For modified composites, 100 mg of TLCP microfibers was dispersed in 20 mL acetic acid, followed by the addition of 2.5 mL of 20 mg/mL 6-aminohexanoic acid. After stirring for 12 h, MXene solution was added dropwise and stirred for another 12 h. The suspension was vacuum-filtered and dried. The resulting membranes were pressed under a pressure of 10 MPa for 5 min, either at 25 °C (cold pressing) or 260 °C (hot pressing). The obtained membranes exhibited uniform thicknesses of ∼ 0.150 mm for cold-pressed samples and ∼ 0.125 mm for hot-pressed samples, respectively. Samples were labeled x%MXene-TLCP (cold-pressed) or H-x%MXene-TLCP (hot-pressed), where x = 15, 30, or 50 wt%."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 5,
+    "material_name": "6-aminohexanoic acid",
+    "state": "Coupling treatment applied from 2.5 mL of 20 mg/mL formulation to 100 mg TLCP microfibers",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.compositesa.2026.109673",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0180",
+        "source_quote": "The EMI shielding performance of the MXene-TLCP composite membranes is strongly governed by their architecture, which is in turn influenced by the pressing temperature (25 °C vs. 260 °C). As shown in Fig. 9a-d , both cold-pressed and hot-pressed membranes exhibit stable shielding effectiveness across the X-band frequency range (8.2–12.4 GHz), with only minor frequency dependence. For samples of identical thickness, the shielding effectiveness increases monotonically with MXene loading. In the cold-pressed series (thickness ∼ 0.150 mm), the total shielding effectiveness (SET) reaches 14.8 dB, 29.5 dB, and 36.7 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. Correspondingly, the hot-pressed membranes (thickness ∼ 0.125 mm) exhibit SET values of 13.2 dB, 25.3 dB, and 35.4 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. To enable meaningful comparison between samples with different thicknesses and densities, the shielding performance was further evaluated using the surface-specific shielding effectiveness normalized by thickness (SSE/t) [34–37]. Owing to their low bulk density (0.70–0.85 g/cm3) and thin geometry, the 50 wt% MXene-TLCP membrane achieves a high SSE/t value of 3495.2 dB·cm2·g−1, while the corresponding hot-pressed sample reaches 3331.8 dB·cm2·g−1 (Fig. 9e). The EMI shielding performance of the cold-pressed membranes can be attributed primarily to (i) their higher electrical conductivity, which facilitates effective dissipation of incident electromagnetic energy, and (ii) their relatively porous microstructure, which increases internal scattering events and prolongs the propagation path of electromagnetic waves within the material. Both reflection (SER) and absorption (SEA) contribute to the overall shielding behavior."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Ti3AlC2 MAX phase was prepared by mixing Ti powder (325 mesh, 99.5%, Rhawn Reagent), Al powder (100–200 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.), and graphite powder (325 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.) in a molar ratio of 3:1.1:1.88. [29–31] The mixture was sintered at 1550 °C for 140 min under an Ar atmosphere. Ti3C2Tx MXene was synthesized following a previously reported method. In brief, 0.3 g of Ti3AlC2 was slowly added to an etchant containing 0.48 g LiCl (98.5%, Sinopharm) and 6 mL 9 M HCl (diluted from 12 M). The reaction proceeded at 35 °C for 36 h under stirring (200 rpm). The product was washed with deionized water 4–5 times until pH≈7, redispersed in 20 mL deionized water, manually shaken for 15 min, ultrasonicated for 10 min, and mechanically shaked for 1 h. Finally, the suspension was centrifuged at 3500 rpm for 30 min, and the MXene concentration was determined."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "TLCP fibers were cut into short segments and blended with deionized water in a liquid-phase emulsification crusher for 60 min to obtain TLCP microfibers."
+      },
+      {
+        "paragraph_id": "p0045",
+        "source_quote": "For modified composites, 100 mg of TLCP microfibers was dispersed in 20 mL acetic acid, followed by the addition of 2.5 mL of 20 mg/mL 6-aminohexanoic acid. After stirring for 12 h, MXene solution was added dropwise and stirred for another 12 h. The suspension was vacuum-filtered and dried. The resulting membranes were pressed under a pressure of 10 MPa for 5 min, either at 25 °C (cold pressing) or 260 °C (hot pressing). The obtained membranes exhibited uniform thicknesses of ∼ 0.150 mm for cold-pressed samples and ∼ 0.125 mm for hot-pressed samples, respectively. Samples were labeled x%MXene-TLCP (cold-pressed) or H-x%MXene-TLCP (hot-pressed), where x = 15, 30, or 50 wt%."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 6,
+    "material_name": "TLCP microfibers",
+    "state": "6-aminohexanoic-acid-treated microfibers in the cold-pressed MXene-TLCP membrane",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.compositesa.2026.109673",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0145",
+        "source_quote": "Electrical conductivity is a critical functional parameter for assessing the performance of composite membranes in electronic, sensing, and shielding applications. As shown in Fig. 6a , the cold-pressed composites (25 °C) exhibited substantially higher electrical conductivities than their hot-pressed counterparts (260 °C) at equivalent MXene loadings. Specifically, the cold-pressed membranes achieved values of 74.6 S/m (15% MXene-TLCP), 198.4 S/m (30% MXene-TLCP), and 732.6 S/m (50% MXene-TLCP), compared with 62.7 S/m (H-15%MXene-TLCP), 176.6 S/m (H-30%MXene-TLCP), and 466.9 S/m (H-50%MXene-TLCP). This performance gap can be attributed to the optimized interfacial contact in cold pressing, that cold pressing promotes intimate contact between MXene nanosheets and TLCP microfibers, effectively transforming each microfiber into an efficient conductive channel, as confirmed by SEM observations (Figs. 2b-c). Moreover, partial MXene oxidation in hot pressing induces partial oxidation of MXene, which disrupts charge transport and reduces overall conductivity. These temperature-dependent microstructural differences suggest that cold-pressed membranes are better suited for high-conductivity demands, while hot-pressed membranes offer advantages in thermally challenging environments where conductivity requirements are secondary to stability. The composites also demonstrated notable mechanical robustness. As illustrated in Fig. 6, a 5 × 20 mm strip of the 50%MXene-TLCP membrane could load a 200 g weight without visible deformation, reflecting strong load-bearing capability suitable for broader functional applications. Comprehensive mechanical property data for all MXene-TLCP composites are provided in Fig. S4."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Ti3AlC2 MAX phase was prepared by mixing Ti powder (325 mesh, 99.5%, Rhawn Reagent), Al powder (100–200 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.), and graphite powder (325 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.) in a molar ratio of 3:1.1:1.88. [29–31] The mixture was sintered at 1550 °C for 140 min under an Ar atmosphere. Ti3C2Tx MXene was synthesized following a previously reported method. In brief, 0.3 g of Ti3AlC2 was slowly added to an etchant containing 0.48 g LiCl (98.5%, Sinopharm) and 6 mL 9 M HCl (diluted from 12 M). The reaction proceeded at 35 °C for 36 h under stirring (200 rpm). The product was washed with deionized water 4–5 times until pH≈7, redispersed in 20 mL deionized water, manually shaken for 15 min, ultrasonicated for 10 min, and mechanically shaked for 1 h. Finally, the suspension was centrifuged at 3500 rpm for 30 min, and the MXene concentration was determined."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "TLCP fibers were cut into short segments and blended with deionized water in a liquid-phase emulsification crusher for 60 min to obtain TLCP microfibers."
+      },
+      {
+        "paragraph_id": "p0045",
+        "source_quote": "For modified composites, 100 mg of TLCP microfibers was dispersed in 20 mL acetic acid, followed by the addition of 2.5 mL of 20 mg/mL 6-aminohexanoic acid. After stirring for 12 h, MXene solution was added dropwise and stirred for another 12 h. The suspension was vacuum-filtered and dried. The resulting membranes were pressed under a pressure of 10 MPa for 5 min, either at 25 °C (cold pressing) or 260 °C (hot pressing). The obtained membranes exhibited uniform thicknesses of ∼ 0.150 mm for cold-pressed samples and ∼ 0.125 mm for hot-pressed samples, respectively. Samples were labeled x%MXene-TLCP (cold-pressed) or H-x%MXene-TLCP (hot-pressed), where x = 15, 30, or 50 wt%."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 6,
+    "material_name": "Ti3C2Tx MXene",
+    "state": "MXene phase assembled with 6-aminohexanoic-acid-treated TLCP microfibers in the cold-pressed membrane",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.compositesa.2026.109673",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0145",
+        "source_quote": "Electrical conductivity is a critical functional parameter for assessing the performance of composite membranes in electronic, sensing, and shielding applications. As shown in Fig. 6a , the cold-pressed composites (25 °C) exhibited substantially higher electrical conductivities than their hot-pressed counterparts (260 °C) at equivalent MXene loadings. Specifically, the cold-pressed membranes achieved values of 74.6 S/m (15% MXene-TLCP), 198.4 S/m (30% MXene-TLCP), and 732.6 S/m (50% MXene-TLCP), compared with 62.7 S/m (H-15%MXene-TLCP), 176.6 S/m (H-30%MXene-TLCP), and 466.9 S/m (H-50%MXene-TLCP). This performance gap can be attributed to the optimized interfacial contact in cold pressing, that cold pressing promotes intimate contact between MXene nanosheets and TLCP microfibers, effectively transforming each microfiber into an efficient conductive channel, as confirmed by SEM observations (Figs. 2b-c). Moreover, partial MXene oxidation in hot pressing induces partial oxidation of MXene, which disrupts charge transport and reduces overall conductivity. These temperature-dependent microstructural differences suggest that cold-pressed membranes are better suited for high-conductivity demands, while hot-pressed membranes offer advantages in thermally challenging environments where conductivity requirements are secondary to stability. The composites also demonstrated notable mechanical robustness. As illustrated in Fig. 6, a 5 × 20 mm strip of the 50%MXene-TLCP membrane could load a 200 g weight without visible deformation, reflecting strong load-bearing capability suitable for broader functional applications. Comprehensive mechanical property data for all MXene-TLCP composites are provided in Fig. S4."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Ti3AlC2 MAX phase was prepared by mixing Ti powder (325 mesh, 99.5%, Rhawn Reagent), Al powder (100–200 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.), and graphite powder (325 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.) in a molar ratio of 3:1.1:1.88. [29–31] The mixture was sintered at 1550 °C for 140 min under an Ar atmosphere. Ti3C2Tx MXene was synthesized following a previously reported method. In brief, 0.3 g of Ti3AlC2 was slowly added to an etchant containing 0.48 g LiCl (98.5%, Sinopharm) and 6 mL 9 M HCl (diluted from 12 M). The reaction proceeded at 35 °C for 36 h under stirring (200 rpm). The product was washed with deionized water 4–5 times until pH≈7, redispersed in 20 mL deionized water, manually shaken for 15 min, ultrasonicated for 10 min, and mechanically shaked for 1 h. Finally, the suspension was centrifuged at 3500 rpm for 30 min, and the MXene concentration was determined."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "TLCP fibers were cut into short segments and blended with deionized water in a liquid-phase emulsification crusher for 60 min to obtain TLCP microfibers."
+      },
+      {
+        "paragraph_id": "p0045",
+        "source_quote": "For modified composites, 100 mg of TLCP microfibers was dispersed in 20 mL acetic acid, followed by the addition of 2.5 mL of 20 mg/mL 6-aminohexanoic acid. After stirring for 12 h, MXene solution was added dropwise and stirred for another 12 h. The suspension was vacuum-filtered and dried. The resulting membranes were pressed under a pressure of 10 MPa for 5 min, either at 25 °C (cold pressing) or 260 °C (hot pressing). The obtained membranes exhibited uniform thicknesses of ∼ 0.150 mm for cold-pressed samples and ∼ 0.125 mm for hot-pressed samples, respectively. Samples were labeled x%MXene-TLCP (cold-pressed) or H-x%MXene-TLCP (hot-pressed), where x = 15, 30, or 50 wt%."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 6,
+    "material_name": "6-aminohexanoic acid",
+    "state": "Coupling treatment applied from 2.5 mL of 20 mg/mL formulation to 100 mg TLCP microfibers",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "10.1016_j.compositesa.2026.109673",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0145",
+        "source_quote": "Electrical conductivity is a critical functional parameter for assessing the performance of composite membranes in electronic, sensing, and shielding applications. As shown in Fig. 6a , the cold-pressed composites (25 °C) exhibited substantially higher electrical conductivities than their hot-pressed counterparts (260 °C) at equivalent MXene loadings. Specifically, the cold-pressed membranes achieved values of 74.6 S/m (15% MXene-TLCP), 198.4 S/m (30% MXene-TLCP), and 732.6 S/m (50% MXene-TLCP), compared with 62.7 S/m (H-15%MXene-TLCP), 176.6 S/m (H-30%MXene-TLCP), and 466.9 S/m (H-50%MXene-TLCP). This performance gap can be attributed to the optimized interfacial contact in cold pressing, that cold pressing promotes intimate contact between MXene nanosheets and TLCP microfibers, effectively transforming each microfiber into an efficient conductive channel, as confirmed by SEM observations (Figs. 2b-c). Moreover, partial MXene oxidation in hot pressing induces partial oxidation of MXene, which disrupts charge transport and reduces overall conductivity. These temperature-dependent microstructural differences suggest that cold-pressed membranes are better suited for high-conductivity demands, while hot-pressed membranes offer advantages in thermally challenging environments where conductivity requirements are secondary to stability. The composites also demonstrated notable mechanical robustness. As illustrated in Fig. 6, a 5 × 20 mm strip of the 50%MXene-TLCP membrane could load a 200 g weight without visible deformation, reflecting strong load-bearing capability suitable for broader functional applications. Comprehensive mechanical property data for all MXene-TLCP composites are provided in Fig. S4."
+      },
+      {
+        "paragraph_id": "p0030",
+        "source_quote": "Ti3AlC2 MAX phase was prepared by mixing Ti powder (325 mesh, 99.5%, Rhawn Reagent), Al powder (100–200 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.), and graphite powder (325 mesh, 99.5%, Sinopharm Chemical Reagent Co., Ltd.) in a molar ratio of 3:1.1:1.88. [29–31] The mixture was sintered at 1550 °C for 140 min under an Ar atmosphere. Ti3C2Tx MXene was synthesized following a previously reported method. In brief, 0.3 g of Ti3AlC2 was slowly added to an etchant containing 0.48 g LiCl (98.5%, Sinopharm) and 6 mL 9 M HCl (diluted from 12 M). The reaction proceeded at 35 °C for 36 h under stirring (200 rpm). The product was washed with deionized water 4–5 times until pH≈7, redispersed in 20 mL deionized water, manually shaken for 15 min, ultrasonicated for 10 min, and mechanically shaked for 1 h. Finally, the suspension was centrifuged at 3500 rpm for 30 min, and the MXene concentration was determined."
+      },
+      {
+        "paragraph_id": "p0035",
+        "source_quote": "TLCP fibers were cut into short segments and blended with deionized water in a liquid-phase emulsification crusher for 60 min to obtain TLCP microfibers."
+      },
+      {
+        "paragraph_id": "p0045",
+        "source_quote": "For modified composites, 100 mg of TLCP microfibers was dispersed in 20 mL acetic acid, followed by the addition of 2.5 mL of 20 mg/mL 6-aminohexanoic acid. After stirring for 12 h, MXene solution was added dropwise and stirred for another 12 h. The suspension was vacuum-filtered and dried. The resulting membranes were pressed under a pressure of 10 MPa for 5 min, either at 25 °C (cold pressing) or 260 °C (hot pressing). The obtained membranes exhibited uniform thicknesses of ∼ 0.150 mm for cold-pressed samples and ∼ 0.125 mm for hot-pressed samples, respectively. Samples were labeled x%MXene-TLCP (cold-pressed) or H-x%MXene-TLCP (hot-pressed), where x = 15, 30, or 50 wt%."
+      }
+    ]
+  }
+]

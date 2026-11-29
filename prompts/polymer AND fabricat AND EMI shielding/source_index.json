@@ -1,0 +1,146 @@
+{
+ "papers": [
+  {
+   "id": "10.1016_j.ijbiomac.2026.153228",
+   "path": "D:\\investigation\\论文下载代码\\Elsevier_articles_archive\\TS=(polymer AND fabricat AND EMI shielding)\\10.1016_j.ijbiomac.2026.153228.xml"
+  },
+  {
+   "id": "10.1016_j.jmst.2025.08.071",
+   "path": "D:\\investigation\\论文下载代码\\Elsevier_articles_archive\\TS=(polymer AND fabricat AND EMI shielding)\\10.1016_j.jmst.2025.08.071.xml"
+  },
+  {
+   "id": "10.1016_j.coco.2026.102766",
+   "path": "D:\\investigation\\论文下载代码\\Elsevier_articles_archive\\TS=(polymer AND fabricat AND EMI shielding)\\10.1016_j.coco.2026.102766.xml"
+  },
+  {
+   "id": "10.1016_j.jtice.2026.106633",
+   "path": "D:\\investigation\\论文下载代码\\Elsevier_articles_archive\\TS=(polymer AND fabricat AND EMI shielding)\\10.1016_j.jtice.2026.106633.xml"
+  },
+  {
+   "id": "10.1016_j.compositesa.2026.109673",
+   "path": "D:\\investigation\\论文下载代码\\Elsevier_articles_archive\\TS=(polymer AND fabricat AND EMI shielding)\\10.1016_j.compositesa.2026.109673.xml"
+  }
+ ],
+ "examples": [
+  {
+   "skeleton_index": 0,
+   "sample_index": 0,
+   "paper": 0,
+   "performance_paragraph_ids": [
+    "p0100"
+   ],
+   "selected_material_example_indices": [
+    0
+   ]
+  },
+  {
+   "skeleton_index": 1,
+   "sample_index": 1,
+   "paper": 1,
+   "performance_paragraph_ids": [
+    "para0030"
+   ],
+   "selected_material_example_indices": [
+    1
+   ]
+  },
+  {
+   "skeleton_index": 2,
+   "sample_index": 2,
+   "paper": 1,
+   "performance_paragraph_ids": [
+    "para0024"
+   ],
+   "selected_material_example_indices": [
+    1
+   ]
+  },
+  {
+   "skeleton_index": 3,
+   "sample_index": 3,
+   "paper": 3,
+   "performance_paragraph_ids": [
+    "para0046",
+    "para0047"
+   ],
+   "selected_material_example_indices": [
+    3
+   ]
+  },
+  {
+   "skeleton_index": 4,
+   "sample_index": 4,
+   "paper": 4,
+   "performance_paragraph_ids": [
+    "p0180"
+   ],
+   "selected_material_example_indices": [
+    4,
+    5
+   ]
+  },
+  {
+   "skeleton_index": 5,
+   "sample_index": 5,
+   "paper": 4,
+   "performance_paragraph_ids": [
+    "p0145"
+   ],
+   "selected_material_example_indices": [
+    4,
+    5
+   ]
+  }
+ ],
+ "material_examples": [
+  {
+   "paper": 0,
+   "paragraph_ids": [
+    "p0030",
+    "p0120"
+   ]
+  },
+  {
+   "paper": 1,
+   "paragraph_ids": [
+    "para0010"
+   ]
+  },
+  {
+   "paper": 2,
+   "paragraph_ids": [
+    "p0050"
+   ]
+  },
+  {
+   "paper": 3,
+   "paragraph_ids": [
+    "para0018",
+    "para0019",
+    "para0020"
+   ]
+  },
+  {
+   "paper": 4,
+   "paragraph_ids": [
+    "p0035",
+    "p0090"
+   ]
+  },
+  {
+   "paper": 4,
+   "paragraph_ids": [
+    "p0045"
+   ]
+  }
+ ],
+ "limitations": [
+  "Representative output examples, not exhaustive extraction of all five papers. No unavailable supplementary files or figure pixels were read.",
+  "CMC-5 uses band mean 45.3 dB rather than mixing its approximately 46 dB maximum into the same value.",
+  "S8LM9 0% and 200% strain are two condition records, not two newly fabricated specimens. S7LM9 has a source label/loading inconsistency and is not used.",
+  "EDOT-0.3 is step II, not the NH3-treated step III. Do not add the latter's Fe3O4 phase or results to this branch.",
+  "JTICE reports inconsistent shielding equations and substrate terminology. Examples copy reported SET/SEA values without recalculation and do not assert a metal substrate was present in the EMI measurement.",
+  "MXene-TLCP etching recipe conflicts between p0030 (LiCl/HCl) and p0095 (HF). No corrected recipe is invented; selected material examples use TLCP and the coupling agent.",
+  "Material properties are optional. Never fill every role by transferring final-composite performance to constituents. Blank properties in examples mean unreported for that entity."
+ ]
+}

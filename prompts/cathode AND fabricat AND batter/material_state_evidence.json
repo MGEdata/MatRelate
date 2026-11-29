@@ -1,0 +1,276 @@
+[
+  {
+    "skeleton_index": 0,
+    "material_name": "LFP-SPS-15",
+    "state": "SPS-consolidated cathode, 600 °C for 15 min under 50 MPa",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "provenance": "Existing teaching example; no XML provenance mapping supplied. Not presented as newly verified paper data.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "skeleton_index": 0,
+    "material_name": "Li metal",
+    "state": "Metallic lithium anode in the half-cell",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "provenance": "Existing teaching example; no XML provenance mapping supplied. Not presented as newly verified paper data.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "skeleton_index": 0,
+    "material_name": "1 M LiPF6 in EC/DMC",
+    "state": "LiPF6 solution in EC/DMC, 1 M",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "provenance": "Existing teaching example; no XML provenance mapping supplied. Not presented as newly verified paper data.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "skeleton_index": 1,
+    "material_name": "LFP-SPS-15",
+    "state": "SPS-consolidated cathode, 600 °C for 15 min under 50 MPa",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "provenance": "Existing teaching example; no XML provenance mapping supplied. Not presented as newly verified paper data.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "skeleton_index": 1,
+    "material_name": "Li metal",
+    "state": "Metallic lithium anode in the half-cell",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "provenance": "Existing teaching example; no XML provenance mapping supplied. Not presented as newly verified paper data.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "skeleton_index": 1,
+    "material_name": "1 M LiPF6 in EC/DMC",
+    "state": "LiPF6 solution in EC/DMC, 1 M",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "provenance": "Existing teaching example; no XML provenance mapping supplied. Not presented as newly verified paper data.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "skeleton_index": 2,
+    "material_name": "PN@LFS",
+    "state": "PN-junction bilayer thin film, rapidly annealed in Ar at 850 °C for 300 s",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "apsusc",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0050",
+        "source_quote": "Li2FeSiO4 [46] is vacuum milled with LiFeBO3 [47] and LiFePO4 in a molar ratio of 95:5 at 200 rpm for 5 h. The mixture is then hot-pressed and sintered at 600 °C and 400 bar for 20 min in an Ar atmosphere to obtain the 0.95Li2FeSiO4·0.05LiFeBO3 and 0.95Li2FeSiO4·0.05LiFePO4 composite ceramic targets. Li2FeB0.05Si0.95O4/Li2FeP0.05Si0.95O4 double-layer thin film is epitaxially deposited on stainless steel (SUS316) and single-crystal Si substrates though RF magnetron sputtering. First, amorphous Li2FeB0.05Si0.95O4 film is deposited though sputtering for 3 h in an Ar atmosphere (gas flow rate: 40 sccm) under the conditions of 120 W sputtering power and the chamber pressure maintained at 2.0 Pa. Subsequently, amorphous Li2FeP0.05Si0.95O4 film is deposited under identical conditions. Finally, the PN junction Li2FeSiO4 double-layer thin-film material (denoted as PN@LFS) is formed by rapid annealing in an Ar atmosphere at 850 °C for 300 s. This annealing condition is selected to achieve sufficient crystallization of Li2FeSiO4 while suppressing excessive grain growth and lithium volatilization. Moreover, the short annealing duration effectively limits interdiffusion of B and P dopants across the bilayer interface, thereby preserving a sharp PN homojunction and a well-defined built-in electric field [45]. For comparison, Li2FeSiO4 (LFS), Li2FeB0.05Si0.95O4 (LFSB), and Li2FeP0.05Si0.95O4 (LFSP) thin films are prepared under the same sputtering conditions, with the sputtering time extended to 6 h."
+      },
+      {
+        "paragraph_id": "p0055",
+        "source_quote": "The phase of PN@LFS is determined via X-ray diffractometer (XRD, Bruker D8 ADVANCE), with Cu Kα radiation, with an angular scan range spanning 10° to 80° and a step size of 0.02°. The topography of PN@LFS is examined utilizing scanning electron microscopy (SEM, ZEISS SIGMA300), and the stoichiometric analysis across PN@LFS is determined through energy dispersive spectrometer (EDS). The roughness of PN@LFS is characterized by atomic force microscope (AFM). The element types and valence states of within the superficial region of PN@LFS are characterized and elucidated by X-ray photoelectron spectrometer (XPS, Perkin Elmer PHI 1257). To test the transport properties of PN@LFS films cathode, Cu/PN@LFS/Cu is prepared by magnetron sputtering with a single-crystal silicon wafer as substrate. CR2032 button cells are encapsulated with PN@LFS thin film as cathode, high-purity lithium sheet as anode, and 1 M LiPF6 dissolved in ethylene carbonate-diethyl carbonate binary solvent system (EC/DEC = 1:1, v/v) acting as electrolyte to evaluate the electrochemical performance of the thin-film samples. The areal mass loading of the LFS-based thin film is determined to be 0.27 mg cm−2 (±0.02 mg cm−2). Additionally, solid-state batteries are assembled in a structure of PN@LFS/LATP/Li using Li1.3Al0.3Ti1.7(PO4)3 (LATP)[48] pellets measuring 15 mm in diameter and 2 mm in thickness as the solid electrolyte, which are indispensable for determining the interfacial stability and ion transport compatibility between the PN@LFS films cathode and the inorganic solid-state electrolyte system. The battery's electrochemical impedance spectroscopy (EIS) is tested by an electrochemical workstation (Corrtest, CS350), configured with a frequency sweep spanning 0.1 Hz to 1 MHz and a sinusoidal voltage of 10 mV peak-to-peak magnitude. The battery's electrochemical redox behavior is further analyzed within an operational potential window spanning 1.5–5.0 V, employing a potential sweep rate of 0.2 mV s−1. The battery is also tested by a NewareBTS 4000 battery test system using galvanostatic cycling tests and galvanostatic intermittent titration technique (GITT) with a cutoff potential of 1.5–5.0 V."
+      },
+      {
+        "paragraph_id": "p0095",
+        "source_quote": "A half-cell is assembled with the LFS and PN@LFS film as cathode materials, and their electrochemical performance is evaluated (Fig. 6a ). The test is conducted within an electrochemical potential window spanning 1.5 to 5.0 V[11,14]. Fig. 6b-e compares the charge–discharge performance of the LFS, LFSB, LFSP, and PN@LFS thin films under 0.1C-rate conditions. The PN@LFS cathode demonstrates initial-cycle gravimetric capacities of 87.1 μAh g−1/322.7 mAh g−1 (charge) and 82.5 μAh g−1/305.4 mAh g−1 (discharge), achieving a Li+ deintercalation reaction of 92%. These values are significantly higher than the charge/discharge specific capacities exhibited by LFS, LFSB, and LFSP thin-film samples. The enhanced specific capacity is attributed to the PN junction double-layer thin-film structure, which introduces a built-in electric field oriented toward the anode. This built-in electric field improves Li+ extraction kinetics in the cathode material, facilitating the deintercalation of a larger quantity of Li+ during electrochemical cycling. Furthermore, the PN@LFS cathode exhibits three well-defined voltage plateaus at 3.0 V, 3.4 V, and 4.2 V during charging, distinct from the dual-plateau configuration (3.2 V and 4.7 V) characteristic of conventional Li2FeSiO4 thin-film electrodes. The latter behavior is consistent with the charging characteristics of Li2FeSiO4 bulk materials [46]. The two charging plateaus of the PN@LFS thin film at 3.0 V and 3.4 V are notably lower than the corresponding plateaus in the LFS thin film. The charging capacity at the endpoint of the 3.4 V plateau is approximately 160 mAh g−1, representing the extraction of the first Li+ in the PN@LFS thin film. The 4.2 V plateau corresponds to the second discharge plateau of the LFS film cathode, associated with the extraction of the second Li+. The presence of three distinct discharge plateaus in the PN@LFS thin film strongly demonstrates that the built-in electric field introduced by the PN structure effectively enhances Li+ extraction kinetics. Fig. 6f presents the first-cycle charge and discharge curves of the PN@LFS film cathode under varied C-rate conditions. The discharge specific capacities under varied C-rate conditions are measured as 305.4 mAh g−1 (0.1C), 217.1 mAh g−1 (0.5C), 157.3 mAh g−1 (1.0C), 94.8 mAh g−1 (2.0C), and 70.69 mAh g−1 (5.0C), respectively. As the current density increases, the polarization voltage of the charge–discharge curve progressively rises, while the stability of the discharge plateaus diminishes. This behavior indicates that structural changes within the thin film under high current densities affect its stability during cycling."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 2,
+    "material_name": "Li metal",
+    "state": "High-purity lithium sheet",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "apsusc",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0050",
+        "source_quote": "Li2FeSiO4 [46] is vacuum milled with LiFeBO3 [47] and LiFePO4 in a molar ratio of 95:5 at 200 rpm for 5 h. The mixture is then hot-pressed and sintered at 600 °C and 400 bar for 20 min in an Ar atmosphere to obtain the 0.95Li2FeSiO4·0.05LiFeBO3 and 0.95Li2FeSiO4·0.05LiFePO4 composite ceramic targets. Li2FeB0.05Si0.95O4/Li2FeP0.05Si0.95O4 double-layer thin film is epitaxially deposited on stainless steel (SUS316) and single-crystal Si substrates though RF magnetron sputtering. First, amorphous Li2FeB0.05Si0.95O4 film is deposited though sputtering for 3 h in an Ar atmosphere (gas flow rate: 40 sccm) under the conditions of 120 W sputtering power and the chamber pressure maintained at 2.0 Pa. Subsequently, amorphous Li2FeP0.05Si0.95O4 film is deposited under identical conditions. Finally, the PN junction Li2FeSiO4 double-layer thin-film material (denoted as PN@LFS) is formed by rapid annealing in an Ar atmosphere at 850 °C for 300 s. This annealing condition is selected to achieve sufficient crystallization of Li2FeSiO4 while suppressing excessive grain growth and lithium volatilization. Moreover, the short annealing duration effectively limits interdiffusion of B and P dopants across the bilayer interface, thereby preserving a sharp PN homojunction and a well-defined built-in electric field [45]. For comparison, Li2FeSiO4 (LFS), Li2FeB0.05Si0.95O4 (LFSB), and Li2FeP0.05Si0.95O4 (LFSP) thin films are prepared under the same sputtering conditions, with the sputtering time extended to 6 h."
+      },
+      {
+        "paragraph_id": "p0055",
+        "source_quote": "The phase of PN@LFS is determined via X-ray diffractometer (XRD, Bruker D8 ADVANCE), with Cu Kα radiation, with an angular scan range spanning 10° to 80° and a step size of 0.02°. The topography of PN@LFS is examined utilizing scanning electron microscopy (SEM, ZEISS SIGMA300), and the stoichiometric analysis across PN@LFS is determined through energy dispersive spectrometer (EDS). The roughness of PN@LFS is characterized by atomic force microscope (AFM). The element types and valence states of within the superficial region of PN@LFS are characterized and elucidated by X-ray photoelectron spectrometer (XPS, Perkin Elmer PHI 1257). To test the transport properties of PN@LFS films cathode, Cu/PN@LFS/Cu is prepared by magnetron sputtering with a single-crystal silicon wafer as substrate. CR2032 button cells are encapsulated with PN@LFS thin film as cathode, high-purity lithium sheet as anode, and 1 M LiPF6 dissolved in ethylene carbonate-diethyl carbonate binary solvent system (EC/DEC = 1:1, v/v) acting as electrolyte to evaluate the electrochemical performance of the thin-film samples. The areal mass loading of the LFS-based thin film is determined to be 0.27 mg cm−2 (±0.02 mg cm−2). Additionally, solid-state batteries are assembled in a structure of PN@LFS/LATP/Li using Li1.3Al0.3Ti1.7(PO4)3 (LATP)[48] pellets measuring 15 mm in diameter and 2 mm in thickness as the solid electrolyte, which are indispensable for determining the interfacial stability and ion transport compatibility between the PN@LFS films cathode and the inorganic solid-state electrolyte system. The battery's electrochemical impedance spectroscopy (EIS) is tested by an electrochemical workstation (Corrtest, CS350), configured with a frequency sweep spanning 0.1 Hz to 1 MHz and a sinusoidal voltage of 10 mV peak-to-peak magnitude. The battery's electrochemical redox behavior is further analyzed within an operational potential window spanning 1.5–5.0 V, employing a potential sweep rate of 0.2 mV s−1. The battery is also tested by a NewareBTS 4000 battery test system using galvanostatic cycling tests and galvanostatic intermittent titration technique (GITT) with a cutoff potential of 1.5–5.0 V."
+      },
+      {
+        "paragraph_id": "p0095",
+        "source_quote": "A half-cell is assembled with the LFS and PN@LFS film as cathode materials, and their electrochemical performance is evaluated (Fig. 6a ). The test is conducted within an electrochemical potential window spanning 1.5 to 5.0 V[11,14]. Fig. 6b-e compares the charge–discharge performance of the LFS, LFSB, LFSP, and PN@LFS thin films under 0.1C-rate conditions. The PN@LFS cathode demonstrates initial-cycle gravimetric capacities of 87.1 μAh g−1/322.7 mAh g−1 (charge) and 82.5 μAh g−1/305.4 mAh g−1 (discharge), achieving a Li+ deintercalation reaction of 92%. These values are significantly higher than the charge/discharge specific capacities exhibited by LFS, LFSB, and LFSP thin-film samples. The enhanced specific capacity is attributed to the PN junction double-layer thin-film structure, which introduces a built-in electric field oriented toward the anode. This built-in electric field improves Li+ extraction kinetics in the cathode material, facilitating the deintercalation of a larger quantity of Li+ during electrochemical cycling. Furthermore, the PN@LFS cathode exhibits three well-defined voltage plateaus at 3.0 V, 3.4 V, and 4.2 V during charging, distinct from the dual-plateau configuration (3.2 V and 4.7 V) characteristic of conventional Li2FeSiO4 thin-film electrodes. The latter behavior is consistent with the charging characteristics of Li2FeSiO4 bulk materials [46]. The two charging plateaus of the PN@LFS thin film at 3.0 V and 3.4 V are notably lower than the corresponding plateaus in the LFS thin film. The charging capacity at the endpoint of the 3.4 V plateau is approximately 160 mAh g−1, representing the extraction of the first Li+ in the PN@LFS thin film. The 4.2 V plateau corresponds to the second discharge plateau of the LFS film cathode, associated with the extraction of the second Li+. The presence of three distinct discharge plateaus in the PN@LFS thin film strongly demonstrates that the built-in electric field introduced by the PN structure effectively enhances Li+ extraction kinetics. Fig. 6f presents the first-cycle charge and discharge curves of the PN@LFS film cathode under varied C-rate conditions. The discharge specific capacities under varied C-rate conditions are measured as 305.4 mAh g−1 (0.1C), 217.1 mAh g−1 (0.5C), 157.3 mAh g−1 (1.0C), 94.8 mAh g−1 (2.0C), and 70.69 mAh g−1 (5.0C), respectively. As the current density increases, the polarization voltage of the charge–discharge curve progressively rises, while the stability of the discharge plateaus diminishes. This behavior indicates that structural changes within the thin film under high current densities affect its stability during cycling."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 2,
+    "material_name": "1 M LiPF6 in EC/DEC (1:1 v/v)",
+    "state": "Liquid electrolyte, 1 M LiPF6 in EC/DEC (1:1 by volume)",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "apsusc",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0050",
+        "source_quote": "Li2FeSiO4 [46] is vacuum milled with LiFeBO3 [47] and LiFePO4 in a molar ratio of 95:5 at 200 rpm for 5 h. The mixture is then hot-pressed and sintered at 600 °C and 400 bar for 20 min in an Ar atmosphere to obtain the 0.95Li2FeSiO4·0.05LiFeBO3 and 0.95Li2FeSiO4·0.05LiFePO4 composite ceramic targets. Li2FeB0.05Si0.95O4/Li2FeP0.05Si0.95O4 double-layer thin film is epitaxially deposited on stainless steel (SUS316) and single-crystal Si substrates though RF magnetron sputtering. First, amorphous Li2FeB0.05Si0.95O4 film is deposited though sputtering for 3 h in an Ar atmosphere (gas flow rate: 40 sccm) under the conditions of 120 W sputtering power and the chamber pressure maintained at 2.0 Pa. Subsequently, amorphous Li2FeP0.05Si0.95O4 film is deposited under identical conditions. Finally, the PN junction Li2FeSiO4 double-layer thin-film material (denoted as PN@LFS) is formed by rapid annealing in an Ar atmosphere at 850 °C for 300 s. This annealing condition is selected to achieve sufficient crystallization of Li2FeSiO4 while suppressing excessive grain growth and lithium volatilization. Moreover, the short annealing duration effectively limits interdiffusion of B and P dopants across the bilayer interface, thereby preserving a sharp PN homojunction and a well-defined built-in electric field [45]. For comparison, Li2FeSiO4 (LFS), Li2FeB0.05Si0.95O4 (LFSB), and Li2FeP0.05Si0.95O4 (LFSP) thin films are prepared under the same sputtering conditions, with the sputtering time extended to 6 h."
+      },
+      {
+        "paragraph_id": "p0055",
+        "source_quote": "The phase of PN@LFS is determined via X-ray diffractometer (XRD, Bruker D8 ADVANCE), with Cu Kα radiation, with an angular scan range spanning 10° to 80° and a step size of 0.02°. The topography of PN@LFS is examined utilizing scanning electron microscopy (SEM, ZEISS SIGMA300), and the stoichiometric analysis across PN@LFS is determined through energy dispersive spectrometer (EDS). The roughness of PN@LFS is characterized by atomic force microscope (AFM). The element types and valence states of within the superficial region of PN@LFS are characterized and elucidated by X-ray photoelectron spectrometer (XPS, Perkin Elmer PHI 1257). To test the transport properties of PN@LFS films cathode, Cu/PN@LFS/Cu is prepared by magnetron sputtering with a single-crystal silicon wafer as substrate. CR2032 button cells are encapsulated with PN@LFS thin film as cathode, high-purity lithium sheet as anode, and 1 M LiPF6 dissolved in ethylene carbonate-diethyl carbonate binary solvent system (EC/DEC = 1:1, v/v) acting as electrolyte to evaluate the electrochemical performance of the thin-film samples. The areal mass loading of the LFS-based thin film is determined to be 0.27 mg cm−2 (±0.02 mg cm−2). Additionally, solid-state batteries are assembled in a structure of PN@LFS/LATP/Li using Li1.3Al0.3Ti1.7(PO4)3 (LATP)[48] pellets measuring 15 mm in diameter and 2 mm in thickness as the solid electrolyte, which are indispensable for determining the interfacial stability and ion transport compatibility between the PN@LFS films cathode and the inorganic solid-state electrolyte system. The battery's electrochemical impedance spectroscopy (EIS) is tested by an electrochemical workstation (Corrtest, CS350), configured with a frequency sweep spanning 0.1 Hz to 1 MHz and a sinusoidal voltage of 10 mV peak-to-peak magnitude. The battery's electrochemical redox behavior is further analyzed within an operational potential window spanning 1.5–5.0 V, employing a potential sweep rate of 0.2 mV s−1. The battery is also tested by a NewareBTS 4000 battery test system using galvanostatic cycling tests and galvanostatic intermittent titration technique (GITT) with a cutoff potential of 1.5–5.0 V."
+      },
+      {
+        "paragraph_id": "p0095",
+        "source_quote": "A half-cell is assembled with the LFS and PN@LFS film as cathode materials, and their electrochemical performance is evaluated (Fig. 6a ). The test is conducted within an electrochemical potential window spanning 1.5 to 5.0 V[11,14]. Fig. 6b-e compares the charge–discharge performance of the LFS, LFSB, LFSP, and PN@LFS thin films under 0.1C-rate conditions. The PN@LFS cathode demonstrates initial-cycle gravimetric capacities of 87.1 μAh g−1/322.7 mAh g−1 (charge) and 82.5 μAh g−1/305.4 mAh g−1 (discharge), achieving a Li+ deintercalation reaction of 92%. These values are significantly higher than the charge/discharge specific capacities exhibited by LFS, LFSB, and LFSP thin-film samples. The enhanced specific capacity is attributed to the PN junction double-layer thin-film structure, which introduces a built-in electric field oriented toward the anode. This built-in electric field improves Li+ extraction kinetics in the cathode material, facilitating the deintercalation of a larger quantity of Li+ during electrochemical cycling. Furthermore, the PN@LFS cathode exhibits three well-defined voltage plateaus at 3.0 V, 3.4 V, and 4.2 V during charging, distinct from the dual-plateau configuration (3.2 V and 4.7 V) characteristic of conventional Li2FeSiO4 thin-film electrodes. The latter behavior is consistent with the charging characteristics of Li2FeSiO4 bulk materials [46]. The two charging plateaus of the PN@LFS thin film at 3.0 V and 3.4 V are notably lower than the corresponding plateaus in the LFS thin film. The charging capacity at the endpoint of the 3.4 V plateau is approximately 160 mAh g−1, representing the extraction of the first Li+ in the PN@LFS thin film. The 4.2 V plateau corresponds to the second discharge plateau of the LFS film cathode, associated with the extraction of the second Li+. The presence of three distinct discharge plateaus in the PN@LFS thin film strongly demonstrates that the built-in electric field introduced by the PN structure effectively enhances Li+ extraction kinetics. Fig. 6f presents the first-cycle charge and discharge curves of the PN@LFS film cathode under varied C-rate conditions. The discharge specific capacities under varied C-rate conditions are measured as 305.4 mAh g−1 (0.1C), 217.1 mAh g−1 (0.5C), 157.3 mAh g−1 (1.0C), 94.8 mAh g−1 (2.0C), and 70.69 mAh g−1 (5.0C), respectively. As the current density increases, the polarization voltage of the charge–discharge curve progressively rises, while the stability of the discharge plateaus diminishes. This behavior indicates that structural changes within the thin film under high current densities affect its stability during cycling."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 3,
+    "material_name": "def-FeMn/CNF",
+    "state": "HCl-etched carbon nanofiber material subsequently annealed at 900 °C in mixed nitrogen/ammonia; defect-engineered cathode state",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "carbon",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0040",
+        "source_quote": "The preparation of def-FeMn/CNF nanofiber includes a series of steps. Firstly, the FeMn cluster precursor is prepared (step I). On the one hand, the sodium acetate is dissolved in 30 ml distilled water at ambient temperature; on the other hand, the iron nitrate nonahydrate and manganese chloride are dissolved in 30 ml distilled water. Two solutions are quickly mixed under stirring for 24 h. After washing in water and ethanol, the resultant product is collected by filtration (Fig. S1a). Secondly, the electrospinning technique is employed to prepare the electrospinning precursor (step II). polyvinyl pyrrolidone (PVP) and polytetra fluoroethylene (PTFE) are dissolved in distilled water to achieve a mixed solution. Then the prepared precursor is added to the mixture to form the electrospinning solution (Fig. S1b). Then it is loaded into the syringe under a high voltage of 18∼21 kV. After the electrospinning process, the film was peeled off from the collector to obtain the electrospinning film (Fig. S1c). Thirdly, the prepared precursor is calcined in high-temperature environment (step III). The electrospinning film is initially stabilized at 230 °C in air, which follows calcination at 800 °C in the nitrogen atmosphere. Then the resultant product is etched in the hydrochloric acid solution (1 mol L−1) to achieve the intermediate product. Finally, the intermediate product underwent further annealing at 900 °C under the mixed atmosphere of nitrogen and ammonia (step IV). After cooling down, the final product of def-FeMn/CNF nanofiber is achieved (Fig. S1d)."
+      },
+      {
+        "paragraph_id": "p0165",
+        "source_quote": "Given the favorable ORR performance, an aqueous rechargeable Zn-air batteries with def-FeMn/CNF cathode is assembled to study its potentials for practical applications. The Zn foil and aqueous alkaline solution are used as anode and electrolyte, respectively. For comparison, the Pt/C + RuO2-based ZABs are also assembled as reference cells. As displayed in Fig. 7 a, the def-FeMn/CNF-based ZAB delivers a stable open-circuit voltage (OCV) of 1.52 V, which exceeds that of the Pt/C + RuO2-based ZABs (1.44 V). In addition, the def-FeMn/CNF-based ZAB shows a maximum power density of 295 mW cm−2. The result is higher than that of Pt/C + RuO2-based ZABs (151 mW cm−2). The performance of def-FeMn/CNF-based ZAB is comparable or superior to no-noble metal catalysts based ZABs in previous reports (Table S4). In addition, the def-FeMn/CNF-based ZAB shows the higher discharge voltages at all the current densities than the Pt/C + RuO2-based ZABs (Fig. 7c), which manifests its good rate capability. Moreover, the def-FeMn/CNF-based ZAB shows a high specific capacity of 805 mAh gZn −1 at the current density of 10 mA cm−2 (Fig. 7d), which exceeds that of Pt/C + RuO2-based ZAB (695 mAh gZn −1). The stable discharge capability of def-FeMn/CNF-based ZAB endows two tandem cells to well power the LED lights (Fig. 7e), which further manifests its high potential for practical applications."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 3,
+    "material_name": "Zn foil",
+    "state": "Foil",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "carbon",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0040",
+        "source_quote": "The preparation of def-FeMn/CNF nanofiber includes a series of steps. Firstly, the FeMn cluster precursor is prepared (step I). On the one hand, the sodium acetate is dissolved in 30 ml distilled water at ambient temperature; on the other hand, the iron nitrate nonahydrate and manganese chloride are dissolved in 30 ml distilled water. Two solutions are quickly mixed under stirring for 24 h. After washing in water and ethanol, the resultant product is collected by filtration (Fig. S1a). Secondly, the electrospinning technique is employed to prepare the electrospinning precursor (step II). polyvinyl pyrrolidone (PVP) and polytetra fluoroethylene (PTFE) are dissolved in distilled water to achieve a mixed solution. Then the prepared precursor is added to the mixture to form the electrospinning solution (Fig. S1b). Then it is loaded into the syringe under a high voltage of 18∼21 kV. After the electrospinning process, the film was peeled off from the collector to obtain the electrospinning film (Fig. S1c). Thirdly, the prepared precursor is calcined in high-temperature environment (step III). The electrospinning film is initially stabilized at 230 °C in air, which follows calcination at 800 °C in the nitrogen atmosphere. Then the resultant product is etched in the hydrochloric acid solution (1 mol L−1) to achieve the intermediate product. Finally, the intermediate product underwent further annealing at 900 °C under the mixed atmosphere of nitrogen and ammonia (step IV). After cooling down, the final product of def-FeMn/CNF nanofiber is achieved (Fig. S1d)."
+      },
+      {
+        "paragraph_id": "p0165",
+        "source_quote": "Given the favorable ORR performance, an aqueous rechargeable Zn-air batteries with def-FeMn/CNF cathode is assembled to study its potentials for practical applications. The Zn foil and aqueous alkaline solution are used as anode and electrolyte, respectively. For comparison, the Pt/C + RuO2-based ZABs are also assembled as reference cells. As displayed in Fig. 7 a, the def-FeMn/CNF-based ZAB delivers a stable open-circuit voltage (OCV) of 1.52 V, which exceeds that of the Pt/C + RuO2-based ZABs (1.44 V). In addition, the def-FeMn/CNF-based ZAB shows a maximum power density of 295 mW cm−2. The result is higher than that of Pt/C + RuO2-based ZABs (151 mW cm−2). The performance of def-FeMn/CNF-based ZAB is comparable or superior to no-noble metal catalysts based ZABs in previous reports (Table S4). In addition, the def-FeMn/CNF-based ZAB shows the higher discharge voltages at all the current densities than the Pt/C + RuO2-based ZABs (Fig. 7c), which manifests its good rate capability. Moreover, the def-FeMn/CNF-based ZAB shows a high specific capacity of 805 mAh gZn −1 at the current density of 10 mA cm−2 (Fig. 7d), which exceeds that of Pt/C + RuO2-based ZAB (695 mAh gZn −1). The stable discharge capability of def-FeMn/CNF-based ZAB endows two tandem cells to well power the LED lights (Fig. 7e), which further manifests its high potential for practical applications."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 3,
+    "material_name": "Aqueous alkaline solution",
+    "state": "Aqueous alkaline electrolyte",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "carbon",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0040",
+        "source_quote": "The preparation of def-FeMn/CNF nanofiber includes a series of steps. Firstly, the FeMn cluster precursor is prepared (step I). On the one hand, the sodium acetate is dissolved in 30 ml distilled water at ambient temperature; on the other hand, the iron nitrate nonahydrate and manganese chloride are dissolved in 30 ml distilled water. Two solutions are quickly mixed under stirring for 24 h. After washing in water and ethanol, the resultant product is collected by filtration (Fig. S1a). Secondly, the electrospinning technique is employed to prepare the electrospinning precursor (step II). polyvinyl pyrrolidone (PVP) and polytetra fluoroethylene (PTFE) are dissolved in distilled water to achieve a mixed solution. Then the prepared precursor is added to the mixture to form the electrospinning solution (Fig. S1b). Then it is loaded into the syringe under a high voltage of 18∼21 kV. After the electrospinning process, the film was peeled off from the collector to obtain the electrospinning film (Fig. S1c). Thirdly, the prepared precursor is calcined in high-temperature environment (step III). The electrospinning film is initially stabilized at 230 °C in air, which follows calcination at 800 °C in the nitrogen atmosphere. Then the resultant product is etched in the hydrochloric acid solution (1 mol L−1) to achieve the intermediate product. Finally, the intermediate product underwent further annealing at 900 °C under the mixed atmosphere of nitrogen and ammonia (step IV). After cooling down, the final product of def-FeMn/CNF nanofiber is achieved (Fig. S1d)."
+      },
+      {
+        "paragraph_id": "p0165",
+        "source_quote": "Given the favorable ORR performance, an aqueous rechargeable Zn-air batteries with def-FeMn/CNF cathode is assembled to study its potentials for practical applications. The Zn foil and aqueous alkaline solution are used as anode and electrolyte, respectively. For comparison, the Pt/C + RuO2-based ZABs are also assembled as reference cells. As displayed in Fig. 7 a, the def-FeMn/CNF-based ZAB delivers a stable open-circuit voltage (OCV) of 1.52 V, which exceeds that of the Pt/C + RuO2-based ZABs (1.44 V). In addition, the def-FeMn/CNF-based ZAB shows a maximum power density of 295 mW cm−2. The result is higher than that of Pt/C + RuO2-based ZABs (151 mW cm−2). The performance of def-FeMn/CNF-based ZAB is comparable or superior to no-noble metal catalysts based ZABs in previous reports (Table S4). In addition, the def-FeMn/CNF-based ZAB shows the higher discharge voltages at all the current densities than the Pt/C + RuO2-based ZABs (Fig. 7c), which manifests its good rate capability. Moreover, the def-FeMn/CNF-based ZAB shows a high specific capacity of 805 mAh gZn −1 at the current density of 10 mA cm−2 (Fig. 7d), which exceeds that of Pt/C + RuO2-based ZAB (695 mAh gZn −1). The stable discharge capability of def-FeMn/CNF-based ZAB endows two tandem cells to well power the LED lights (Fig. 7e), which further manifests its high potential for practical applications."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 4,
+    "material_name": "S@ZDC–900",
+    "state": "Sulfur composite with non-acid-leached ZDC–900 host",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "cej",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0075",
+        "source_quote": "Sulfur was incorporated into ZDC–T hosts via a melt-diffusion method to attain a sulfur loading of ~70 wt%, yielding the composite cathodes S@ZDC–800, S@ZDC–900, and S@ZDC–1000 (Fig. S4 and S5). The electrocatalytic activity of these materials was evaluated in an aqueous two-electrode configuration tailored for the copper‑sulfur conversion reaction, comprising the S@ZDC–T composite as the working electrode, copper foil as the counter/reference electrode, and 0.5 M CuSO4 aqueous electrolyte. The S@ZDC–900 cathode delivers an initial discharge capacity of 3281 mAh g−1 at 0.5 A g−1, when normalized to the mass of sulfur in the working electrode. This value is substantially higher than those of S@ZDC–800 (3196 mAh g−1) and S@ZDC–1000 (2688 mAh g−1). After 200 cycles, S@ZDC–900 maintains a high reversible capacity of 2012 mAh g−1, outperforming S@ZDC–800 (1802 mAh g−1) and S@ZDC–1000 (1765 mAh g−1) (Fig. 2a). Moreover, S@ZDC–900 exhibits superior redox kinetics, as manifested in its galvanostatic profiles (Fig. 2b, c). At the 200th cycle, it displays a high discharge voltage plateau of 0.167 V coupled with an ultralow voltage hysteresis (ΔE, the difference between charge and discharge plateaus) of only 61 mV, markedly lower than those of S@ZDC–800 (76 mV) and S@ZDC–1000 (101 mV). Consistently, S@ZDC–900 maintains a high Coulombic efficiency of 97.61 % after 200 cycles, exceeding that of S@ZDC–800 (92.76 %) and S@ZDC–1000 (87.90 %). The suppressed voltage polarization and improved Coulombic efficiency indicate more efficient charge transfer and enhanced electrochemical reversibility facilitated by the ZDC–900 host."
+      },
+      {
+        "paragraph_id": "p0155",
+        "source_quote": "The precursor was pyrolyzed in a N2 atmosphere to produce a series of host materials. The furnace temperature was ramped to a target between 500 and 1000 °C at a rate of 2 °C min−1 and held for 3 h. The sample pyrolyzed at 500 °C, designated ZIF–500, was used as the host for zinc anodes. Materials carbonized at higher temperatures (T), denoted ZDC–T, served as hosts for sulfur cathodes. A portion of the ZDC–900 material was leached with acid, and this product is referred to as ZDC–900–A. Specifically, ZDC–900 was stirred in 1 M H2SO4 for 48 h, followed by repeated washing with deionized water and subsequent vacuum drying at 80 °C overnight."
+      },
+      {
+        "paragraph_id": "p0160",
+        "source_quote": "Sulfur was melt-infused into the ZDC–T hosts. Sulfur powder and ZDC–T were ground together in a 7:3 mass ratio, and the mixture was heated to 155 °C for 12 h in a tube furnace under an argon atmosphere to form the S@ZDC–T composite. Working electrodes were fabricated by mixing S@ZDC–T, carbon nanotubes (CNTs), and polytetrafluoroethylene (PTFE) in a mass ratio of 7:2:1 to form a slurry. The slurry was coated onto the Ti mesh and dried in vacuum oven at 80 °C for 12 h, and then punched into disks (Ф = 12 mm) to fabricate the working electrode. The average mass loading of the obtained sulfur cathode material was 2–2.5 mg cm−2."
+      },
+      {
+        "paragraph_id": "p0165",
+        "source_quote": "The electrochemical performance of the S@ZDC–T cathodes was evaluated using CR2032 coin cells at room temperature (25 °C), and all specific capacities were calculated based on the sulfur mass in the cathode. These cells were assembled with copper foil as the counter electrode, a glass fiber membrane as the separator, and 160 μL of 0.5 M CuSO4 aqueous solution as the electrolyte. GCD tests were performed in the voltage window of 0.01–0.36 V (vs. Cu/Cu2+) using a Neware battery test system. CV and EIS were performed on a Gamry Interface 1000 workstation."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 4,
+    "material_name": "Cu foil",
+    "state": "Foil",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "cej",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0075",
+        "source_quote": "Sulfur was incorporated into ZDC–T hosts via a melt-diffusion method to attain a sulfur loading of ~70 wt%, yielding the composite cathodes S@ZDC–800, S@ZDC–900, and S@ZDC–1000 (Fig. S4 and S5). The electrocatalytic activity of these materials was evaluated in an aqueous two-electrode configuration tailored for the copper‑sulfur conversion reaction, comprising the S@ZDC–T composite as the working electrode, copper foil as the counter/reference electrode, and 0.5 M CuSO4 aqueous electrolyte. The S@ZDC–900 cathode delivers an initial discharge capacity of 3281 mAh g−1 at 0.5 A g−1, when normalized to the mass of sulfur in the working electrode. This value is substantially higher than those of S@ZDC–800 (3196 mAh g−1) and S@ZDC–1000 (2688 mAh g−1). After 200 cycles, S@ZDC–900 maintains a high reversible capacity of 2012 mAh g−1, outperforming S@ZDC–800 (1802 mAh g−1) and S@ZDC–1000 (1765 mAh g−1) (Fig. 2a). Moreover, S@ZDC–900 exhibits superior redox kinetics, as manifested in its galvanostatic profiles (Fig. 2b, c). At the 200th cycle, it displays a high discharge voltage plateau of 0.167 V coupled with an ultralow voltage hysteresis (ΔE, the difference between charge and discharge plateaus) of only 61 mV, markedly lower than those of S@ZDC–800 (76 mV) and S@ZDC–1000 (101 mV). Consistently, S@ZDC–900 maintains a high Coulombic efficiency of 97.61 % after 200 cycles, exceeding that of S@ZDC–800 (92.76 %) and S@ZDC–1000 (87.90 %). The suppressed voltage polarization and improved Coulombic efficiency indicate more efficient charge transfer and enhanced electrochemical reversibility facilitated by the ZDC–900 host."
+      },
+      {
+        "paragraph_id": "p0155",
+        "source_quote": "The precursor was pyrolyzed in a N2 atmosphere to produce a series of host materials. The furnace temperature was ramped to a target between 500 and 1000 °C at a rate of 2 °C min−1 and held for 3 h. The sample pyrolyzed at 500 °C, designated ZIF–500, was used as the host for zinc anodes. Materials carbonized at higher temperatures (T), denoted ZDC–T, served as hosts for sulfur cathodes. A portion of the ZDC–900 material was leached with acid, and this product is referred to as ZDC–900–A. Specifically, ZDC–900 was stirred in 1 M H2SO4 for 48 h, followed by repeated washing with deionized water and subsequent vacuum drying at 80 °C overnight."
+      },
+      {
+        "paragraph_id": "p0160",
+        "source_quote": "Sulfur was melt-infused into the ZDC–T hosts. Sulfur powder and ZDC–T were ground together in a 7:3 mass ratio, and the mixture was heated to 155 °C for 12 h in a tube furnace under an argon atmosphere to form the S@ZDC–T composite. Working electrodes were fabricated by mixing S@ZDC–T, carbon nanotubes (CNTs), and polytetrafluoroethylene (PTFE) in a mass ratio of 7:2:1 to form a slurry. The slurry was coated onto the Ti mesh and dried in vacuum oven at 80 °C for 12 h, and then punched into disks (Ф = 12 mm) to fabricate the working electrode. The average mass loading of the obtained sulfur cathode material was 2–2.5 mg cm−2."
+      },
+      {
+        "paragraph_id": "p0165",
+        "source_quote": "The electrochemical performance of the S@ZDC–T cathodes was evaluated using CR2032 coin cells at room temperature (25 °C), and all specific capacities were calculated based on the sulfur mass in the cathode. These cells were assembled with copper foil as the counter electrode, a glass fiber membrane as the separator, and 160 μL of 0.5 M CuSO4 aqueous solution as the electrolyte. GCD tests were performed in the voltage window of 0.01–0.36 V (vs. Cu/Cu2+) using a Neware battery test system. CV and EIS were performed on a Gamry Interface 1000 workstation."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 4,
+    "material_name": "0.5 M CuSO4 aqueous solution",
+    "state": "Aqueous solution (0.5 M)",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "cej",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0075",
+        "source_quote": "Sulfur was incorporated into ZDC–T hosts via a melt-diffusion method to attain a sulfur loading of ~70 wt%, yielding the composite cathodes S@ZDC–800, S@ZDC–900, and S@ZDC–1000 (Fig. S4 and S5). The electrocatalytic activity of these materials was evaluated in an aqueous two-electrode configuration tailored for the copper‑sulfur conversion reaction, comprising the S@ZDC–T composite as the working electrode, copper foil as the counter/reference electrode, and 0.5 M CuSO4 aqueous electrolyte. The S@ZDC–900 cathode delivers an initial discharge capacity of 3281 mAh g−1 at 0.5 A g−1, when normalized to the mass of sulfur in the working electrode. This value is substantially higher than those of S@ZDC–800 (3196 mAh g−1) and S@ZDC–1000 (2688 mAh g−1). After 200 cycles, S@ZDC–900 maintains a high reversible capacity of 2012 mAh g−1, outperforming S@ZDC–800 (1802 mAh g−1) and S@ZDC–1000 (1765 mAh g−1) (Fig. 2a). Moreover, S@ZDC–900 exhibits superior redox kinetics, as manifested in its galvanostatic profiles (Fig. 2b, c). At the 200th cycle, it displays a high discharge voltage plateau of 0.167 V coupled with an ultralow voltage hysteresis (ΔE, the difference between charge and discharge plateaus) of only 61 mV, markedly lower than those of S@ZDC–800 (76 mV) and S@ZDC–1000 (101 mV). Consistently, S@ZDC–900 maintains a high Coulombic efficiency of 97.61 % after 200 cycles, exceeding that of S@ZDC–800 (92.76 %) and S@ZDC–1000 (87.90 %). The suppressed voltage polarization and improved Coulombic efficiency indicate more efficient charge transfer and enhanced electrochemical reversibility facilitated by the ZDC–900 host."
+      },
+      {
+        "paragraph_id": "p0155",
+        "source_quote": "The precursor was pyrolyzed in a N2 atmosphere to produce a series of host materials. The furnace temperature was ramped to a target between 500 and 1000 °C at a rate of 2 °C min−1 and held for 3 h. The sample pyrolyzed at 500 °C, designated ZIF–500, was used as the host for zinc anodes. Materials carbonized at higher temperatures (T), denoted ZDC–T, served as hosts for sulfur cathodes. A portion of the ZDC–900 material was leached with acid, and this product is referred to as ZDC–900–A. Specifically, ZDC–900 was stirred in 1 M H2SO4 for 48 h, followed by repeated washing with deionized water and subsequent vacuum drying at 80 °C overnight."
+      },
+      {
+        "paragraph_id": "p0160",
+        "source_quote": "Sulfur was melt-infused into the ZDC–T hosts. Sulfur powder and ZDC–T were ground together in a 7:3 mass ratio, and the mixture was heated to 155 °C for 12 h in a tube furnace under an argon atmosphere to form the S@ZDC–T composite. Working electrodes were fabricated by mixing S@ZDC–T, carbon nanotubes (CNTs), and polytetrafluoroethylene (PTFE) in a mass ratio of 7:2:1 to form a slurry. The slurry was coated onto the Ti mesh and dried in vacuum oven at 80 °C for 12 h, and then punched into disks (Ф = 12 mm) to fabricate the working electrode. The average mass loading of the obtained sulfur cathode material was 2–2.5 mg cm−2."
+      },
+      {
+        "paragraph_id": "p0165",
+        "source_quote": "The electrochemical performance of the S@ZDC–T cathodes was evaluated using CR2032 coin cells at room temperature (25 °C), and all specific capacities were calculated based on the sulfur mass in the cathode. These cells were assembled with copper foil as the counter electrode, a glass fiber membrane as the separator, and 160 μL of 0.5 M CuSO4 aqueous solution as the electrolyte. GCD tests were performed in the voltage window of 0.01–0.36 V (vs. Cu/Cu2+) using a Neware battery test system. CV and EIS were performed on a Gamry Interface 1000 workstation."
+      }
+    ]
+  },
+  {
+    "skeleton_index": 4,
+    "material_name": "Glass fiber membrane",
+    "state": "Membrane",
+    "scope": "Material/component at the specified stage; includes processed and in-device states.",
+    "paper": "cej",
+    "supporting_paragraphs": [
+      {
+        "paragraph_id": "p0075",
+        "source_quote": "Sulfur was incorporated into ZDC–T hosts via a melt-diffusion method to attain a sulfur loading of ~70 wt%, yielding the composite cathodes S@ZDC–800, S@ZDC–900, and S@ZDC–1000 (Fig. S4 and S5). The electrocatalytic activity of these materials was evaluated in an aqueous two-electrode configuration tailored for the copper‑sulfur conversion reaction, comprising the S@ZDC–T composite as the working electrode, copper foil as the counter/reference electrode, and 0.5 M CuSO4 aqueous electrolyte. The S@ZDC–900 cathode delivers an initial discharge capacity of 3281 mAh g−1 at 0.5 A g−1, when normalized to the mass of sulfur in the working electrode. This value is substantially higher than those of S@ZDC–800 (3196 mAh g−1) and S@ZDC–1000 (2688 mAh g−1). After 200 cycles, S@ZDC–900 maintains a high reversible capacity of 2012 mAh g−1, outperforming S@ZDC–800 (1802 mAh g−1) and S@ZDC–1000 (1765 mAh g−1) (Fig. 2a). Moreover, S@ZDC–900 exhibits superior redox kinetics, as manifested in its galvanostatic profiles (Fig. 2b, c). At the 200th cycle, it displays a high discharge voltage plateau of 0.167 V coupled with an ultralow voltage hysteresis (ΔE, the difference between charge and discharge plateaus) of only 61 mV, markedly lower than those of S@ZDC–800 (76 mV) and S@ZDC–1000 (101 mV). Consistently, S@ZDC–900 maintains a high Coulombic efficiency of 97.61 % after 200 cycles, exceeding that of S@ZDC–800 (92.76 %) and S@ZDC–1000 (87.90 %). The suppressed voltage polarization and improved Coulombic efficiency indicate more efficient charge transfer and enhanced electrochemical reversibility facilitated by the ZDC–900 host."
+      },
+      {
+        "paragraph_id": "p0155",
+        "source_quote": "The precursor was pyrolyzed in a N2 atmosphere to produce a series of host materials. The furnace temperature was ramped to a target between 500 and 1000 °C at a rate of 2 °C min−1 and held for 3 h. The sample pyrolyzed at 500 °C, designated ZIF–500, was used as the host for zinc anodes. Materials carbonized at higher temperatures (T), denoted ZDC–T, served as hosts for sulfur cathodes. A portion of the ZDC–900 material was leached with acid, and this product is referred to as ZDC–900–A. Specifically, ZDC–900 was stirred in 1 M H2SO4 for 48 h, followed by repeated washing with deionized water and subsequent vacuum drying at 80 °C overnight."
+      },
+      {
+        "paragraph_id": "p0160",
+        "source_quote": "Sulfur was melt-infused into the ZDC–T hosts. Sulfur powder and ZDC–T were ground together in a 7:3 mass ratio, and the mixture was heated to 155 °C for 12 h in a tube furnace under an argon atmosphere to form the S@ZDC–T composite. Working electrodes were fabricated by mixing S@ZDC–T, carbon nanotubes (CNTs), and polytetrafluoroethylene (PTFE) in a mass ratio of 7:2:1 to form a slurry. The slurry was coated onto the Ti mesh and dried in vacuum oven at 80 °C for 12 h, and then punched into disks (Ф = 12 mm) to fabricate the working electrode. The average mass loading of the obtained sulfur cathode material was 2–2.5 mg cm−2."
+      },
+      {
+        "paragraph_id": "p0165",
+        "source_quote": "The electrochemical performance of the S@ZDC–T cathodes was evaluated using CR2032 coin cells at room temperature (25 °C), and all specific capacities were calculated based on the sulfur mass in the cathode. These cells were assembled with copper foil as the counter electrode, a glass fiber membrane as the separator, and 160 μL of 0.5 M CuSO4 aqueous solution as the electrolyte. GCD tests were performed in the voltage window of 0.01–0.36 V (vs. Cu/Cu2+) using a Neware battery test system. CV and EIS were performed on a Gamry Interface 1000 workstation."
+      }
+    ]
+  }
+]
