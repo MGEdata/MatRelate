@@ -35,3 +35,5 @@ Copy-Item env.example .env
 ```
 
 电池、钙钛矿、EMI 和自定义场景的表格输出为 CSV。焊接场景另行导出母材与焊材汇总表 `deep_results_with_base_metal_filler.xlsx`。
+
+焊接专用工作流和提示词位于 `welding/`。焊接与其他场景共用根目录的文档解析等工具；所有入口都从根目录的 `.env` 读取模型配置。
