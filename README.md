@@ -15,7 +15,7 @@ MatRelate is a Python library for extracting materials, processing, and test dat
 Clone the repository and install MatRelate from local source. Use Python 3.12 or newer. Replace `GITHUB_CLONE_URL` with the URL from this repository's **Code** menu.
 
 ```sh
-git clone "GITHUB_CLONE_URL" MatRelate
+git clone "https://github.com/MGEdata/MatRelate.git" MatRelate
 cd MatRelate
 pip install .
 ```
