@@ -2,7 +2,7 @@
   <img src="assets/matrelate-logo.png" alt="MatRelate logo" width="480">
 </p>
 
-# MatRelate
+
 
 MatRelate is a Python library for extracting materials, processing, and test data from research papers. The built-in scenes cover batteries, polymer EMI shielding, perovskite solar cells, and welding. Extraction uses the configured model API, which receives document content.
 
@@ -15,7 +15,7 @@ MatRelate is a Python library for extracting materials, processing, and test dat
 Clone the repository and install MatRelate from local source. Use Python 3.12 or newer. Replace `GITHUB_CLONE_URL` with the URL from this repository's **Code** menu.
 
 ```sh
-git clone "https://github.com/MGEdata/MatRelate.git" MatRelate
+git clone https://github.com/MGEdata/MatRelate.git
 cd MatRelate
 pip install .
 ```
