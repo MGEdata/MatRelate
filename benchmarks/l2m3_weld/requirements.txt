@@ -1,0 +1,12 @@
+ase
+beautifulsoup4
+langchain-classic>=1,<2
+langchain-core>=1,<2
+langchain-openai>=1,<2
+lxml
+omegaconf
+openai>=2,<3
+pydantic>=2,<3
+python-dotenv
+regex
+tiktoken

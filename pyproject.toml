@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matrelate"
+version = "0.1.0"
+description = "Materials processing and test data extraction from research papers"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic>=2.10,<3",
+  "langgraph>=1,<2",
+  "langchain-core>=1,<2",
+  "langchain-community>=0.4,<0.5",
+  "dashscope>=1.25,<2",
+  "PyMuPDF>=1.26,<2",
+  "pdfplumber>=0.11,<1",
+  "lxml>=6,<7",
+  "beautifulsoup4>=4.13,<5",
+  "pandas>=2.3,<3",
+  "numpy>=2.2,<3",
+  "openpyxl>=3.1,<4",
+  "Unidecode>=1.4,<2",
+  "pymongo>=4.15,<5",
+  "fonttools>=4.60,<5",
+  "gensim>=4.4,<5",
+  "scipy>=1.16,<2",
+]
+
+[project.optional-dependencies]
+openai = ["langchain-openai>=1,<2", "httpx>=0.27,<1"]
+deepseek = ["langchain-deepseek>=1,<2"]
+google = ["langchain-google-genai>=4,<5"]
+
+[project.scripts]
+matrelate = "matrelate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+matrelate = ["prompts/*.md", "prompts/*/*.md", "prompts/*/*.json", "prompts/*/example_config.py", "prompts/*/validate_examples.py"]

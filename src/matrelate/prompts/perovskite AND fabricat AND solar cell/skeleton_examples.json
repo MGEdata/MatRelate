@@ -1,0 +1,216 @@
+[
+  {
+    "materials": [
+      {
+        "name": "ITO",
+        "role": "electrode",
+        "state": ""
+      },
+      {
+        "name": "SnO2",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "CMTA-treated FA0.875MA0.075Cs0.05PbI3",
+        "role": "absorber_material",
+        "state": ""
+      },
+      {
+        "name": "spiroOMeTAD",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "Au",
+        "role": "electrode",
+        "state": ""
+      }
+    ],
+    "processing_method": "CMTA incorporation into the perovskite precursor, perovskite film formation in air, and multilayer solar-cell fabrication",
+    "data_features": "specimen label: target (CMTA-treated rigid device); materials: ITO, SnO2, CMTA-treated FA0.875MA0.075Cs0.05PbI3, spiroOMeTAD, Au; layer functions: ITO (Front electrode), SnO2 (Electron-transport layer), CMTA-treated FA0.875MA0.075Cs0.05PbI3 (Absorber formation), spiroOMeTAD (Hole-transport layer), Au (Back electrode); processing: CMTA incorporation and multilayer device fabrication; device configuration: ITO/SnO2/FA0.875MA0.075Cs0.05PbI3/spiroOMeTAD/Au; test method: J–V measurement; test conditions: scan direction, illumination and active area not reported in the supplied passage; test object: CMTA-treated rigid perovskite solar cell.",
+    "source_quote": [
+      "In this work, 2-chloro-N-(5-methyl-1,3,4-thiadiazol-2-yl)acetamide (CMTA) is incorporated into the perovskite precursor to regulate crystallization kinetics during film formation and to passivate bulk defects.",
+      "To evaluate the photovoltaic performance of the control and target PSCs, devices with architecture of ITO/SnO2/FA0.875MA0.075Cs0.05PbI3/spiroOMeTAD/Au were fabricated, as shown in Fig. 6a.",
+      "The optimal concentration of CMTA is 2 mg/ml (Fig. S15b)."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "FTO",
+        "role": "electrode",
+        "state": ""
+      },
+      {
+        "name": "TiO2",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "CsPbBr3",
+        "role": "absorber_material",
+        "state": "Film"
+      },
+      {
+        "name": "polyvinyl acetate (PVAC)",
+        "role": "interface_modifier",
+        "state": "Modifier formulation at 0.6 mg/mL"
+      },
+      {
+        "name": "carbon",
+        "role": "electrode",
+        "state": ""
+      }
+    ],
+    "processing_method": "CsPbBr3 film preparation, PVAC surface modification and HTL-free carbon-electrode solar-cell fabrication",
+    "data_features": "specimen label: PVAC; materials: FTO, TiO2, CsPbBr3, polyvinyl acetate (PVAC), carbon; layer functions: FTO (Front electrode), TiO2 (Electron-transport layer), CsPbBr3 (Absorber formation), polyvinyl acetate (PVAC) (Interface treatment), carbon (Back electrode); processing: Surface modification and HTL-free device fabrication; device configuration: FTO/TiO2/CsPbBr3/PVAC/carbon; test method: J–V measurement; test conditions: scan direction, illumination and active area not reported in the supplied passage; test object: HTL-free carbon-based CsPbBr3 solar cell with PVAC-modified CsPbBr3 film and CsPbBr3/carbon interface.",
+    "source_quote": [
+      "In this work, we introduced polyvinyl acetate (PVAC), cetyltrimethylammonium bromide (CTAB), and tetrabutylammonium iodide (TBAI) as multifunctional modifiers to simultaneously modify the CsPbBr₃ film and the CsPbBr₃/carbon back interface.",
+      "To evaluate the modification effects, corresponding C–PSCs with the configuration of FTO/TiO₂/CsPbBr₃/modifier/carbon (modifier = PVAC, CTAB, or TBAI) were fabricated following the procedure outlined in Fig. 2a.",
+      "Optimal PCE values with high reproducibility were achieved at concentrations of 0.6 mg mL−1 for PVAC, 1.0 mg mL−1 for CTAB, and 0.6 mg mL−1 for TBAI, which were consistent with the morphological trends observed in the SEM analysis."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "CP-modified perovskite",
+        "role": "absorber_material",
+        "state": ""
+      }
+    ],
+    "processing_method": "Pre-synthesized RbPb2Br5 crystal incorporation into perovskite precursor, antisolvent-assisted film formation and inverted solar-cell fabrication",
+    "data_features": "specimen label: CP; materials: CP-modified perovskite; layer functions: CP-modified perovskite (Absorber formation); processing: CP incorporation and inverted device fabrication; device configuration: Inverted perovskite solar cell; exact stack not specified in the supplied main text; test method: J–V measurement; test conditions: scan direction, illumination and active area not reported in the supplied passage; test object: CP-based inverted perovskite solar cell.",
+    "source_quote": [
+      "The results show that after added RbPb2Br5 crystalline powder (CP), the perovskite precursor solution exhibited larger colloidal size and lower zeta potential compared with added monomeric powder (RbBr +2PbBr2, MP).",
+      "CP promoted nucleation and growth of perovskite films during the phase transition at room temperature with only 2% molar ratios usage.",
+      "The prepared inverted perovskite solar cells achieved a power conversion efficiency (PCE) of 26.20%."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "FTO",
+        "role": "electrode",
+        "state": ""
+      },
+      {
+        "name": "SnO2",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "Perovskite",
+        "role": "absorber_material",
+        "state": ""
+      },
+      {
+        "name": "Spiro-OMeTAD",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "Au",
+        "role": "electrode",
+        "state": ""
+      }
+    ],
+    "processing_method": "FTO preparation, SnO2 chemical bath deposition, CsI/PbI2 vapor transport deposition, organic-halide spray conversion and annealing, Spiro-OMeTAD spraying and Au vacuum deposition",
+    "data_features": "specimen label: not reported (low-porosity PbI2-template branch); materials: FTO, SnO2, Perovskite, Spiro-OMeTAD, Au; layer functions: FTO (Front electrode), SnO2 (Electron-transport layer), Perovskite (Low-porosity PbI2 template conversion), Spiro-OMeTAD (Hole-transport layer), Au (Back electrode); processing: Vapor transport deposition, spray conversion and device fabrication; device configuration: FTO/SnO2/Perovskite/Spiro-OMeTAD/Au; test method: J–V measurement; test conditions: reverse scan, AM 1.5 G, 100 mW/cm2, 0.148 cm2 aperture; test object: low-porosity PbI2-template-derived n-i-p perovskite solar cell.",
+    "source_quote": [
+      "To prepare the PbI2 film, the SnO2-coated FTO substrate was UVO-treated for 10 min, then 40 nm CsI and 400 nm PbI2 was deposited onto the substrate via vapor transport deposition.",
+      "After spray coating, the films were annealed on a 170 °C hotplate for 20 min in the air (30%–40% RH) to form perovskites.",
+      "Complete n-i-p devices (FTO/SnO2/Perovskite/Spiro-OMeTAD/Au) were fabricated to assess the photovoltaic impact of PbI2 template porosity.",
+      "Reverse-scan current-voltage (J-V) curves of champion devices (Fig. 5b) show systematic performance enhancement with decreasing precursor porosity."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "ITO",
+        "role": "electrode",
+        "state": ""
+      },
+      {
+        "name": "SnO2",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "Perovskite",
+        "role": "absorber_material",
+        "state": "Film"
+      },
+      {
+        "name": "i-BABr",
+        "role": "interface_modifier",
+        "state": ""
+      },
+      {
+        "name": "Spiro-OMeTAD",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "copper phthalocyanine (CuPc)",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "Ag",
+        "role": "electrode",
+        "state": ""
+      }
+    ],
+    "processing_method": "Perovskite device-stack fabrication with i-BABr treatment, sequential vacuum thermal evaporation of dopant-free Spiro-OMeTAD/CuPc and Ag electrode integration",
+    "data_features": "specimen label: TE-S/C; materials: ITO, SnO2, Perovskite, i-BABr, Spiro-OMeTAD, copper phthalocyanine (CuPc), Ag; layer functions: ITO (Front electrode), SnO2 (Electron-transport layer), Perovskite (Absorber formation), i-BABr (Interface treatment), Spiro-OMeTAD (Hole-transport layer), copper phthalocyanine (CuPc) (Hole-transport layer), Ag (Back electrode); processing: Sequential thermal evaporation and device fabrication; device configuration: ITO/SnO2/Perovskite/i-BABr/Spiro-OMeTAD/CuPc/Ag; test method: J–V measurement; test conditions: scan direction, illumination and active area not reported in the supplied passage; test object: TE-S/C solar cell with evaporated Spiro-OMeTAD/CuPc bilayer HTL.",
+    "source_quote": [
+      "The device with a 25 nm CuPc layer deposited on a perovskite substrate modified by a 10-nm small-molecule interlayer exhibits the highest PCE.",
+      "For simplicity, CuPc samples with and without Spiro-OMeTAD small-molecule interlayer modification are designated as TE-S/C and TE-C, respectively.",
+      "The device was designed with the following configuration of ITO/SnO2/Perovskite/i-BABr/Spiro-OMeTAD or not/CuPc/Ag, as showed in Fig. 4a.",
+      "The TE-S/C device with highest PCE of 19.8%, characterized by a V OC of 1.11 V, J SC of 22.94 mA/cm2, and FF of 77.57%, as delineated in Fig. 4b.",
+      "Specifically, the average PCE escalated from 13.10% to 18.43%, the open circuit voltage (V OC ) improved from 1.01 V to 1.08 V, the J SC increased from 21.28 mA/cm2 to 22.36 mA/cm2, and the FF saw a rise from 60.7% to 76.4%."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "FTO",
+        "role": "electrode",
+        "state": ""
+      },
+      {
+        "name": "SnO2",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "CsPbBr3",
+        "role": "absorber_material",
+        "state": ""
+      },
+      {
+        "name": "potassium bromodifluoroacetate (KBDFA)",
+        "role": "interface_modifier",
+        "state": "Solution at 5 mg/mL before spray coating"
+      },
+      {
+        "name": "NiOX",
+        "role": "charge_transport_material",
+        "state": ""
+      },
+      {
+        "name": "ITO",
+        "role": "electrode",
+        "state": ""
+      }
+    ],
+    "processing_method": "FTO preparation, SnO2 chemical bath deposition, sequential CsBr/PbBr2 evaporation and annealing, KBDFA spray treatment, NiOX electron-beam evaporation and annealing, and ITO sputtering",
+    "data_features": "specimen label: KBDFA (small-area device); materials: FTO, SnO2, CsPbBr3, potassium bromodifluoroacetate (KBDFA), NiOX, ITO; layer functions: FTO (Front electrode), SnO2 (Electron-transport layer), CsPbBr3 (Absorber formation), potassium bromodifluoroacetate (KBDFA) (Interface treatment), NiOX (Hole-transport layer), ITO (Back electrode); processing: Thermal evaporation, spray treatment and device fabrication; device configuration: FTO/SnO2/CsPbBr3/KBDFA/NiOX/ITO; test method: J–V measurement; test conditions: 100 mW/cm2, 0.09 cm2 aperture; scan direction not reported; test object: KBDFA-modified small-area semi-transparent CsPbBr3 solar cell.",
+    "source_quote": [
+      "130 nm of CsBr, 170 nm of PbBr2, 130 nm of CsBr, and 170 nm of PbBr2 were sequentially evaporated at a deposition rate of 0.5 Å/s.",
+      "To investigate the effect of KBDFA modification on the photovoltaic performance of devices, we fabricated semi-transparent PSCs with the structure of FTO/SnO2/CsPbBr3/KBDFA/NiOX/ITO.",
+      "A mask with an aperture area of 0.09 cm2 and 64 cm2 for small-area and mini-module device was used."
+    ]
+  }
+]

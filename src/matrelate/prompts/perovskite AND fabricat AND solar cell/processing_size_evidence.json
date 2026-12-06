@@ -1,0 +1,70 @@
+[
+  {
+    "sample_example_index": 0,
+    "paper": "173913",
+    "paragraphs": [
+      {
+        "id": "p0080",
+        "quote": "The surface morphology of perovskite films is studied by using scanning electron microscopy (SEM), as shown in Figs. 4a–b. The results show that the introduction of CMTA improves the crystal quality of the perovskite films, resulting in larger average grain size and smoother surfaces. The average grain size of the target film is 852.9 nm, compared to 398.9 nm for the control film (Fig. S9). In addition, cross-sectional SEM analysis (Fig. S10) reveals that the target film exhibits more vertical crystal growth, indicating higher crystallinity. Atomic force microscopy (AFM) shows that the root-mean-square (RMS) roughness of the perovskite films decreases from 25.6 nm (control) to 20.8 nm (target) (Figs. 4c–d), suggesting smoother film surfaces, which are favorable for improving interfacial contact and reducing charge transfer loss at the heterojunction. Kelvin probe force microscopy (KPFM) images show a more uniform surface potential distribution in the target film, indicating fewer defects and better film uniformity (Figs. 4e–f and S11). Fig. S12 presents the UV–vis absorption spectra of the control and target perovskite films. Compared to the control, the target film exhibits stronger light absorption in the 550–900 nm range, which is attributed to reduced interfacial defects and improved film quality resulting from CMTA modification. Both films display similar absorption edges, indicating that the bandgap (~1.53 eV) of the perovskite remains unchanged after CMTA incorporation (Fig. S13)."
+      }
+    ]
+  },
+  {
+    "sample_example_index": 1,
+    "paper": "174061",
+    "paragraphs": [
+      {
+        "id": "p0040",
+        "quote": "Fig. 1a and b presents scanning electron microscope (SEM) images of the unmodified CsPbBr3 films. The sizes of CsPbBr3 grains range approximately from 0.1 to 0.5 μm, with clearly visible continuous pinholes on the film surface. Additionally, numerous voids are observed between the grains, resulting in a relatively rough surface. These defects primarily originate from the poorly controlled, rapid crystallization process of CsPbBr₃ [33]. PVAC was first applied as a passivator to modify CsPbBr₃ films. As the SEM images in Fig. S1–S3 shown, the concentration of PVAC impacts the passivation effect strongly and the optimal concentration of PVAC is 0.6 mg mL−1. Fig. 1c demonstrates that CsPbBr₃ film treated with 0.6 mg mL−1 PVAC exhibits a relatively smooth and compact surface, where grain boundary gaps are effectively filled. For a comparative evaluation of different modifiers, CTAB and TBAI were also applied to treat the CsPbBr₃ films. The SEM images in Fig. S4–S7 confirm that CTAB also demonstrates effective passivation, with an optimal concentration of 10 mg mL−1. However, as seen in Fig. 1d, the CTAB-modified CsPbBr₃ film appears less smooth than the PVAC-modified counterpart. Although TBAI shares the same optimal concentration of 0.6 mg mL−1, as supported by the SEM images in Fig. 1e and Fig. S8–S10, the modified films still retain numerous pores and distinct grain boundaries, which could adversely affect the performance of the corresponding C–PSCs [34]."
+      }
+    ]
+  },
+  {
+    "sample_example_index": 2,
+    "paper": "175374",
+    "paragraphs": [
+      {
+        "id": "p0040",
+        "quote": "Generally, the formation of perovskite films is generally closely related to the colloidal size and double electric layer state of the perovskite precursor solution. According to the classical LaMer nucleation theory [21,22], large-sized colloids can act as nucleation sites that significantly reduce the energy barrier for nucleation, thus promoting the formation of high-quality α-phase perovskite films [23,24]. Therefore, gaining a deeper understanding of colloidal behavior in perovskites and achieving precise control over it are crucial for further improving the quality and uniformity of the final films. We synthesized 2D RbPb2Br5 (Figs. S1 and S2) to control the size of colloids in the precursor solution, the synthesis method is shown in Fig. S3. After adding the 2% RbPb2Br5 (Figs. S4 and S5) into perovskite precursor solution the average colloidal size of CP precursor solution increased from 25 nm to 1470 nm, whereas the MP reached only 808 nm, as characterized by dynamic light scattering (DLS) in Fig. 1(a). A larger colloidal size promotes the heterogeneous nucleation process of perovskite. The reduced heterogeneous nucleation energy (ΔGₕₑₜ*, Eq. S1 and Fig. S6) is also reflected in a decreased contact angle (θ) [25]. The contact angle of the control perovskite precursor on the ITO glass was approximately 32.06°, which decreased to about 28.76° after the addition of RbPb2Br5 (Fig. S7). To further investigate the relationship between colloidal behavior and nucleation rate, we conducted zeta potential measurements on the colloidal solution, as shown in Fig. 1b. After adding RbPb2Br5 crystals, the zeta potential of perovskite colloidal particles obviously increased from −7.56 mV to −2.85 mV, while MP perovskite colloidal particles increased to −6.48 mV. According to the classical Derjaguin-Landau-Verwey-Overbeek (DLVO) theory, the total interaction potential energy between colloidal particles is the sum of attractive and repulsive forces [26]. When this total potential is negative, van der Waals attraction dominates, causing particles to attract one another; the colloidal system thus becomes unstable and prone to aggregation. The zeta potential quantifies the electrostatic repulsion. When colloidal particles have a high absolute value of zeta potential, they will tend to repel each other. However, when the absolute value of the zeta potential is smaller, colloidal particles are more likely to overcome the potential energy barrier and aggregate (tending toward a state of aggregation) [27]. Therefore, lower zeta potential tends to result in larger colloidal particle sizes."
+      },
+      {
+        "id": "p0050",
+        "quote": "Scanning electron microscopy (SEM) images indicate that a rapid nucleation rate led to perovskite films with superior crystalline quality and more uniform grains (Fig. 1d–f). The Control halide perovskite film was formed with a small grain size (0.59 μm). The MP films exhibited non-uniform grain size distribution, which reduces the average grain size to 0.82 μm. In contrast, the CP film exhibited large and uniformly distributed grains, with the average grain size increased to 1.15 μm. The improved crystallinity of the perovskite film after adding RbPb2Br5 demonstrated that an efficient heterogeneous nucleation rate contributed to increased grain size."
+      }
+    ]
+  },
+  {
+    "sample_example_index": 3,
+    "paper": "175873",
+    "paragraphs": [
+      {
+        "id": "p0115",
+        "quote": "F-doped SnO2 glass (FTO) was etched using a femtosecond laser, then cleaned in a detergent, deionized water (H2O), and ethanol for 15 min, respectively. The glass was dried under dry air, followed by an ultraviolet/ozone (UVO) treatment for 15 min. A SnO2 electron-transport layer (ETL) was subsequently deposited on FTO via chemical bath deposition, following previously reported procedures [42]. To prepare the PbI2 film, the SnO2-coated FTO substrate was UVO-treated for 10 min, then 40 nm CsI and 400 nm PbI2 was deposited onto the substrate via vapor transport deposition. The FAI/FABr solution (0.12 M) with a molar ratio of 1:1 in IPA was sprayed onto the top of the PbI2 film under 30% humidity conditions [43]. The movement trajectory of the spray nozzle was governed by an x-y-z motion system. Depending on the actual reaction dynamics of the perovskite film, the working distance between the nozzle and the substrate was fine-tuned within a range of 2.5 to 3.5 cm. The spacing between adjacent spray paths was set to 3 mm, with a constant nozzle scan speed of 3 mm/s. The precursor liquid flow rate and the N2 carrier gas pressure were maintained at 0.3 mL/min and 1.6 psi, respectively. Only a single spray cycle was applied. For a PbI2 film measuring 1.25 × 2 cm2, the target spray coverage was defined as 4.6 × 4.6 cm2, with the sample positioned precisely at the center of this region. After spray coating, the films were annealed on a 170 °C hotplate for 20 min in the air (30%–40% RH) to form perovskites. The hole-transport layer (HTL) was formed by spraying a Spiro-OMeTAD solution, prepared according to prior work [44,45]. Finally, 80 nm gold was vacuum-deposited as the back electrode."
+      }
+    ]
+  },
+  {
+    "sample_example_index": 4,
+    "paper": "175960",
+    "paragraphs": [
+      {
+        "id": "p0060",
+        "quote": "A series of devices incorporating CuPc layers of different thicknesses were fabricated, and their photovoltaic performance parameters are summarized in Fig. S3. A gradual decline in the device's PCE, short-circuit current density (J SC ), and fill factor (FF) was observed in concordance with increasing CuPc thickness. This trend is primarily attributable to the increase in the device's series resistance as the CuPc film thickness increases. The device with a 25 nm CuPc layer deposited on a perovskite substrate modified by a 10-nm small-molecule interlayer exhibits the highest PCE. Therefore, unless otherwise specified, all subsequent experiments and characterizations in this manuscript adopt these aforementioned conditions. For simplicity, CuPc samples with and without Spiro-OMeTAD small-molecule interlayer modification are designated as TE-S/C and TE-C, respectively. Samples with only evaporated Spiro-OMeTAD are denoted as TE-S, while those with traditionally spin-coated Spiro-OMeTAD are referred to as SP-S."
+      },
+      {
+        "id": "p0100",
+        "quote": "Subsequently, perovskite solar devices based on TE-C and TE-S/C were fabricated to evaluate the effect of a small molecule substrate modification on their photovoltaic performance. The device was designed with the following configuration of ITO/SnO2/Perovskite/i-BABr/Spiro-OMeTAD or not/CuPc/Ag, as showed in Fig. 4a. The TE-S/C device with highest PCE of 19.8%, characterized by a V OC of 1.11 V, J SC of 22.94 mA/cm2, and FF of 77.57%, as delineated in Fig. 4b. It is worth noting that although the FF is greatly improved with the assistance of the Spiro-OMeTAD layer, it still cannot match that of the devices fabricated by the spin-coating method. This may be attributed to the relatively low intrinsic carrier mobility of undoped Spiro films (Fig. S11) and the influence of the contact interface between CuPc and the electrode. The incorporation of the small-molecule substrate induces a distinct enhancement in the device's photovoltaic performance metrics, as illustrated in Table S3. Specifically, the average PCE escalated from 13.10% to 18.43%, the open circuit voltage (V OC ) improved from 1.01 V to 1.08 V, the J SC increased from 21.28 mA/cm2 to 22.36 mA/cm2, and the FF saw a rise from 60.7% to 76.4%. Additionally, the external quantum efficiency (EQE) is consistent with their higher Jsc values, as shown in Fig. 4c."
+      }
+    ]
+  },
+  {
+    "sample_example_index": 5,
+    "paper": "176242",
+    "paragraphs": [
+      {
+        "id": "p0045",
+        "quote": "First, we used femtosecond laser etching to pattern the fluorine-doped tin oxide (FTO) glass. The patterned FTO was then ultrasonically cleaned for 15 min sequentially with detergent, deionized water (H2O), and anhydrous ethanol, followed by drying with a N2 gas stream. Finally, the FTO was treated with ultraviolet/ozone (UVO) for 10 min. The SnO2 layer was deposited using a chemical bath deposition method. First, a SnO2·2H2O stock solution was prepared by adding 2.5 mL of hydrochloric acid, 2.5 g of urea, 0.548 g of SnCl2, and 50 μL of mercaptoacetic acid to 200 mL of ice-cold deionized water. 20 mL of the stock solution was added to 100 mL of deionized water, mixed thoroughly in a glass container, and the cleaned FTO glass was immersed in the mixture. The container was then sealed with plastic wrap and heated at 90 °C for 180 min on a hot plate. Subsequently, it was annealed at 170 °C for 60 min. After natural cooling, the glass was stored for later use. In the preparation of the perovskite layer, the thickness of each layer was controlled by a quartz crystal microbalance (QCM). The substrate, CsBr, and PbBr2 powders were placed in a thermal evaporation system, and the vacuum chamber was evacuated to a pressure of ∼10−4 Pa. 130 nm of CsBr, 170 nm of PbBr2, 130 nm of CsBr, and 170 nm of PbBr2 were sequentially evaporated at a deposition rate of 0.5 Å/s. Finally, the perovskite thin film was obtained by annealing on a hot plate. 5 mg/mL KBDFA solution was uniformly sprayed onto the perovskite surface using an ultrasonic spray coating technique, with a distance of 10 mm between adjacent nozzle paths. The number of spraying cycles was kept consistent for each sample. The spraying area was determined according to the sample size, the spraying speed was 10 mm/s, and the liquid flow rate was kept constant at 0.38 mL/min. After spraying, the samples were annealed on a hot plate at 90 °C in air (relative humidity approximately 40%) for 15 min. Subsequently, the hole transport layer (NiOX) was deposited by electron beam evaporation to a thickness of 35 nm. After annealing at 300 °C for 60 min, a uniform NiOX layer was deposited on the perovskite layer, forming a good interface. Subsequently, an ITO electrode with a thickness of 200 nm was sputtered at a power of 1.5 kW to complete the fabrication of the semi-transparent solar cell."
+      }
+    ]
+  }
+]

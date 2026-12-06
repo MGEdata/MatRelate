@@ -1,0 +1,170 @@
+[
+  {
+    "data_features": "Base material: [X80M], Filler material: [ER70S, ER80S], Welding method: automatic welding, welding_specimen_number:801101:(Original text), Test method and conditions: transverse tensile, test zone: entire welded joint",
+    "source_quote": [
+      "Welding process see Table 2",
+      "Tensile properties see Table 3"
+    ],
+    "materials": [
+      {
+        "name": "X80M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "ER70S",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "ER80S",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "ER80S",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "ER80S",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "SMAW"
+  },
+  {
+    "data_features": "Base material: [X80M], Filler material: [Kobe Steel LB52U, Böhler E10018, Böhler E10018], Welding method: SMAW, welding_specimen_number:801101:(Original text), Test method and conditions: -40°C low-temperature impact, flat welding position weld center",
+    "source_quote": [
+      "From the base material, heat-affected zone, and weld of the X80 pipeline steel welded joint, square specimens of size $10 , mm \\times 10 , mm \\times 5 , mm$ were cut by wire cutting.",
+      "Using MX-0580 microcomputer-controlled electronic universal material testing machine, the room-temperature tensile properties of pipeline steel and its welded joint specimens with and without electrolytic hydrogen permeation were tested."
+    ],
+    "materials": [
+      {
+        "name": "X80M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "Kobe Steel LB52U",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "Böhler E10018",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "Böhler E10018",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "SMAW"
+  },
+  {
+    "data_features": "Base material: [X80], Filler material: [], Welding method: Submerged Arc Welding,welding_specimen_number:SAW001, Test conditions and method: slow strain rate tensile testing, strain rate 5e-7 s-1, SRB-inoculated medium, open-circuit potential (no applied CP), temperature 32±2°C (fracture area: HAZ), test zone: the entire welded joint",
+    "source_quote": [
+      "The welded joints used in this study were sourced from a decommissioned submerged arc welded pipeline in China.",
+      "Most of the SSRT samples fractured within WZ",
+      "A constant-temperature water bath was used to maintain the experimental temperature at 32 ± 2 °C",
+      "The strain rate was set at 5 × 10−7 s−1"
+    ],
+    "materials": [
+      {
+        "name": "X80",
+        "role": "base_metal",
+        "state": ""
+      }
+    ],
+    "processing_method": "Submerged Arc Welding"
+  },
+  {
+    "data_features": "base_material:[L450M], filler_material:[E6010,E81T8-Ni2JH8], welding_method:SMAW+FCAW-S, welding_specimen_number:SMAWFCAW-S001 , test_method_and_conditions:transverse tensile test (GB/T 228.1-2021), specimen_area:entire welded joint",
+    "source_quote": [
+      "Table 3 Hybrid welding process adopted",
+      "Table 4 Welding consumables used in welding test",
+      "Table 7 Transverse tensile test results"
+    ],
+    "materials": [
+      {
+        "name": "L450M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "E6010",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "E81T8-Ni2JH8",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "SMAW+FCAW-S"
+  },
+  {
+    "data_features": "base_material:[L450M], filler_material:[ER70S-6,E8018-C3H4R], welding_method:GTAW+SMAW,welding_specimen_number:02, test_method_and_conditions:-10℃ Charpy impact test (GB/T 229-2020), specimen_area:fusion line",
+    "source_quote": [
+      "Table 3 Hybrid welding process adopted",
+      "Table 4 Welding consumables used in welding test",
+      "Table 10 Impact test results"
+    ],
+    "materials": [
+      {
+        "name": "L450M",
+        "role": "base_metal",
+        "state": ""
+      },
+      {
+        "name": "ER70S-6",
+        "role": "filler",
+        "state": ""
+      },
+      {
+        "name": "E8018-C3H4R",
+        "role": "filler",
+        "state": ""
+      }
+    ],
+    "processing_method": "GTAW+SMAW"
+  },
+  {
+    "data_features": "Base material: [X80 Nb58], Filler material: [], Welding method: Submerged Arc Welding, welding_specimen_number:SAW001:(Nb58), Test method and conditions: Charpy V-notch impact test at -40°C per ASTM E2298, specimen dimensions 55 mm × 10 mm × 10 mm, notched at fusion line, Test zone: CGHAZ",
+    "source_quote": [
+      "To investigate the effect of Nb content on the low-temperature impact toughness of the CGHAZs, the low-temperature impact toughness was measured at −40℃ and −60℃ using the standard Charpy V-notch (CVN) test, following ASTM E2298.",
+      "The equivalent notching positions in the welded joints of the three X80 pipeline steels are specifically located at the equivalent FL, as shown in Fig. 1.",
+      "At FL notching positions, the impact energies are 66 J, 133 J, and 194 J at −40°C",
+      "Fig. 6. Impact toughness of three studied samples (Nb58, Nb76 and Nb91)."
+    ],
+    "materials": [
+      {
+        "name": "X80 Nb58",
+        "role": "base_metal",
+        "state": ""
+      }
+    ],
+    "processing_method": "Submerged Arc Welding"
+  },
+  {
+    "data_features": "Base material: [X80 Nb76], Filler material: [], Welding method: Submerged Arc Welding, welding_specimen_number:SAW002:(Nb76), Test method and conditions: Charpy V-notch impact test at -40°C per ASTM E2298, specimen dimensions 55 mm × 10 mm × 10 mm, notched at fusion line, Test zone: CGHAZ",
+    "source_quote": [
+      "To investigate the effect of Nb content on the low-temperature impact toughness of the CGHAZs, the low-temperature impact toughness was measured at −40℃ and −60℃ using the standard Charpy V-notch (CVN) test, following ASTM E2298.",
+      "The equivalent notching positions in the welded joints of the three X80 pipeline steels are specifically located at the equivalent FL, as shown in Fig. 1.",
+      "At FL notching positions, the impact energies are 66 J, 133 J, and 194 J at −40°C",
+      "Fig. 6. Impact toughness of three studied samples (Nb58, Nb76 and Nb91)."
+    ],
+    "materials": [
+      {
+        "name": "X80 Nb76",
+        "role": "base_metal",
+        "state": ""
+      }
+    ],
+    "processing_method": "Submerged Arc Welding"
+  }
+]

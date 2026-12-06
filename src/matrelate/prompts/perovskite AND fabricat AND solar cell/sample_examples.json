@@ -1,0 +1,682 @@
+[
+  {
+    "processing_params": [
+      {
+        "Perovskite precursor modification": {
+          "materials": [
+            {
+              "name": "FA0.875MA0.075Cs0.05PbI3 precursor",
+              "role": "absorber_material",
+              "state": "Before CMTA addition"
+            },
+            {
+              "name": "CMTA",
+              "state": "Precursor additive; 2 mg/ml"
+            }
+          ],
+          "modifier": "CMTA",
+          "concentration": "2 mg/ml"
+        }
+      },
+      {
+        "Perovskite film formation": {
+          "materials": [
+            {
+              "name": "CMTA-treated FA0.875MA0.075Cs0.05PbI3",
+              "role": "absorber_material",
+              "state": "Modified precursor before film formation"
+            },
+            {
+              "name": "CMTA-treated FA0.875MA0.075Cs0.05PbI3",
+              "state": "Output: absorber film; SEM grain-size measurement",
+              "role": "absorber_material",
+              "specification": "average grain size 852.9 nm"
+            }
+          ],
+          "atmosphere": "air"
+        }
+      },
+      {
+        "Solar-cell stack fabrication": {
+          "materials": [
+            {
+              "name": "ITO",
+              "role": "electrode",
+              "state": "Front contact"
+            },
+            {
+              "name": "SnO2",
+              "role": "charge_transport_material",
+              "state": "Electron-transport layer"
+            },
+            {
+              "name": "CMTA-treated FA0.875MA0.075Cs0.05PbI3",
+              "role": "absorber_material",
+              "state": "Absorber film"
+            },
+            {
+              "name": "spiroOMeTAD",
+              "role": "charge_transport_material",
+              "state": "Hole-transport layer"
+            },
+            {
+              "name": "Au",
+              "role": "electrode",
+              "state": "Back contact"
+            }
+          ]
+        }
+      }
+    ],
+    "device_configuration": "ITO/SnO2/FA0.875MA0.075Cs0.05PbI3/spiroOMeTAD/Au",
+    "test_method": "Current density–voltage (J–V) measurement",
+    "test_target": "CMTA-treated rigid perovskite solar cell",
+    "performance_result_source": "Fig. 6b; paragraph p0105; Table S2 is cited but not supplied",
+    "power_conversion_efficiency_name": "Champion J–V power conversion efficiency",
+    "power_conversion_efficiency_value": "24.56",
+    "power_conversion_efficiency_unit": "%",
+    "open_circuit_voltage_name": "Champion-device open-circuit voltage",
+    "open_circuit_voltage_value": "1.16",
+    "open_circuit_voltage_unit": "V",
+    "short_circuit_current_density_name": "Champion-device j–V short-circuit current density",
+    "short_circuit_current_density_value": "25.57",
+    "short_circuit_current_density_unit": "mA cm−2",
+    "fill_factor_name": "Champion-device fill factor",
+    "fill_factor_value": "82.8",
+    "fill_factor_unit": "%"
+  },
+  {
+    "processing_params": [
+      {
+        "CsPbBr3 surface modification": {
+          "materials": [
+            {
+              "name": "CsPbBr3",
+              "role": "absorber_material",
+              "state": "Unmodified film before PVAC surface treatment; SEM measurement",
+              "specification": "grain size approximately 0.1–0.5 μm; not modified-film grain size or layer thickness"
+            },
+            {
+              "name": "polyvinyl acetate (PVAC)",
+              "role": "interface_modifier",
+              "state": "0.6 mg mL−1 modifier formulation"
+            }
+          ],
+          "modifier": "PVAC",
+          "concentration": "0.6 mg mL−1"
+        }
+      },
+      {
+        "HTL-free device fabrication": {
+          "materials": [
+            {
+              "name": "FTO",
+              "role": "electrode",
+              "state": "Front contact"
+            },
+            {
+              "name": "TiO2",
+              "role": "charge_transport_material",
+              "state": "Electron-transport layer"
+            },
+            {
+              "name": "CsPbBr3",
+              "role": "absorber_material",
+              "state": "Film with PVAC surface modification"
+            },
+            {
+              "name": "polyvinyl acetate (PVAC)",
+              "role": "interface_modifier",
+              "state": "Applied interface modifier"
+            },
+            {
+              "name": "carbon",
+              "role": "electrode",
+              "state": "Back electrode"
+            }
+          ],
+          "layer sequence": "FTO/TiO2/CsPbBr3/PVAC/carbon",
+          "hole transport layer": "Absent; PVAC is an interface modifier"
+        }
+      }
+    ],
+    "test_method": "Current density–voltage (J–V) measurement",
+    "test_target": "HTL-free carbon-based CsPbBr3 solar cell with PVAC-modified CsPbBr3 film and CsPbBr3/carbon interface",
+    "performance_result_source": "Fig. 2b; paragraph p0050; Table S1 is cited but not supplied",
+    "power_conversion_efficiency_name": "Champion J–V power conversion efficiency",
+    "power_conversion_efficiency_value": "10.01",
+    "power_conversion_efficiency_unit": "%",
+    "open_circuit_voltage_name": "Champion-device open-circuit voltage",
+    "open_circuit_voltage_value": "1.52",
+    "open_circuit_voltage_unit": "V",
+    "short_circuit_current_density_name": "Champion-device j–V short-circuit current density",
+    "short_circuit_current_density_value": "7.75",
+    "short_circuit_current_density_unit": "mA cm−2",
+    "fill_factor_name": "Champion-device fill factor",
+    "fill_factor_value": "0.85",
+    "fill_factor_unit": "1"
+  },
+  {
+    "processing_params": [
+      {
+        "Perovskite precursor modification": {
+          "materials": [
+            {
+              "name": "perovskite precursor",
+              "role": "absorber_material",
+              "state": "Before CP addition"
+            },
+            {
+              "name": "RbPb2Br5 crystalline powder (CP)",
+              "state": "Pre-synthesized additive; reported 2% molar ratio"
+            },
+            {
+              "name": "CP-modified perovskite",
+              "state": "Output: precursor after CP addition; DLS colloidal-size measurement",
+              "role": "absorber_material",
+              "specification": "average colloidal size 1470 nm"
+            }
+          ],
+          "additive": "Pre-synthesized RbPb2Br5 crystalline powder (CP)",
+          "amount": "Reported 2% molar ratio; denominator not specified"
+        }
+      },
+      {
+        "Film formation": {
+          "materials": [
+            {
+              "name": "CP-modified perovskite",
+              "role": "absorber_material",
+              "state": "Precursor containing CP"
+            },
+            {
+              "name": "CP-modified perovskite",
+              "state": "Output: absorber film after crystallization; SEM grain-size measurement",
+              "role": "absorber_material",
+              "specification": "average grain size 1.15 μm"
+            }
+          ],
+          "operation": "Antisolvent-assisted drying and crystallization",
+          "phase transition": "Room-temperature phase transition"
+        }
+      },
+      {
+        "Inverted solar-cell fabrication": {
+          "materials": [
+            {
+              "name": "CP-modified perovskite",
+              "role": "absorber_material",
+              "state": "Absorber film"
+            }
+          ],
+          "architecture": "Inverted perovskite solar cell"
+        }
+      }
+    ],
+    "test_method": "Current density–voltage (J–V) measurement",
+    "test_target": "CP-based inverted perovskite solar cell",
+    "performance_result_source": "Fig. 4(a); paragraph p0080",
+    "power_conversion_efficiency_name": "Champion J–V power conversion efficiency",
+    "power_conversion_efficiency_value": "26.20",
+    "power_conversion_efficiency_unit": "%",
+    "open_circuit_voltage_name": "Champion-device open-circuit voltage",
+    "open_circuit_voltage_value": "1.205",
+    "open_circuit_voltage_unit": "V",
+    "short_circuit_current_density_name": "Champion-device j–V short-circuit current density",
+    "short_circuit_current_density_value": "25.51",
+    "short_circuit_current_density_unit": "mA cm−2",
+    "fill_factor_name": "Champion-device fill factor",
+    "fill_factor_value": "85.27",
+    "fill_factor_unit": "%"
+  },
+  {
+    "processing_params": [
+      {
+        "FTO substrate preparation": {
+          "materials": [
+            {
+              "name": "FTO",
+              "role": "electrode",
+              "state": "Glass substrate before patterning and cleaning"
+            }
+          ],
+          "patterning": "Femtosecond laser etching",
+          "sequential cleaning": "Detergent, deionized water and ethanol, 15 min each",
+          "drying": "Dry air",
+          "UVO duration": "15 min"
+        }
+      },
+      {
+        "SnO2 electron-transport layer": {
+          "materials": [
+            {
+              "name": "FTO",
+              "role": "electrode",
+              "state": "Patterned and cleaned substrate"
+            },
+            {
+              "name": "SnO2",
+              "role": "charge_transport_material",
+              "state": "Electron-transport layer deposited in this step"
+            }
+          ],
+          "method": "Chemical bath deposition"
+        }
+      },
+      {
+        "Inorganic precursor vapor transport deposition": {
+          "materials": [
+            {
+              "name": "FTO/SnO2",
+              "state": "SnO2-coated FTO substrate"
+            },
+            {
+              "name": "CsI",
+              "state": "Output: vapor-deposited precursor layer",
+              "specification": "40 nm thick"
+            },
+            {
+              "name": "PbI2",
+              "state": "Output: vapor-deposited low-porosity precursor layer",
+              "specification": "400 nm thick"
+            }
+          ],
+          "substrate pretreatment": "UVO for 10 min",
+          "CsI thickness": "40 nm",
+          "PbI2 thickness": "400 nm",
+          "template": "Low-porosity PbI2"
+        }
+      },
+      {
+        "FAI/FABr solution preparation": {
+          "materials": [
+            {
+              "name": "formamidinium iodide (FAI)"
+            },
+            {
+              "name": "formamidinium bromide (FABr)"
+            },
+            {
+              "name": "isopropanol (IPA)",
+              "state": "Solvent"
+            }
+          ],
+          "solutes": "Formamidinium iodide (FAI) and formamidinium bromide (FABr)",
+          "molar ratio": "FAI:FABr = 1:1",
+          "reported solution concentration": "0.12 M",
+          "solvent": "Isopropanol (IPA)"
+        }
+      },
+      {
+        "Organic-halide spray conversion": {
+          "materials": [
+            {
+              "name": "CsI/PbI2 on SnO2-coated FTO",
+              "state": "Deposited precursor film before spray conversion",
+              "specification": "1.25 × 2 cm2"
+            },
+            {
+              "name": "FAI/FABr solution",
+              "state": "0.12 M in IPA; 1:1 molar ratio"
+            }
+          ],
+          "input": "FAI/FABr solution in IPA",
+          "relative humidity": "30%",
+          "nozzle distance": "2.5–3.5 cm adjustable range",
+          "path spacing": "3 mm",
+          "scan speed": "3 mm/s",
+          "liquid flow": "0.3 mL/min",
+          "N2 carrier pressure": "1.6 psi",
+          "spray cycles": "1",
+          "spray coverage": "4.6 × 4.6 cm2 for a 1.25 × 2 cm2 film"
+        }
+      },
+      {
+        "Perovskite annealing": {
+          "materials": [
+            {
+              "name": "Perovskite",
+              "role": "absorber_material",
+              "state": "Film after organic-halide spray conversion"
+            }
+          ],
+          "temperature": "170 °C",
+          "duration": "20 min",
+          "atmosphere": "Air, 30%–40% RH"
+        }
+      },
+      {
+        "Hole-transport layer formation": {
+          "materials": [
+            {
+              "name": "Perovskite",
+              "role": "absorber_material",
+              "state": "Annealed film"
+            },
+            {
+              "name": "Spiro-OMeTAD",
+              "role": "charge_transport_material",
+              "state": "Solution for spraying"
+            }
+          ],
+          "method": "Spraying",
+          "material": "Spiro-OMeTAD solution"
+        }
+      },
+      {
+        "Back-electrode deposition": {
+          "materials": [
+            {
+              "name": "Spiro-OMeTAD",
+              "role": "charge_transport_material",
+              "state": "Hole-transport layer on the underlying device"
+            },
+            {
+              "name": "Au",
+              "role": "electrode",
+              "state": "Output: vacuum-deposited back electrode",
+              "specification": "80 nm thick"
+            }
+          ],
+          "method": "Vacuum deposition",
+          "material": "Au",
+          "thickness": "80 nm"
+        }
+      }
+    ],
+    "test_method": "Reverse-scan current density–voltage (J–V) measurement",
+    "test_target": "low-porosity PbI2-template-derived n-i-p perovskite solar cell",
+    "performance_result_source": "Fig. 5b; paragraphs p0095 and p0120",
+    "power_conversion_efficiency_name": "Champion J–V power conversion efficiency",
+    "power_conversion_efficiency_value": "14.12",
+    "power_conversion_efficiency_unit": "%",
+    "open_circuit_voltage_name": "Champion-device open-circuit voltage",
+    "open_circuit_voltage_value": "1.081",
+    "open_circuit_voltage_unit": "V",
+    "short_circuit_current_density_name": "Champion-device j–V short-circuit current density",
+    "short_circuit_current_density_value": "18.33",
+    "short_circuit_current_density_unit": "mA cm−2",
+    "fill_factor_name": "Champion-device fill factor",
+    "fill_factor_value": "0.712",
+    "fill_factor_unit": "1"
+  },
+  {
+    "processing_params": [
+      {
+        "Underlying device and surface treatment": {
+          "materials": [
+            {
+              "name": "ITO",
+              "role": "electrode",
+              "state": "Front contact"
+            },
+            {
+              "name": "SnO2",
+              "role": "charge_transport_material",
+              "state": "Electron-transport layer"
+            },
+            {
+              "name": "Perovskite",
+              "role": "absorber_material",
+              "state": "Absorber film"
+            },
+            {
+              "name": "i-BABr",
+              "role": "interface_modifier",
+              "state": "Surface treatment"
+            }
+          ],
+          "layer sequence": "ITO/SnO2/Perovskite/i-BABr"
+        }
+      },
+      {
+        "First HTL evaporation": {
+          "materials": [
+            {
+              "name": "Perovskite",
+              "role": "absorber_material",
+              "state": "i-BABr-treated surface"
+            },
+            {
+              "name": "Spiro-OMeTAD",
+              "role": "charge_transport_material",
+              "state": "Output: dopant-free evaporated interlayer",
+              "specification": "10 nm thick"
+            }
+          ],
+          "material": "Spiro-OMeTAD",
+          "method": "Vacuum thermal evaporation",
+          "thickness": "10 nm",
+          "doping": "Dopant-free"
+        }
+      },
+      {
+        "Second HTL evaporation": {
+          "materials": [
+            {
+              "name": "Spiro-OMeTAD",
+              "role": "charge_transport_material",
+              "state": "Previously evaporated interlayer",
+              "specification": "10 nm thick"
+            },
+            {
+              "name": "copper phthalocyanine (CuPc)",
+              "role": "charge_transport_material",
+              "state": "Output: dopant-free evaporated layer on Spiro-OMeTAD",
+              "specification": "25 nm thick"
+            }
+          ],
+          "material": "CuPc",
+          "method": "Vacuum thermal evaporation",
+          "thickness": "25 nm",
+          "doping": "Dopant-free"
+        }
+      },
+      {
+        "Back-electrode integration": {
+          "materials": [
+            {
+              "name": "copper phthalocyanine (CuPc)",
+              "role": "charge_transport_material",
+              "state": "Evaporated layer on Spiro-OMeTAD"
+            },
+            {
+              "name": "Ag",
+              "role": "electrode",
+              "state": "Back electrode"
+            }
+          ],
+          "material": "Ag"
+        }
+      }
+    ],
+    "device_configuration": "ITO/SnO2/Perovskite/i-BABr/Spiro-OMeTAD/CuPc/Ag",
+    "test_method": "Current density–voltage (J–V) measurement",
+    "test_target": "TE-S/C solar cell with evaporated Spiro-OMeTAD/CuPc bilayer HTL",
+    "performance_result_source": "Fig. 4b; paragraph p0100",
+    "power_conversion_efficiency_name": "J–V power conversion efficiency",
+    "power_conversion_efficiency_value": "champion:19.8;average:18.43",
+    "power_conversion_efficiency_unit": "%",
+    "open_circuit_voltage_name": "Open-circuit voltage",
+    "open_circuit_voltage_value": "champion:1.11;average:1.08",
+    "open_circuit_voltage_unit": "V",
+    "short_circuit_current_density_name": "J–V short-circuit current density",
+    "short_circuit_current_density_value": "champion:22.94;average:22.36",
+    "short_circuit_current_density_unit": "mA cm−2",
+    "fill_factor_name": "Fill factor",
+    "fill_factor_value": "champion:77.57;average:76.4",
+    "fill_factor_unit": "%"
+  },
+  {
+    "processing_params": [
+      {
+        "FTO substrate preparation": {
+          "materials": [
+            {
+              "name": "FTO",
+              "role": "electrode",
+              "state": "Glass substrate before patterning and cleaning"
+            }
+          ],
+          "patterning": "Femtosecond laser etching",
+          "sequential cleaning": "Detergent, deionized water and anhydrous ethanol, 15 min each",
+          "drying": "N2 stream",
+          "UVO duration": "10 min"
+        }
+      },
+      {
+        "SnO2 chemical bath deposition": {
+          "materials": [
+            {
+              "name": "FTO",
+              "role": "electrode",
+              "state": "Patterned and cleaned substrate"
+            },
+            {
+              "name": "SnCl2"
+            },
+            {
+              "name": "hydrochloric acid"
+            },
+            {
+              "name": "urea"
+            },
+            {
+              "name": "mercaptoacetic acid"
+            },
+            {
+              "name": "deionized water",
+              "state": "Bath medium"
+            }
+          ],
+          "stock preparation": "2.5 mL hydrochloric acid, 2.5 g urea, 0.548 g SnCl2 and 50 μL mercaptoacetic acid in 200 mL ice-cold deionized water",
+          "bath dilution": "20 mL stock solution added to 100 mL deionized water",
+          "bath temperature": "90 °C",
+          "bath duration": "180 min",
+          "annealing": "170 °C for 60 min"
+        }
+      },
+      {
+        "Inorganic precursor evaporation": {
+          "materials": [
+            {
+              "name": "FTO/SnO2",
+              "state": "Substrate with annealed SnO2 layer"
+            },
+            {
+              "name": "CsBr",
+              "state": "Output: CsBr in the first and third precursor layers",
+              "specification": "thickness 130 nm per layer"
+            },
+            {
+              "name": "PbBr2",
+              "state": "Output: PbBr2 in the second and fourth precursor layers",
+              "specification": "thickness 170 nm per layer"
+            },
+            {
+              "name": "CsBr/PbBr2 multilayer",
+              "state": "Output: sequentially evaporated precursor layers; not the final perovskite film",
+              "specification": "CsBr 130 nm / PbBr2 170 nm / CsBr 130 nm / PbBr2 170 nm; not final perovskite thickness"
+            }
+          ],
+          "method": "Thermal evaporation",
+          "pressure": "Approximately 10−4 Pa",
+          "ordered layers": "CsBr 130 nm / PbBr2 170 nm / CsBr 130 nm / PbBr2 170 nm",
+          "deposition rate": "0.5 Å/s",
+          "thickness monitoring": "Quartz crystal microbalance"
+        }
+      },
+      {
+        "Perovskite formation": {
+          "materials": [
+            {
+              "name": "CsBr/PbBr2 multilayer",
+              "state": "Deposited 130/170/130/170 nm precursor layers"
+            }
+          ],
+          "operation": "Hot-plate annealing"
+        }
+      },
+      {
+        "KBDFA surface modification": {
+          "materials": [
+            {
+              "name": "CsPbBr3",
+              "role": "absorber_material",
+              "state": "Annealed film before surface modification"
+            },
+            {
+              "name": "potassium bromodifluoroacetate (KBDFA)",
+              "role": "interface_modifier",
+              "state": "5 mg/mL spray formulation"
+            }
+          ],
+          "method": "Ultrasonic spray coating",
+          "solution concentration": "5 mg/mL",
+          "nozzle path spacing": "10 mm",
+          "scan speed": "10 mm/s",
+          "liquid flow": "0.38 mL/min",
+          "spray cycles": "Kept consistent across samples; count not specified",
+          "post-treatment": "90 °C for 15 min in air at approximately 40% RH"
+        }
+      },
+      {
+        "Hole-transport layer formation": {
+          "materials": [
+            {
+              "name": "CsPbBr3",
+              "role": "absorber_material",
+              "state": "KBDFA-modified film"
+            },
+            {
+              "name": "NiOX",
+              "role": "charge_transport_material",
+              "state": "Output: electron-beam-deposited hole-transport layer",
+              "specification": "35 nm thick"
+            }
+          ],
+          "material": "NiOX",
+          "method": "Electron-beam evaporation",
+          "thickness": "35 nm",
+          "annealing": "300 °C for 60 min"
+        }
+      },
+      {
+        "Transparent back-electrode deposition": {
+          "materials": [
+            {
+              "name": "NiOX",
+              "role": "charge_transport_material",
+              "state": "Annealed hole-transport layer"
+            },
+            {
+              "name": "ITO",
+              "role": "electrode",
+              "state": "Output: sputtered transparent back electrode",
+              "specification": "200 nm thick"
+            }
+          ],
+          "material": "ITO",
+          "method": "Sputtering",
+          "thickness": "200 nm",
+          "power": "1.5 kW"
+        }
+      }
+    ],
+    "test_method": "Current density–voltage (J–V) measurement",
+    "test_target": "KBDFA-modified small-area semi-transparent CsPbBr3 solar cell",
+    "performance_result_source": "Fig. 4b; paragraphs p0050 and p0110",
+    "power_conversion_efficiency_name": "Champion J–V power conversion efficiency",
+    "power_conversion_efficiency_value": "7.78",
+    "power_conversion_efficiency_unit": "%",
+    "open_circuit_voltage_name": "Champion-device open-circuit voltage",
+    "open_circuit_voltage_value": "1.431",
+    "open_circuit_voltage_unit": "V",
+    "short_circuit_current_density_name": "Champion-device j–V short-circuit current density",
+    "short_circuit_current_density_value": "7.32",
+    "short_circuit_current_density_unit": "mA cm−2",
+    "fill_factor_name": "Champion-device fill factor",
+    "fill_factor_value": "74.69",
+    "fill_factor_unit": "%"
+  }
+]

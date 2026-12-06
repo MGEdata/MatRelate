@@ -1,0 +1,146 @@
+[
+  {
+    "materials": [
+      {
+        "name": "kCNF",
+        "role": "polymer_matrix",
+        "state": "Aqueous dispersion (0.5 wt%) after ultrasonication"
+      },
+      {
+        "name": "MWCNT",
+        "role": "conductive_loss_filler",
+        "state": ""
+      },
+      {
+        "name": "Fe3O4",
+        "role": "magnetic_or_dielectric_filler",
+        "state": "As-received nanoparticles (200 nm)"
+      },
+      {
+        "name": "SDS",
+        "role": "interfacial_or_structural_modifier",
+        "state": ""
+      }
+    ],
+    "processing_method": "Alternating deposition, vacuum filtration and cold pressing",
+    "data_features": "specimen label: CMC-5; materials: kCNF, MWCNT, Fe3O4, SDS; processing: Alternating deposition, vacuum filtration and cold pressing; architecture: 11-layer C/M multilayer film; test method: EMI shielding measurement; test conditions: X-band; band-average result; detailed instrument settings unavailable in supplied main text; test object: finished CMC-5 composite.",
+    "source_quote": [
+      "The EMI SE results are shown in Fig. 4a. CMC-0, which consists of only CNF and Fe3O4, exhibits almost no SE. As the number of M layers increases, the EMI SE of the multilayer films progressively rises. CMC-1 displays a maximum EMI SE of 25.5 dB, whereas CMC-5 achieves a maximum SE of approximately 46 dB, averaging 45.3 dB in the X-band. Hence, the increase in EMI SE is closely related to the increasing MWCNT content (Fig. S7). Furthermore, the EMI SE of each sample is highly stable in the X-band, exhibiting no significant fluctuations."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "TPU",
+        "role": "polymer_matrix",
+        "state": "Solution in DMF (25 wt%)"
+      },
+      {
+        "name": "Ag flakes",
+        "role": "conductive_loss_filler",
+        "state": "Flakes (3–5 µm)"
+      },
+      {
+        "name": "Ga-In liquid metal",
+        "role": "conductive_loss_filler",
+        "state": "Microspheres dispersed in DMF after ultrasonication"
+      }
+    ],
+    "processing_method": "Sequential blade coating and drying",
+    "data_features": "specimen label: S8LM9; materials: TPU, Ag flakes, Ga-In liquid metal; processing: Sequential blade coating and drying; architecture: Ag/TPU–LM/TPU–Ag/TPU trilayer; layer filling ratios 80 wt%–90 wt%–80 wt%; test method: VNA waveguide EMI shielding measurement; test conditions: 8.2–12.4 GHz; 0% strain; band-average result; test object: finished S8LM9 composite at 0% strain.",
+    "source_quote": [
+      "In this work, we present a high-performance stretchable EMI shielding material featuring a trilayer solid-liquid-solid structure via step-by-step blade coating, where Ag outer layers encapsulate an adaptive LM core layer. The LM interlayer ensures continuous conductive pathways during deformation, while the Ag layers prevent LM leakage and establish vertical electrical interconnects. The Ag/LM/TPU composite film achieves an exceptional elongation at break (> 600 %) while maintaining a high electrical conductivity of 2.36 × 10⁵ S m−1, together with a robust mechanical-electrical stability over 100 stretching-releasing cycles at 100 % strain. Moreover, the Ag/LM/TPU composite film delivers a high EMI SE value of 110 dB in the X-band (8.2–12.4 GHz) under static conditions, with only a marginal reduction to 92 dB at 200 % strain. Critically, the Ag/LM/TPU composite film demonstrates full conformal coverage on complex electronic assemblies, achieving an NF-SE value exceeding 62 dB across 0.5–6 GHz. This work not only establishes a paradigm for designing high-performance LM-based composites, but also provides an alternative strategy for PCB-level advancing EMI shielding technologies."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "TPU",
+        "role": "polymer_matrix",
+        "state": "Solution in DMF (25 wt%)"
+      },
+      {
+        "name": "Ag flakes",
+        "role": "conductive_loss_filler",
+        "state": "Flakes (3–5 µm)"
+      },
+      {
+        "name": "Ga-In liquid metal",
+        "role": "conductive_loss_filler",
+        "state": "Microspheres dispersed in DMF after ultrasonication"
+      }
+    ],
+    "processing_method": "Sequential blade coating and drying",
+    "data_features": "specimen label: S8LM9; materials: TPU, Ag flakes, Ga-In liquid metal; processing: Sequential blade coating and drying; architecture: Ag/TPU–LM/TPU–Ag/TPU trilayer; layer filling ratios 80 wt%–90 wt%–80 wt%; test method: VNA waveguide EMI shielding measurement; test conditions: 8.2–12.4 GHz; 200% strain; band-average result; test object: finished S8LM9 composite at 200% strain.",
+    "source_quote": [
+      "The average SE values exhibit a strain-dependent attenuation across all specimens, primarily attributed to the progressive disruption of conductive pathways and concomitant elevation in electrical resistance induced by tensile deformation. Monolithic S8 films (electrical conductivity is 8.3 × 105 S m−1) exhibit catastrophic EMI shielding failure (Fig. 4(b, c)) where the initial SE value of 102 dB at 0 % strain plummets to only 3 dB at 200 % strain, representing a 97 % reduction in SE that correlates directly with the fragmentation of the Ag conductive network. In contrast, trilayered Ag/LM/TPU films sustain robust EMI shielding performance through hierarchical conduction mechanisms (Fig. 4(d–g)). The S8LM9 film maintains an average SE value of 110 dB up to 100 % strain (< 1 % variation), outperforming S7LM9 (78 dB) and S8LM8 (50 dB) counterparts. Even at 200 % strain, an average SE value of 92 dB was retained, corresponding to the nine-order-of-magnitude EMW attenuation (exceeding 99.9999999 % blocking), which is superior to many previous reports about stretchable EMI shielding materials (Table S1). This exceptional retention is enabled by liquid-phase LM bridging that repairs fractured Ag pathways (Fig. 3(d))."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "Epoxy/polyamide matrix formulation",
+        "role": "polymer_matrix",
+        "state": ""
+      },
+      {
+        "name": "ZD/BZIF/A@MX",
+        "role": "magnetic_or_dielectric_filler",
+        "state": "Preformed zinc/dopamine-functionalized BZIF/APTES-functionalized V2C MXene hybrid; washed and dried at 86 °C"
+      }
+    ],
+    "processing_method": "Filler dispersion, resin-hardener blending, coating and curing",
+    "data_features": "specimen label: E-ZD/BZIF/A@MX; materials: Epoxy/polyamide matrix formulation, ZD/BZIF/A@MX; processing: Filler dispersion, resin-hardener blending, coating and curing; architecture: Epoxy composite coating; 1 wt% hybrid relative to base resin; test-support retention not established in EMI method paragraph; test method: VNA waveguide EMI shielding measurement; test conditions: X-band, 8.2–12.4 GHz; 1 wt% filler branch; test object: finished E-ZD/BZIF/A@MX composite.",
+    "source_quote": [
+      "The main parameter of evaluation of EMI shielding potential is the calculation of shielding effectiveness (SE) for five prepared film samples of E-Pure, E-BZIF, E-V2C, E-BZIF/A@MX, and E-ZD/BZIF/A@MX to find the optimum sample with further EM waves attenuation (see Fig. 6\n                        -a, 6-b, 6-c). Epoxy resins are widely utilized as a matrix in the synthesis of polymeric composites with EMI shielding capability [17]. Dispersion of nanocomposites into epoxy resin improves mechanical resistance, chemical stability, and processing facility in EMI shielding performance. Adding nano-fillers compensates electrical insulation of epoxy resin. Total shielding effectiveness is stated by SET and demonstrated by the magnitude of blocked incoming waves. According to Figs. 6-a, 6-b, 6-c, EMI SET of E-Pure, E-BZIF, E-V2C, E-BZIF/A@MX, and E-ZD/BZIF/A@MX was calculated 2.0, 7.0, 28, 33, and 47 dB, respectively, in the frequency region of X-band. E-ZD/BZIF/A@MX demonstrated better SET than other samples due to more porosity. This upward elevation in SET is related to the synergistic effects of added nano-fillers and ZnO/dopamine complexes with a blending of conductive nature, porous structure, and intercalated network, which dissipate electromagnetic waves (EMW) and enhance mobile charge carriers effectively."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "TLCP microfibers",
+        "role": "polymer_matrix",
+        "state": "6-aminohexanoic-acid-treated microfibers in the cold-pressed MXene-TLCP membrane"
+      },
+      {
+        "name": "Ti3C2Tx MXene",
+        "role": "conductive_loss_filler",
+        "state": "MXene phase assembled with 6-aminohexanoic-acid-treated TLCP microfibers in the cold-pressed membrane"
+      },
+      {
+        "name": "6-aminohexanoic acid",
+        "role": "interfacial_or_structural_modifier",
+        "state": "Coupling treatment applied from 2.5 mL of 20 mg/mL formulation to 100 mg TLCP microfibers"
+      }
+    ],
+    "processing_method": "Dispersion, coupling-agent treatment, vacuum filtration and cold pressing",
+    "data_features": "specimen label: 50%MXene-TLCP; materials: TLCP microfibers, Ti3C2Tx MXene, 6-aminohexanoic acid; processing: Dispersion, coupling-agent treatment, vacuum filtration and cold pressing; architecture: 50 wt% MXene membrane; cold-pressed at 25 °C; approximately 0.150 mm thick; test method: VNA EMI shielding measurement; test conditions: X-band, 8.2–12.4 GHz; test object: finished 50%MXene-TLCP composite, cold-pressed at 25 °C.",
+    "source_quote": [
+      "The EMI shielding performance of the MXene-TLCP composite membranes is strongly governed by their architecture, which is in turn influenced by the pressing temperature (25 °C vs. 260 °C). As shown in Fig. 9a-d\n                        , both cold-pressed and hot-pressed membranes exhibit stable shielding effectiveness across the X-band frequency range (8.2–12.4 GHz), with only minor frequency dependence. For samples of identical thickness, the shielding effectiveness increases monotonically with MXene loading. In the cold-pressed series (thickness ∼ 0.150 mm), the total shielding effectiveness (SET) reaches 14.8 dB, 29.5 dB, and 36.7 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. Correspondingly, the hot-pressed membranes (thickness ∼ 0.125 mm) exhibit SET values of 13.2 dB, 25.3 dB, and 35.4 dB for MXene contents of 15 wt%, 30 wt%, and 50 wt%, respectively. To enable meaningful comparison between samples with different thicknesses and densities, the shielding performance was further evaluated using the surface-specific shielding effectiveness normalized by thickness (SSE/t) [34–37]. Owing to their low bulk density (0.70–0.85 g/cm3) and thin geometry, the 50 wt% MXene-TLCP membrane achieves a high SSE/t value of 3495.2 dB·cm2·g−1, while the corresponding hot-pressed sample reaches 3331.8 dB·cm2·g−1 (Fig. 9e). The EMI shielding performance of the cold-pressed membranes can be attributed primarily to (i) their higher electrical conductivity, which facilitates effective dissipation of incident electromagnetic energy, and (ii) their relatively porous microstructure, which increases internal scattering events and prolongs the propagation path of electromagnetic waves within the material. Both reflection (SER) and absorption (SEA) contribute to the overall shielding behavior."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "TLCP microfibers",
+        "role": "polymer_matrix",
+        "state": "6-aminohexanoic-acid-treated microfibers in the cold-pressed MXene-TLCP membrane"
+      },
+      {
+        "name": "Ti3C2Tx MXene",
+        "role": "conductive_loss_filler",
+        "state": "MXene phase assembled with 6-aminohexanoic-acid-treated TLCP microfibers in the cold-pressed membrane"
+      },
+      {
+        "name": "6-aminohexanoic acid",
+        "role": "interfacial_or_structural_modifier",
+        "state": "Coupling treatment applied from 2.5 mL of 20 mg/mL formulation to 100 mg TLCP microfibers"
+      }
+    ],
+    "processing_method": "Dispersion, coupling-agent treatment, vacuum filtration and cold pressing",
+    "data_features": "specimen label: 50%MXene-TLCP; materials: TLCP microfibers, Ti3C2Tx MXene, 6-aminohexanoic acid; processing: Dispersion, coupling-agent treatment, vacuum filtration and cold pressing; architecture: 50 wt% MXene membrane; cold-pressed at 25 °C; test method: Four-point probe conductivity measurement; test conditions: CXT2665 system; measurement temperature not reported; pressing temperature is not test temperature; test object: finished 50%MXene-TLCP composite, cold-pressed at 25 °C.",
+    "source_quote": [
+      "Electrical conductivity is a critical functional parameter for assessing the performance of composite membranes in electronic, sensing, and shielding applications. As shown in Fig. 6a\n                        , the cold-pressed composites (25 °C) exhibited substantially higher electrical conductivities than their hot-pressed counterparts (260 °C) at equivalent MXene loadings. Specifically, the cold-pressed membranes achieved values of 74.6 S/m (15% MXene-TLCP), 198.4 S/m (30% MXene-TLCP), and 732.6 S/m (50% MXene-TLCP), compared with 62.7 S/m (H-15%MXene-TLCP), 176.6 S/m (H-30%MXene-TLCP), and 466.9 S/m (H-50%MXene-TLCP). This performance gap can be attributed to the optimized interfacial contact in cold pressing, that cold pressing promotes intimate contact between MXene nanosheets and TLCP microfibers, effectively transforming each microfiber into an efficient conductive channel, as confirmed by SEM observations (Figs. 2b-c). Moreover, partial MXene oxidation in hot pressing induces partial oxidation of MXene, which disrupts charge transport and reduces overall conductivity. These temperature-dependent microstructural differences suggest that cold-pressed membranes are better suited for high-conductivity demands, while hot-pressed membranes offer advantages in thermally challenging environments where conductivity requirements are secondary to stability. The composites also demonstrated notable mechanical robustness. As illustrated in Fig. 6, a 5  × 20 mm strip of the 50%MXene-TLCP membrane could load a 200 g weight without visible deformation, reflecting strong load-bearing capability suitable for broader functional applications. Comprehensive mechanical property data for all MXene-TLCP composites are provided in Fig. S4."
+    ]
+  }
+]

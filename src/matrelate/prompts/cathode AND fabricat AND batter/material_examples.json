@@ -1,0 +1,792 @@
+[
+  {
+    "material_name": "PN@LFS",
+    "material_type": "cathode_material",
+    "material_state": "PN-junction bilayer thin film, rapidly annealed in Ar at 850 °C for 300 s",
+    "processing_method": "Ceramic target preparation, sequential RF sputtering and rapid thermal annealing",
+    "processing_params": [
+      {
+        "LFSB target: Vacuum milling": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4"
+            },
+            {
+              "name": "LiFeBO3"
+            }
+          ],
+          "inputs": "Li2FeSiO4 and LiFeBO3",
+          "molar ratio": "Li2FeSiO4:LiFeBO3 = 95:5",
+          "rotation speed": "200 rpm",
+          "duration": "5 h"
+        }
+      },
+      {
+        "LFSB target: Hot-press sintering": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4/LiFeBO3 mixture",
+              "state": "After vacuum milling; 95:5 molar ratio"
+            }
+          ],
+          "temperature": "600 °C",
+          "pressure": "400 bar",
+          "duration": "20 min",
+          "atmosphere": "Ar"
+        }
+      },
+      {
+        "LFSP target: Vacuum milling": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4"
+            },
+            {
+              "name": "LiFePO4"
+            }
+          ],
+          "inputs": "Li2FeSiO4 and LiFePO4",
+          "molar ratio": "Li2FeSiO4:LiFePO4 = 95:5",
+          "rotation speed": "200 rpm",
+          "duration": "5 h"
+        }
+      },
+      {
+        "LFSP target: Hot-press sintering": {
+          "materials": [
+            {
+              "name": "Li2FeSiO4/LiFePO4 mixture",
+              "state": "After vacuum milling; 95:5 molar ratio"
+            }
+          ],
+          "temperature": "600 °C",
+          "pressure": "400 bar",
+          "duration": "20 min",
+          "atmosphere": "Ar"
+        }
+      },
+      {
+        "LFSB-layer RF magnetron sputtering": {
+          "materials": [
+            {
+              "name": "0.95Li2FeSiO4·0.05LiFeBO3",
+              "state": "Hot-pressed sputtering target"
+            }
+          ],
+          "target": "0.95Li2FeSiO4·0.05LiFeBO3",
+          "duration": "3 h",
+          "power": "120 W",
+          "chamber pressure": "2.0 Pa",
+          "atmosphere": "Ar",
+          "gas flow rate": "40 sccm"
+        }
+      },
+      {
+        "LFSP-layer RF magnetron sputtering": {
+          "materials": [
+            {
+              "name": "0.95Li2FeSiO4·0.05LiFePO4",
+              "state": "Hot-pressed sputtering target"
+            },
+            {
+              "name": "LFSB layer",
+              "state": "Previously sputtered layer"
+            }
+          ],
+          "target": "0.95Li2FeSiO4·0.05LiFePO4",
+          "duration": "3 h",
+          "power": "120 W",
+          "chamber pressure": "2.0 Pa",
+          "atmosphere": "Ar",
+          "gas flow rate": "40 sccm"
+        }
+      },
+      {
+        "Rapid thermal annealing": {
+          "materials": [
+            {
+              "name": "PN@LFS",
+              "role": "cathode_material",
+              "state": "As-deposited LFSB/LFSP layers before rapid thermal annealing"
+            }
+          ],
+          "temperature": "850 °C",
+          "duration": "300 s",
+          "atmosphere": "Ar"
+        }
+      }
+    ],
+    "material_classes": [
+      "inorganic_compound",
+      "composite"
+    ],
+    "structure_description": "Li2FeB0.05Si0.95O4/Li2FeP0.05Si0.95O4 double-layer thin film",
+    "constituents": [
+      {
+        "name": "Li2FeB0.05Si0.95O4",
+        "role": "active_phase"
+      },
+      {
+        "name": "Li2FeP0.05Si0.95O4",
+        "role": "active_phase"
+      }
+    ]
+  },
+  {
+    "material_name": "1 M LiPF6 in EC/DEC (1:1 v/v)",
+    "material_type": "electrolyte",
+    "material_state": "Liquid electrolyte, 1 M LiPF6 in EC/DEC (1:1 by volume)",
+    "processing_method": "Dissolution",
+    "processing_params": [
+      {
+        "Electrolyte preparation": {
+          "materials": [
+            {
+              "name": "LiPF6",
+              "state": "Electrolyte salt"
+            },
+            {
+              "name": "EC",
+              "state": "Solvent"
+            },
+            {
+              "name": "DEC",
+              "state": "Solvent"
+            }
+          ],
+          "salt": "LiPF6",
+          "concentration": "1 M",
+          "solvents": "EC/DEC",
+          "solvent volume ratio": "1:1"
+        }
+      }
+    ],
+    "material_classes": [
+      "liquid_solution"
+    ],
+    "constituents": [
+      {
+        "name": "LiPF6",
+        "role": "solute_salt",
+        "amount": {
+          "reported": "1 M",
+          "quantity_type": "amount_concentration",
+          "basis": "final electrolyte"
+        }
+      },
+      {
+        "name": "EC",
+        "role": "solvent"
+      },
+      {
+        "name": "DEC",
+        "role": "solvent"
+      }
+    ],
+    "composition_ratios": [
+      {
+        "components": [
+          "EC",
+          "DEC"
+        ],
+        "reported": "1:1",
+        "basis": "volume"
+      }
+    ]
+  },
+  {
+    "material_name": "def-FeMn/CNF",
+    "material_type": "cathode_material",
+    "material_state": "HCl-etched carbon nanofiber material subsequently annealed at 900 °C in mixed nitrogen/ammonia; defect-engineered cathode state",
+    "processing_method": "Precursor preparation, electrospinning, stabilization, carbonization, acid etching and annealing",
+    "processing_params": [
+      {
+        "Solution A preparation": {
+          "materials": [
+            {
+              "name": "sodium acetate"
+            },
+            {
+              "name": "distilled water",
+              "state": "Solvent"
+            }
+          ],
+          "solute": "sodium acetate",
+          "solvent": "distilled water",
+          "solvent volume": "30 mL",
+          "temperature": "ambient temperature"
+        }
+      },
+      {
+        "Solution B preparation": {
+          "materials": [
+            {
+              "name": "iron nitrate nonahydrate"
+            },
+            {
+              "name": "manganese chloride"
+            },
+            {
+              "name": "distilled water",
+              "state": "Solvent"
+            }
+          ],
+          "solutes": "iron nitrate nonahydrate and manganese chloride",
+          "solvent": "distilled water",
+          "solvent volume": "30 mL"
+        }
+      },
+      {
+        "Mixing": {
+          "materials": [
+            {
+              "name": "sodium acetate solution",
+              "state": "Solution A"
+            },
+            {
+              "name": "iron nitrate/manganese chloride solution",
+              "state": "Solution B"
+            }
+          ],
+          "operation": "Quickly mix the two solutions under stirring",
+          "stirring duration": "24 h"
+        }
+      },
+      {
+        "Washing and collection": {
+          "materials": [
+            {
+              "name": "FeMn cluster precursor",
+              "state": "After mixing and stirring"
+            },
+            {
+              "name": "water",
+              "state": "Washing medium"
+            },
+            {
+              "name": "ethanol",
+              "state": "Washing medium"
+            }
+          ],
+          "washing media": "water and ethanol",
+          "collection method": "filtration"
+        }
+      },
+      {
+        "Electrospinning solution preparation": {
+          "materials": [
+            {
+              "name": "FeMn cluster precursor",
+              "state": "Collected after washing"
+            },
+            {
+              "name": "polyvinyl pyrrolidone (PVP)"
+            },
+            {
+              "name": "polytetrafluoroethylene (PTFE)"
+            },
+            {
+              "name": "distilled water"
+            }
+          ],
+          "components": "FeMn cluster precursor, polyvinyl pyrrolidone (PVP), polytetra fluoroethylene (PTFE) and distilled water"
+        }
+      },
+      {
+        "Electrospinning": {
+          "materials": [
+            {
+              "name": "FeMn cluster precursor/PVP/PTFE solution",
+              "state": "Prepared electrospinning solution"
+            }
+          ],
+          "applied voltage": "18–21 kV",
+          "collection": "Film peeled off from the collector"
+        }
+      },
+      {
+        "Stabilization": {
+          "materials": [
+            {
+              "name": "FeMn-containing precursor fibers",
+              "state": "As-electrospun film"
+            }
+          ],
+          "temperature": "230 °C",
+          "atmosphere": "air"
+        }
+      },
+      {
+        "Carbonization": {
+          "materials": [
+            {
+              "name": "FeMn-containing precursor fibers",
+              "state": "After stabilization at 230 °C"
+            }
+          ],
+          "temperature": "800 °C",
+          "atmosphere": "N2"
+        }
+      },
+      {
+        "Acid etching": {
+          "materials": [
+            {
+              "name": "FeMn-containing carbon fibers",
+              "state": "After carbonization at 800 °C"
+            },
+            {
+              "name": "HCl",
+              "state": "1 mol L−1 aqueous etchant"
+            }
+          ],
+          "etchant": "HCl aqueous solution",
+          "concentration": "1 mol L−1"
+        }
+      },
+      {
+        "Final annealing": {
+          "materials": [
+            {
+              "name": "FeMn-containing carbon fibers",
+              "state": "After HCl etching"
+            },
+            {
+              "name": "def-FeMn/CNF",
+              "role": "cathode_material",
+              "state": "Output: fibers after final annealing at 900 °C",
+              "specification": "Fibers (SEM): diameter approximately 0.3 μm; length several micrometers; internal pores (TEM): 30–100 nm; pore shell thickness 3–10 nm"
+            }
+          ],
+          "temperature": "900 °C",
+          "atmosphere": "mixed N2 and NH3"
+        }
+      }
+    ],
+    "structure_description": "def-FeMn/CNF nanofiber"
+  },
+  {
+    "material_name": "S@ZDC–900",
+    "material_type": "cathode_material",
+    "material_state": "Sulfur composite with non-acid-leached ZDC–900 host",
+    "processing_method": "ZIF-8 synthesis, pyrolysis and sulfur melt infusion",
+    "processing_params": [
+      {
+        "Solution A preparation": {
+          "materials": [
+            {
+              "name": "Zn(NO3)2·6H2O"
+            },
+            {
+              "name": "cetyltrimethylammonium bromide (CTAB)"
+            },
+            {
+              "name": "methanol",
+              "state": "Solvent",
+              "specification": "amount: 125 mL"
+            }
+          ],
+          "Zn(NO3)2·6H2O": "8.4 mmol",
+          "cetyltrimethylammonium bromide (CTAB)": "0.3 mmol",
+          "methanol": "125 mL"
+        }
+      },
+      {
+        "Solution B preparation": {
+          "materials": [
+            {
+              "name": "2-methylimidazole"
+            },
+            {
+              "name": "methanol",
+              "state": "Solvent",
+              "specification": "amount: 125 mL"
+            }
+          ],
+          "2-methylimidazole": "40 mmol",
+          "methanol": "125 mL"
+        }
+      },
+      {
+        "ZIF-8 precursor synthesis": {
+          "materials": [
+            {
+              "name": "Zn(NO3)2·6H2O/CTAB in methanol",
+              "state": "Solution A"
+            },
+            {
+              "name": "2-methylimidazole in methanol",
+              "state": "Solution B; added dropwise to A"
+            }
+          ],
+          "addition order": "Solution B added dropwise into solution A",
+          "mixing": "vigorous stirring",
+          "stirring duration": "24 h"
+        }
+      },
+      {
+        "Precursor recovery": {
+          "materials": [
+            {
+              "name": "ZIF-8",
+              "state": "Precursor in reaction mixture"
+            },
+            {
+              "name": "methanol",
+              "state": "Washing medium"
+            }
+          ],
+          "collection method": "centrifugation",
+          "washing medium": "methanol",
+          "drying method": "vacuum drying"
+        }
+      },
+      {
+        "Pyrolysis": {
+          "materials": [
+            {
+              "name": "ZIF-8",
+              "state": "Recovered and vacuum-dried precursor"
+            },
+            {
+              "name": "ZDC–900",
+              "state": "Output: host after pyrolysis at 900 °C; measured pore sizes",
+              "specification": "micropores centered at 0.5 and 1.2 nm; mesopores at 2.2 nm"
+            }
+          ],
+          "temperature": "900 °C",
+          "heating rate": "2 °C min−1",
+          "holding time": "3 h",
+          "atmosphere": "N2"
+        }
+      },
+      {
+        "Sulfur melt infusion": {
+          "materials": [
+            {
+              "name": "Sulfur",
+              "state": "Powder"
+            },
+            {
+              "name": "ZDC–900",
+              "state": "Host after pyrolysis at 900 °C"
+            }
+          ],
+          "inputs": "Sulfur powder and ZDC–900",
+          "mass ratio": "sulfur:ZDC–900 = 7:3",
+          "temperature": "155 °C",
+          "duration": "12 h",
+          "atmosphere": "Ar",
+          "equipment": "tube furnace"
+        }
+      }
+    ],
+    "material_classes": [
+      "composite"
+    ],
+    "constituents": [
+      {
+        "name": "Sulfur",
+        "role": "active_phase"
+      },
+      {
+        "name": "ZDC–900",
+        "role": "host_matrix"
+      }
+    ]
+  },
+  {
+    "example_id": "active_powder_boundary",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "S@TiO2/MXene",
+      "material_type": "cathode_material",
+      "material_state": "Composite powder",
+      "source_text": "S@TiO2/MXene was used as the cathode active powder. Sulfur was the active phase and TiO2/MXene was the host. TGA measured 80 wt% sulfur in the composite powder. TiO2 nanoparticles were distributed on MXene sheets. The electrode was subsequently prepared by mixing this powder, Super P and PVDF at a mass ratio of 8:1:1."
+    },
+    "output": {
+      "material_name": "S@TiO2/MXene",
+      "material_type": "cathode_material",
+      "material_state": "Composite powder",
+      "material_classes": [
+        "composite"
+      ],
+      "structure_description": "TiO2 nanoparticles were distributed on MXene sheets",
+      "constituents": [
+        {
+          "name": "Sulfur",
+          "role": "active_phase",
+          "amount": {
+            "reported": "80 wt%",
+            "quantity_type": "mass_fraction",
+            "basis": "composite powder mass"
+          }
+        },
+        {
+          "name": "TiO2",
+          "role": "host_matrix"
+        },
+        {
+          "name": "MXene",
+          "role": "host_matrix"
+        }
+      ]
+    }
+  },
+  {
+    "example_id": "finished_electrode_boundary",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "S@TiO2/MXene electrode coating",
+      "material_type": "cathode_material",
+      "material_state": "Dried coating before cell assembly",
+      "source_text": "The S@TiO2/MXene electrode coating consisted of S@TiO2/MXene active powder, Super P conductive additive and PVDF binder in a dry mass ratio of 8:1:1. NMP was the slurry solvent and was removed by drying before cell assembly. The coating was supported on Al foil; the reported ratio excludes the foil."
+    },
+    "output": {
+      "material_name": "S@TiO2/MXene electrode coating",
+      "material_type": "cathode_material",
+      "material_state": "Dried coating before cell assembly",
+      "material_classes": [
+        "composite"
+      ],
+      "constituents": [
+        {
+          "name": "S@TiO2/MXene",
+          "role": "active_phase"
+        },
+        {
+          "name": "Super P",
+          "role": "conductive_additive"
+        },
+        {
+          "name": "PVDF",
+          "role": "binder"
+        }
+      ],
+      "composition_ratios": [
+        {
+          "components": [
+            "S@TiO2/MXene",
+            "Super P",
+            "PVDF"
+          ],
+          "reported": "8:1:1",
+          "basis": "mass"
+        }
+      ]
+    }
+  },
+  {
+    "example_id": "liquid_electrolyte_bases",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "LP-VC",
+      "material_type": "electrolyte",
+      "material_state": null,
+      "source_text": "LP-VC was a liquid electrolyte with 1 M LiPF6 in the final electrolyte. Its EC/DMC solvent mixture had an EC:DMC volume ratio of 1:1. VC was added at 2 wt%; the denominator for this percentage was not specified."
+    },
+    "output": {
+      "material_name": "LP-VC",
+      "material_type": "electrolyte",
+      "material_classes": [
+        "liquid_solution"
+      ],
+      "constituents": [
+        {
+          "name": "LiPF6",
+          "role": "solute_salt",
+          "amount": {
+            "reported": "1 M",
+            "quantity_type": "amount_concentration",
+            "basis": "final electrolyte"
+          }
+        },
+        {
+          "name": "EC",
+          "role": "solvent"
+        },
+        {
+          "name": "DMC",
+          "role": "solvent"
+        },
+        {
+          "name": "VC",
+          "role": "additive",
+          "amount": {
+            "reported": "2 wt%",
+            "quantity_type": "mass_fraction"
+          }
+        }
+      ],
+      "composition_ratios": [
+        {
+          "components": [
+            "EC",
+            "DMC"
+          ],
+          "reported": "1:1",
+          "basis": "volume"
+        }
+      ]
+    }
+  },
+  {
+    "example_id": "polymer_gel",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "PVA-Zn gel",
+      "material_type": "electrolyte",
+      "material_state": "Hydrated gel",
+      "source_text": "The PVA-Zn gel electrolyte comprised a poly(vinyl alcohol) (PVA) polymer network containing ZnSO4 and water. PVA was the host matrix, ZnSO4 the electrolyte salt, and water the solvent. PVA accounted for 10 wt% of the final hydrated gel. The salt concentration and water fraction were not reported."
+    },
+    "output": {
+      "material_name": "PVA-Zn gel",
+      "material_type": "electrolyte",
+      "material_state": "Hydrated gel",
+      "material_classes": [
+        "polymer",
+        "composite"
+      ],
+      "structure_description": "poly(vinyl alcohol) (PVA) polymer network containing ZnSO4 and water",
+      "constituents": [
+        {
+          "name": "PVA",
+          "role": "host_matrix",
+          "amount": {
+            "reported": "10 wt%",
+            "quantity_type": "mass_fraction",
+            "basis": "final hydrated gel mass"
+          }
+        },
+        {
+          "name": "ZnSO4",
+          "role": "solute_salt"
+        },
+        {
+          "name": "water",
+          "role": "solvent"
+        }
+      ]
+    }
+  },
+  {
+    "example_id": "separator_coating_basis",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "Al2O3/PE separator",
+      "material_type": "separator_or_interlayer",
+      "material_state": "Coated separator before cell assembly",
+      "source_text": "The Al2O3/PE separator used a polyethylene (PE) base film with an Al2O3 coating bound by PVDF. Al2O3:PVDF = 9:1 by mass in the dry coating. PVDF constituted 10 wt% of the dry coating, excluding the PE film. The Al2O3 particles were not described as dopants in PE."
+    },
+    "output": {
+      "material_name": "Al2O3/PE separator",
+      "material_type": "separator_or_interlayer",
+      "material_state": "Coated separator before cell assembly",
+      "material_classes": [
+        "polymer",
+        "composite"
+      ],
+      "structure_description": "polyethylene (PE) base film with an Al2O3 coating bound by PVDF",
+      "constituents": [
+        {
+          "name": "PE",
+          "role": "base_film"
+        },
+        {
+          "name": "Al2O3",
+          "role": "coating_layer"
+        },
+        {
+          "name": "PVDF",
+          "role": "binder",
+          "amount": {
+            "reported": "10 wt%",
+            "quantity_type": "mass_fraction",
+            "basis": "dry coating mass, excluding PE film"
+          }
+        }
+      ],
+      "composition_ratios": [
+        {
+          "components": [
+            "Al2O3",
+            "PVDF"
+          ],
+          "reported": "9:1",
+          "basis": "mass"
+        }
+      ]
+    }
+  },
+  {
+    "example_id": "metal_alloy",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "Zn-Al foil",
+      "material_type": "anode_material",
+      "material_state": "Alloy foil",
+      "source_text": "Zn-Al foil was used as the anode. It was a binary metal alloy with Zn as the matrix and Al as the alloying element. The measured Al concentration was 2 at% relative to all metal atoms. No separate Zn percentage was reported."
+    },
+    "output": {
+      "material_name": "Zn-Al foil",
+      "material_type": "anode_material",
+      "material_state": "Alloy foil",
+      "material_classes": [
+        "metal_alloy"
+      ],
+      "constituents": [
+        {
+          "name": "Zn",
+          "role": "host_matrix"
+        },
+        {
+          "name": "Al",
+          "role": "alloying_element",
+          "amount": {
+            "reported": "2 at%",
+            "quantity_type": "atomic_fraction",
+            "basis": "all metal atoms"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "example_id": "solid_compound_identity",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "Ta-LLZO",
+      "material_type": "electrolyte",
+      "material_state": "Sintered ceramic pellet",
+      "source_text": "Ta-LLZO, Li6.4La3Zr1.4Ta0.6O12, was used as the solid electrolyte. XRD identified a cubic garnet structure. The formula describes a single inorganic compound; no phase mass fractions were reported."
+    },
+    "output": {
+      "material_name": "Ta-LLZO",
+      "material_type": "electrolyte",
+      "material_state": "Sintered ceramic pellet",
+      "material_classes": [
+        "inorganic_compound"
+      ],
+      "structure_description": "cubic garnet structure",
+      "constituents": [
+        {
+          "name": "Li6.4La3Zr1.4Ta0.6O12"
+        }
+      ]
+    }
+  },
+  {
+    "example_id": "unknown_composition_no_name_inference",
+    "provenance": "Synthetic teaching example; not a literature measurement.",
+    "input": {
+      "material_name": "X@Y",
+      "material_type": "cathode_material",
+      "material_state": null,
+      "source_text": "The commercial product X@Y was used as the cathode material. Its composition and internal architecture were not disclosed."
+    },
+    "output": {
+      "material_name": "X@Y",
+      "material_type": "cathode_material"
+    }
+  }
+]

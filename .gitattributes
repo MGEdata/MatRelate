@@ -1,0 +1,2 @@
+# Preserve file checksums when checking out the release on Windows.
+* -text

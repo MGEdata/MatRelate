@@ -1,0 +1,159 @@
+[
+  {
+    "variable": "paper_corsci_2025_113442_table_5",
+    "doi": "10.1016/j.corsci.2025.113442",
+    "table": "Table 5",
+    "properties": [
+      "tensile_strength",
+      "elongation",
+      "etc"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_ijpvp_2012_05_011_table_4",
+    "doi": "10.1016/j.ijpvp.2012.05.011",
+    "table": "Table 4",
+    "properties": [
+      "yield_strength",
+      "tensile_strength",
+      "elongation",
+      "etc"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_ijpvp_2012_05_011_table_6",
+    "doi": "10.1016/j.ijpvp.2012.05.011",
+    "table": "Table 6",
+    "properties": [
+      "hardness"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_ijpvp_2016_10_004_table_7",
+    "doi": "10.1016/j.ijpvp.2016.10.004",
+    "table": "Table 7",
+    "properties": [
+      "impact_energy",
+      "charpy_impact_test_temperature"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_ijpvp_2017_04_003_table_3",
+    "doi": "10.1016/j.ijpvp.2017.04.003",
+    "table": "Table 3",
+    "properties": [
+      "yield_strength",
+      "tensile_strength",
+      "elongation",
+      "hardness",
+      "impact_energy",
+      "charpy_impact_test_temperature"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_ijpvp_2017_04_003_table_4",
+    "doi": "10.1016/j.ijpvp.2017.04.003",
+    "table": "Table 4",
+    "properties": [
+      "welding_process"
+    ],
+    "category": "Welding Process"
+  },
+  {
+    "variable": "paper_jmapro_2020_01_014_table_4",
+    "doi": "10.1016/j.jmapro.2020.01.014",
+    "table": "Table 4",
+    "properties": [
+      "hardness"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_jmapro_2021_11_021_table_3",
+    "doi": "10.1016/j.jmapro.2021.11.021",
+    "table": "Table 3",
+    "properties": [
+      "welding_process"
+    ],
+    "category": "Welding Process"
+  },
+  {
+    "variable": "paper_jmatprotec_2022_117621_table_4",
+    "doi": "10.1016/j.jmatprotec.2022.117621",
+    "table": "Table 4",
+    "properties": [
+      "yield_strength",
+      "tensile_strength",
+      "elongation",
+      "etc"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_jmatprotec_2022_117621_table_3",
+    "doi": "10.1016/j.jmatprotec.2022.117621",
+    "table": "Table 3",
+    "properties": [
+      "impact_energy",
+      "charpy_impact_test_temperature"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_jmrt_2022_05_141_table_5",
+    "doi": "10.1016/j.jmrt.2022.05.141",
+    "table": "Table 5",
+    "properties": [
+      "etc"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_jmrt_2025_02_128_table_3",
+    "doi": "10.1016/j.jmrt.2025.02.128",
+    "table": "Table 3",
+    "properties": [
+      "welding_process"
+    ],
+    "category": "Welding Process"
+  },
+  {
+    "variable": "paper_msea_2016_07_045_table_2",
+    "doi": "10.1016/j.msea.2016.07.045",
+    "table": "Table 2",
+    "properties": [
+      "yield_strength",
+      "tensile_strength",
+      "elongation",
+      "welding_process",
+      "etc"
+    ],
+    "category": "Mixed"
+  },
+  {
+    "variable": "paper_msea_2016_09_103_table_4",
+    "doi": "10.1016/j.msea.2016.09.103",
+    "table": "Table 4",
+    "properties": [
+      "impact_energy"
+    ],
+    "category": "Property"
+  },
+  {
+    "variable": "paper_msea_2018_01_101_table_5",
+    "doi": "10.1016/j.msea.2018.01.101",
+    "table": "Table 5",
+    "properties": [
+      "yield_strength",
+      "tensile_strength",
+      "elongation",
+      "etc"
+    ],
+    "category": "Property"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "materials": [
+      {
+        "name": "LFP-SPS-15",
+        "role": "cathode_material",
+        "state": "SPS-consolidated cathode, 600 °C for 15 min under 50 MPa"
+      },
+      {
+        "name": "Li metal",
+        "role": "anode_material",
+        "state": "Metallic lithium anode in the half-cell"
+      },
+      {
+        "name": "1 M LiPF6 in EC/DMC",
+        "role": "electrolyte",
+        "state": "LiPF6 solution in EC/DMC, 1 M"
+      },
+      {
+        "name": "Whatman GF/D",
+        "role": "separator_or_interlayer",
+        "state": ""
+      }
+    ],
+    "processing_method": "Spark plasma sintering (SPS) and Swagelok-type half-cell assembly",
+    "data_features": "specimen label: LFP-SPS-15; materials: LFP cathode, Li-metal anode, Whatman GF/D separator, 1 M LiPF6 in EC/DMC electrolyte; processing: spark plasma sintering; cell configuration: Swagelok-type half-cell; test method: galvanostatic charge-discharge; test conditions: 0.1 C, 2.5–4.0 V; test object: LFP-SPS-15 cathode in the assembled half-cell.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "LFP-SPS-15",
+        "role": "cathode_material",
+        "state": "SPS-consolidated cathode, 600 °C for 15 min under 50 MPa"
+      },
+      {
+        "name": "Li metal",
+        "role": "anode_material",
+        "state": "Metallic lithium anode in the half-cell"
+      },
+      {
+        "name": "1 M LiPF6 in EC/DMC",
+        "role": "electrolyte",
+        "state": "LiPF6 solution in EC/DMC, 1 M"
+      },
+      {
+        "name": "Whatman GF/D",
+        "role": "separator_or_interlayer",
+        "state": ""
+      }
+    ],
+    "processing_method": "Spark plasma sintering (SPS) and Swagelok-type half-cell assembly",
+    "data_features": "specimen label: LFP-SPS-15; materials: LFP cathode, Li-metal anode, Whatman GF/D separator, 1 M LiPF6 in EC/DMC electrolyte; processing: spark plasma sintering; cell configuration: Swagelok-type half-cell; test method: galvanostatic charge-discharge; test conditions: 0.2 C, 2.5–4.0 V; test object: LFP-SPS-15 cathode in the assembled half-cell.",
+    "source_quote": [
+      "LFP-SPS-15 cathode; SPS at 600 °C for 15 min under 50 MPa; Swagelok-type half-cell with Li-metal anode, Whatman GF/D separator, and 1 M LiPF6 in EC/DMC; galvanostatic charge-discharge at 0.1C, 0.2C, 1C, 2C, and 5C, 2.5–4.0 V; measurement target: specific capacity and operating voltage."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "PN@LFS",
+        "role": "cathode_material",
+        "state": "PN-junction bilayer thin film, rapidly annealed in Ar at 850 °C for 300 s"
+      },
+      {
+        "name": "Li metal",
+        "role": "anode_material",
+        "state": "High-purity lithium sheet"
+      },
+      {
+        "name": "1 M LiPF6 in EC/DEC (1:1 v/v)",
+        "role": "electrolyte",
+        "state": "Liquid electrolyte, 1 M LiPF6 in EC/DEC (1:1 by volume)"
+      }
+    ],
+    "processing_method": "Sequential RF magnetron sputtering followed by rapid thermal annealing",
+    "data_features": "specimen label: PN@LFS; materials: PN@LFS cathode, Li-metal anode, 1 M LiPF6 in EC/DEC (1:1 v/v) electrolyte; processing: sequential LFSB/LFSP sputtering and rapid thermal annealing; cell configuration: CR2032 Li-metal half-cell; test method: galvanostatic charge-discharge; test conditions: 0.1 C, 1.5–5.0 V; test object: PN@LFS cathode in the assembled half-cell, initial cycle.",
+    "source_quote": [
+      "Finally, the PN junction Li2FeSiO4 double-layer thin-film material (denoted as PN@LFS) is formed by rapid annealing in an Ar atmosphere at 850 °C for 300 s.",
+      "CR2032 button cells are encapsulated with PN@LFS thin film as cathode, high-purity lithium sheet as anode, and 1 M LiPF6 dissolved in ethylene carbonate-diethyl carbonate binary solvent system (EC/DEC = 1:1, v/v) acting as electrolyte to evaluate the electrochemical performance of the thin-film samples.",
+      "Fig. 6b-e compares the charge–discharge performance of the LFS, LFSB, LFSP, and PN@LFS thin films under 0.1C-rate conditions."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "def-FeMn/CNF",
+        "role": "cathode_material",
+        "state": "HCl-etched carbon nanofiber material subsequently annealed at 900 °C in mixed nitrogen/ammonia; defect-engineered cathode state"
+      },
+      {
+        "name": "Zn foil",
+        "role": "anode_material",
+        "state": "Foil"
+      },
+      {
+        "name": "Aqueous alkaline solution",
+        "role": "electrolyte",
+        "state": "Aqueous alkaline electrolyte"
+      }
+    ],
+    "processing_method": "Electrospinning, air stabilization, nitrogen carbonization, acid etching and nitrogen/ammonia annealing",
+    "data_features": "specimen label: def-FeMn/CNF; materials: def-FeMn/CNF cathode, Zn-foil anode, aqueous alkaline electrolyte; processing: electrospinning, stabilization, carbonization, acid etching and N2/NH3 annealing; cell configuration: aqueous rechargeable Zn-air battery; test method: galvanostatic discharge; test conditions: 10 mA cm−2; test object: assembled def-FeMn/CNF-based aqueous Zn-air battery; capacity normalization basis: zinc mass.",
+    "source_quote": [
+      "The electrospinning film is initially stabilized at 230 °C in air, which follows calcination at 800 °C in the nitrogen atmosphere.",
+      "Finally, the intermediate product underwent further annealing at 900 °C under the mixed atmosphere of nitrogen and ammonia (step IV).",
+      "The Zn foil and aqueous alkaline solution are used as anode and electrolyte, respectively.",
+      "Moreover, the def-FeMn/CNF-based ZAB shows a high specific capacity of 805 mAh gZn −1 at the current density of 10 mA cm−2 (Fig. 7d), which exceeds that of Pt/C + RuO2-based ZAB (695 mAh gZn −1)."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "S@ZDC–900",
+        "role": "cathode_material",
+        "state": "Sulfur composite with non-acid-leached ZDC–900 host"
+      },
+      {
+        "name": "Cu foil",
+        "role": "anode_material",
+        "state": "Foil"
+      },
+      {
+        "name": "0.5 M CuSO4 aqueous solution",
+        "role": "electrolyte",
+        "state": "Aqueous solution (0.5 M)"
+      },
+      {
+        "name": "Glass fiber membrane",
+        "role": "separator_or_interlayer",
+        "state": "Membrane"
+      }
+    ],
+    "processing_method": "Sulfur melt infusion, slurry mixing, coating, vacuum drying and disk punching",
+    "data_features": "specimen label: S@ZDC–900; materials: S@ZDC–900 cathode, Cu-foil counter electrode, glass-fiber separator, 0.5 M CuSO4 aqueous electrolyte; processing: non-acid-leached ZDC–900 route, sulfur melt infusion, electrode coating and drying; cell configuration: CR2032 Cu–S two-electrode cell, 160 μL electrolyte; test method: galvanostatic charge-discharge cycling; test conditions: 0.5 A g−1, 25 °C, 0.01–0.36 V vs. Cu/Cu2+; test object: S@ZDC–900 cathode in the Cu–S evaluation cell, after 200 cycles; capacity normalization basis: sulfur mass.",
+    "source_quote": [
+      "Sulfur powder and ZDC–T were ground together in a 7:3 mass ratio, and the mixture was heated to 155 °C for 12 h in a tube furnace under an argon atmosphere to form the S@ZDC–T composite.",
+      "The electrochemical performance of the S@ZDC–T cathodes was evaluated using CR2032 coin cells at room temperature (25 °C), and all specific capacities were calculated based on the sulfur mass in the cathode.",
+      "After 200 cycles, S@ZDC–900 maintains a high reversible capacity of 2012 mAh g−1, outperforming S@ZDC–800 (1802 mAh g−1) and S@ZDC–1000 (1765 mAh g−1) (Fig. 2a)."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "FMP",
+        "role": "cathode_material",
+        "state": "FeP4/MnP4 heterojunction nano-dices"
+      },
+      {
+        "name": "Al",
+        "role": "anode_material",
+        "state": "Aluminum anode for aluminum battery"
+      },
+      {
+        "name": "AlCl3/[EMIm]Cl",
+        "role": "electrolyte",
+        "state": "1.3:1 molar ratio of AlCl3 to [EMIm]Cl"
+      }
+    ],
+    "processing_method": "Pouch cell assembly, cathode slurry (active material:acetylene black:PVDF = 7:2:1) coating on Mo foil",
+    "data_features": "specimen label: FMP; materials: FMP cathode, Al anode, AlCl3/[EMIm]Cl electrolyte; processing: pouch cell assembly, cathode slurry coated on Mo foil; test method: galvanostatic charge-discharge; test conditions: 0.3 A/g, 0.1-2.3 V; test object: FMP cathode in the assembled pouch cell, initial stage of the cycling test.",
+    "source_quote": [
+      "As illustrated in Fig. 4e, the cycling performance of the two electrodes was evaluated at 0.3 A/g.",
+      "By comparison, the FMP electrode shows a lower initial capacity of 255 mAh/g and suffers a pronounced capacity decay to 148 mAh/g after 200 cycles."
+    ]
+  },
+  {
+    "materials": [
+      {
+        "name": "FMP",
+        "role": "cathode_material",
+        "state": "FeP4/MnP4 heterojunction nano-dices"
+      },
+      {
+        "name": "Al",
+        "role": "anode_material",
+        "state": "Aluminum anode for aluminum battery"
+      },
+      {
+        "name": "AlCl3/[EMIm]Cl",
+        "role": "electrolyte",
+        "state": "1.3:1 molar ratio of AlCl3 to [EMIm]Cl"
+      }
+    ],
+    "processing_method": "Pouch cell assembly, cathode slurry (active material:acetylene black:PVDF = 7:2:1) coating on Mo foil",
+    "data_features": "specimen label: FMP; materials: FMP cathode, Al anode, AlCl3/[EMIm]Cl electrolyte; processing: pouch cell assembly, cathode slurry coated on Mo foil; test method: galvanostatic charge-discharge; test conditions: 0.3 A/g, 0.1-2.3 V; test object: FMP cathode in the assembled pouch cell, after 200 cycles.",
+    "source_quote": [
+      "As illustrated in Fig. 4e, the cycling performance of the two electrodes was evaluated at 0.3 A/g.",
+      "By comparison, the FMP electrode shows a lower initial capacity of 255 mAh/g and suffers a pronounced capacity decay to 148 mAh/g after 200 cycles."
+    ]
+  }
+]

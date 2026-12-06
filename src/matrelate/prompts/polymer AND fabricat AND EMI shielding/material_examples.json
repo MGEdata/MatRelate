@@ -1,0 +1,348 @@
+[
+  {
+    "material_name": "Fe3O4",
+    "material_type": "magnetic_or_dielectric_filler",
+    "material_state": "As-received nanoparticles (200 nm)",
+    "material_classes": [
+      "inorganic_compound"
+    ],
+    "material_size": "200 nm",
+    "saturation_magnetization_name": "Saturation magnetization of pure Fe3O4 nanoparticles",
+    "saturation_magnetization_value": "83.2",
+    "saturation_magnetization_unit": "emu/g"
+  },
+  {
+    "material_name": "Ga-In liquid metal",
+    "material_type": "conductive_loss_filler",
+    "material_state": "Microspheres dispersed in DMF after ultrasonication",
+    "material_classes": [
+      "alloy"
+    ],
+    "constituents": [
+      {
+        "name": "gallium",
+        "role": "alloy_component"
+      },
+      {
+        "name": "indium",
+        "role": "alloy_component"
+      }
+    ],
+    "composition_ratios": [
+      {
+        "components": [
+          "gallium",
+          "indium"
+        ],
+        "reported": "3:1",
+        "basis": "mass"
+      }
+    ],
+    "processing_method": "Ga/In blending and ultrasonic dispersion",
+    "processing_params": [
+      {
+        "Alloy preparation": {
+          "materials": [
+            {
+              "name": "Ga"
+            },
+            {
+              "name": "In"
+            }
+          ],
+          "Ga:In mass ratio": "3:1"
+        }
+      },
+      {
+        "Microsphere dispersion": {
+          "materials": [
+            {
+              "name": "Ga-In liquid metal",
+              "role": "conductive_loss_filler",
+              "state": "Prepared alloy; Ga:In mass ratio 3:1"
+            },
+            {
+              "name": "DMF",
+              "state": "Dispersion medium"
+            },
+            {
+              "name": "Ga-In liquid metal",
+              "state": "Output: microspheres after ultrasonic dispersion",
+              "role": "conductive_loss_filler",
+              "specification": "1–10 µm"
+            }
+          ],
+          "solvent": "DMF",
+          "LM:DMF mass ratio": "1:5",
+          "ultrasonication": "30 W for 5 min"
+        }
+      }
+    ],
+    "material_size": "LM microsphere diameter 1–10 μm"
+  },
+  {
+    "material_name": "MWCNT",
+    "material_type": "conductive_loss_filler",
+    "material_state": "Nanotubes, 5–15 nm diameter and 30–50 µm length",
+    "material_classes": [
+      "carbon_material"
+    ],
+    "material_size": "Diameter 5–15 nm; length 30–50 μm"
+  },
+  {
+    "material_name": "ZD/BZIF/A@MX",
+    "material_type": "magnetic_or_dielectric_filler",
+    "material_state": "Preformed zinc/dopamine-functionalized BZIF/APTES-functionalized V2C MXene hybrid; washed and dried at 86 °C",
+    "material_classes": [
+      "composite"
+    ],
+    "structure_description": "APTES-functionalized V2C nanosheets bearing bimetallic ZIF and zinc-dopamine modification; multifunctional hybrid retained as one entity.",
+    "constituents": [
+      {
+        "name": "V2C MXene",
+        "role": "conductive_phase"
+      },
+      {
+        "name": "BZIF",
+        "role": "framework"
+      },
+      {
+        "name": "APTES-derived surface functionality",
+        "role": "surface_modifier"
+      },
+      {
+        "name": "zinc-dopamine complexes",
+        "role": "surface_modifier"
+      }
+    ],
+    "processing_method": "MXene preparation, APTES functionalization, BZIF growth and zinc-dopamine modification",
+    "processing_params": [
+      {
+        "V2C preparation": {
+          "materials": [
+            {
+              "name": "V2AlC",
+              "state": "MAX precursor"
+            },
+            {
+              "name": "HCl",
+              "state": "Concentrated etchant"
+            },
+            {
+              "name": "LiF",
+              "state": "Etchant component"
+            }
+          ],
+          "precursor": "V2AlC, 0.5 g",
+          "etchant": "20 mL concentrated HCl and 0.55 g LiF",
+          "reaction": "38 °C for 72 h at 500 rpm",
+          "delamination": "10 min probe ultrasonication under nitrogen with one-minute on/off cycles",
+          "drying": "70 °C under vacuum for 4 h"
+        }
+      },
+      {
+        "APTES functionalization": {
+          "materials": [
+            {
+              "name": "V2C",
+              "state": "Prepared MXene before functionalization"
+            },
+            {
+              "name": "APTES",
+              "state": "Functionalization reagent"
+            },
+            {
+              "name": "ethanol/water",
+              "state": "20:1 v/v medium"
+            }
+          ],
+          "V2C": "1.0 g",
+          "medium": "60 mL ethanol/water, 20:1 v/v",
+          "APTES": "1.0 mL",
+          "stirring": "25 °C for 24 h",
+          "thermal treatment": "85 °C for 1 h"
+        }
+      },
+      {
+        "BZIF growth on A@MX": {
+          "materials": [
+            {
+              "name": "A@MX",
+              "state": "APTES-functionalized V2C"
+            },
+            {
+              "name": "cobalt acetate tetrahydrate"
+            },
+            {
+              "name": "zinc acetate dihydrate"
+            },
+            {
+              "name": "benzimidazole",
+              "state": "Ligand"
+            }
+          ],
+          "A@MX": "1.0 g",
+          "metal precursors": "0.125 g cobalt acetate tetrahydrate and 0.12 g zinc acetate dihydrate",
+          "ligand": "0.25 g benzimidazole",
+          "mixing": "Ambient temperature for 24 h",
+          "hydrothermal treatment": "140 °C for 6 h",
+          "washing": "Methanol four times",
+          "drying": "85 °C"
+        }
+      },
+      {
+        "Zinc-dopamine modification": {
+          "materials": [
+            {
+              "name": "BZIF/A@MX",
+              "state": "After BZIF growth"
+            },
+            {
+              "name": "zinc nitrate hexahydrate"
+            },
+            {
+              "name": "dopamine hydrochloride"
+            },
+            {
+              "name": "deionized water",
+              "state": "Reaction medium"
+            }
+          ],
+          "BZIF/A@MX": "0.1 g in 50 mL DI water",
+          "modifier solution": "Source reports 0.6 g zinc nitrate hexahydrate and dopamine hydrochloride at 1:1 mass ratio in 50 mL water; allocation of 0.6 g is not resolved",
+          "pH": "approximately 7",
+          "mixing": "Room temperature under vacuum for 1 h",
+          "washing": "DI water/methanol four times",
+          "drying": "86 °C"
+        }
+      }
+    ]
+  },
+  {
+    "material_name": "TLCP microfibers",
+    "material_type": "polymer_matrix",
+    "material_state": "6-aminohexanoic-acid-treated microfibers in the cold-pressed MXene-TLCP membrane",
+    "material_classes": [
+      "polymer"
+    ],
+    "processing_method": "Mechanical crushing, coupling-agent treatment and membrane assembly",
+    "processing_params": [
+      {
+        "Microfiber preparation": {
+          "materials": [
+            {
+              "name": "TLCP fibers",
+              "role": "polymer_matrix",
+              "state": "Cut fibers before crushing",
+              "specification": "average diameter approximately 39 µm"
+            },
+            {
+              "name": "deionized water",
+              "state": "Crushing medium"
+            },
+            {
+              "name": "TLCP fibers",
+              "state": "Output: microfibers after crushing",
+              "role": "polymer_matrix",
+              "specification": "diameter 0.3–3.0 µm"
+            }
+          ],
+          "input": "Cut TLCP fibers",
+          "medium": "Deionized water",
+          "equipment": "Liquid-phase emulsification crusher",
+          "duration": "60 min"
+        }
+      },
+      {
+        "Dispersion and coupling": {
+          "materials": [
+            {
+              "name": "TLCP microfibers",
+              "role": "polymer_matrix",
+              "state": "After crushing",
+              "specification": "diameter 0.3–3.0 µm"
+            },
+            {
+              "name": "6-aminohexanoic acid",
+              "role": "interfacial_or_structural_modifier",
+              "state": "20 mg/mL coupling formulation"
+            },
+            {
+              "name": "acetic acid",
+              "state": "Dispersion medium"
+            },
+            {
+              "name": "MXene",
+              "role": "conductive_loss_filler",
+              "state": "Size-adjusted nanosheets; added after initial 12 h stirring",
+              "specification": "lateral dimensions approximately 0.5–2 μm"
+            }
+          ],
+          "TLCP microfibers": "100 mg",
+          "acetic acid": "20 mL",
+          "6-aminohexanoic acid solution": "2.5 mL of 20 mg/mL",
+          "initial stirring": "12 h",
+          "MXene addition": "Dropwise; 50 wt% branch",
+          "subsequent stirring": "12 h"
+        }
+      },
+      {
+        "Filtration and pressing": {
+          "materials": [
+            {
+              "name": "TLCP/MXene dispersion",
+              "state": "After coupling and mixing; 50 wt% MXene branch"
+            },
+            {
+              "name": "TLCP/MXene membrane",
+              "state": "Output: filtered, dried and cold-pressed membrane; 50 wt% MXene branch",
+              "specification": "thickness approximately 0.150 mm"
+            }
+          ],
+          "method": "Vacuum filtration and drying",
+          "temperature": "25 °C",
+          "pressure": "10 MPa",
+          "duration": "5 min",
+          "thickness": "approximately 0.150 mm"
+        }
+      }
+    ],
+    "material_size": "Microfiber diameter 0.3–3.0 μm"
+  },
+  {
+    "material_name": "6-aminohexanoic acid",
+    "material_type": "interfacial_or_structural_modifier",
+    "material_state": "Coupling treatment applied from 2.5 mL of 20 mg/mL formulation to 100 mg TLCP microfibers",
+    "material_classes": [
+      "organic_compound"
+    ],
+    "processing_method": "Coupling-agent application to TLCP microfibers",
+    "processing_params": [
+      {
+        "Coupling treatment": {
+          "materials": [
+            {
+              "name": "TLCP microfibers",
+              "role": "polymer_matrix",
+              "state": "After crushing",
+              "specification": "diameter 0.3–3.0 µm"
+            },
+            {
+              "name": "6-aminohexanoic acid",
+              "role": "interfacial_or_structural_modifier",
+              "state": "20 mg/mL coupling formulation"
+            },
+            {
+              "name": "acetic acid",
+              "state": "Treatment medium"
+            }
+          ],
+          "formulation": "2.5 mL of 20 mg/mL 6-aminohexanoic acid",
+          "TLCP microfibers": "100 mg",
+          "medium": "20 mL acetic acid",
+          "stirring": "12 h before MXene addition"
+        }
+      }
+    ]
+  }
+]

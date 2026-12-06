@@ -1,0 +1,391 @@
+{
+  "scope": "Representative output-only few-shot examples, not exhaustive extraction or a gold-standard benchmark. Each paper contributes one skeleton, one paired device-performance example and one selected material-entity example. JSON indices are zero-based. Only supplied XML text is used; figure pixels, linked supporting files and cited papers were not accessed.",
+  "papers": [
+    {
+      "id": "173913",
+      "doi": "10.1016/j.cej.2026.173913",
+      "file": "10.1016_j.cej.2026.173913.xml",
+      "title": "Phase-controlled crystallization strategy for stable α-phase perovskite solar cells prepared in air",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/perovskite AND fabricat AND solar cell/10.1016_j.cej.2026.173913.xml"
+    },
+    {
+      "id": "174061",
+      "doi": "10.1016/j.cej.2026.174061",
+      "file": "10.1016_j.cej.2026.174061.xml",
+      "title": "Highly effective multifunctional modifiers for all inorganic HTL-free carbon-based CsPbBr₃ perovskite solar cells",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/perovskite AND fabricat AND solar cell/10.1016_j.cej.2026.174061.xml"
+    },
+    {
+      "id": "175374",
+      "doi": "10.1016/j.cej.2026.175374",
+      "file": "10.1016_j.cej.2026.175374.xml",
+      "title": "Tailoring perovskite colloids with RbPb2Br5 crystals for high-efficiency and stable solar cells",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/perovskite AND fabricat AND solar cell/10.1016_j.cej.2026.175374.xml"
+    },
+    {
+      "id": "175873",
+      "doi": "10.1016/j.cej.2026.175873",
+      "file": "10.1016_j.cej.2026.175873.xml",
+      "title": "High-rate fabrication of efficient perovskite solar cells via vapor transport deposition and PbI2 microstructure engineering",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/perovskite AND fabricat AND solar cell/10.1016_j.cej.2026.175873.xml"
+    },
+    {
+      "id": "175960",
+      "doi": "10.1016/j.cej.2026.175960",
+      "file": "10.1016_j.cej.2026.175960.xml",
+      "title": "Evaporated molecular bilayers strengthen interface reliability of perovskite solar cells",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/perovskite AND fabricat AND solar cell/10.1016_j.cej.2026.175960.xml"
+    },
+    {
+      "id": "176242",
+      "doi": "10.1016/j.cej.2026.176242",
+      "file": "10.1016_j.cej.2026.176242.xml",
+      "title": "Multifunctional interface engineering enables high efficiency of semi-transparent CsPbBr3 solar cells",
+      "path": "D:/investigation/论文下载代码/Elsevier_articles_archive/perovskite AND fabricat AND solar cell/10.1016_j.cej.2026.176242.xml"
+    }
+  ],
+  "examples": [
+    {
+      "file": "skeleton_examples.json",
+      "index": 0,
+      "paper": "173913",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0105"
+      ],
+      "paired_sample_index": 0,
+      "selected_material_example_indices": [
+        0
+      ]
+    },
+    {
+      "file": "material_examples.json",
+      "index": 0,
+      "paper": "173913",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0105"
+      ]
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 0,
+      "paper": "173913",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0105"
+      ],
+      "performance_paragraph_id": "p0105"
+    },
+    {
+      "file": "skeleton_examples.json",
+      "index": 1,
+      "paper": "174061",
+      "source_paragraph_ids": [
+        "p0035",
+        "p0040",
+        "p0050",
+        "p0055"
+      ],
+      "paired_sample_index": 1,
+      "selected_material_example_indices": [
+        1
+      ]
+    },
+    {
+      "file": "material_examples.json",
+      "index": 1,
+      "paper": "174061",
+      "source_paragraph_ids": [
+        "p0035",
+        "p0040",
+        "p0050"
+      ]
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 1,
+      "paper": "174061",
+      "source_paragraph_ids": [
+        "p0035",
+        "p0040",
+        "p0050",
+        "p0055"
+      ],
+      "performance_paragraph_id": "p0050"
+    },
+    {
+      "file": "skeleton_examples.json",
+      "index": 2,
+      "paper": "175374",
+      "source_paragraph_ids": [
+        "p0035",
+        "p0040",
+        "p0055",
+        "p0080"
+      ],
+      "paired_sample_index": 2,
+      "selected_material_example_indices": [
+        2
+      ]
+    },
+    {
+      "file": "material_examples.json",
+      "index": 2,
+      "paper": "175374",
+      "source_paragraph_ids": [
+        "p0035",
+        "p0040"
+      ]
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 2,
+      "paper": "175374",
+      "source_paragraph_ids": [
+        "p0035",
+        "p0040",
+        "p0055",
+        "p0080"
+      ],
+      "performance_paragraph_id": "p0080"
+    },
+    {
+      "file": "skeleton_examples.json",
+      "index": 3,
+      "paper": "175873",
+      "source_paragraph_ids": [
+        "p0080",
+        "p0095",
+        "p0115",
+        "p0120"
+      ],
+      "paired_sample_index": 3,
+      "selected_material_example_indices": [
+        3
+      ]
+    },
+    {
+      "file": "material_examples.json",
+      "index": 3,
+      "paper": "175873",
+      "source_paragraph_ids": [
+        "p0115"
+      ]
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 3,
+      "paper": "175873",
+      "source_paragraph_ids": [
+        "p0080",
+        "p0095",
+        "p0115",
+        "p0120"
+      ],
+      "performance_paragraph_id": "p0095"
+    },
+    {
+      "file": "skeleton_examples.json",
+      "index": 4,
+      "paper": "175960",
+      "source_paragraph_ids": [
+        "p0045",
+        "p0060",
+        "p0100"
+      ],
+      "paired_sample_index": 4,
+      "selected_material_example_indices": [
+        4
+      ]
+    },
+    {
+      "file": "material_examples.json",
+      "index": 4,
+      "paper": "175960",
+      "source_paragraph_ids": [
+        "p0045",
+        "p0060"
+      ]
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 4,
+      "paper": "175960",
+      "source_paragraph_ids": [
+        "p0045",
+        "p0060",
+        "p0100"
+      ],
+      "performance_paragraph_id": "p0100"
+    },
+    {
+      "file": "skeleton_examples.json",
+      "index": 5,
+      "paper": "176242",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0045",
+        "p0050",
+        "p0110",
+        "p0115"
+      ],
+      "paired_sample_index": 5,
+      "selected_material_example_indices": [
+        5
+      ]
+    },
+    {
+      "file": "material_examples.json",
+      "index": 5,
+      "paper": "176242",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0045"
+      ]
+    },
+    {
+      "file": "sample_examples.json",
+      "index": 5,
+      "paper": "176242",
+      "source_paragraph_ids": [
+        "p0040",
+        "p0045",
+        "p0050",
+        "p0110",
+        "p0115"
+      ],
+      "performance_paragraph_id": "p0110"
+    }
+  ],
+  "component_role_migration_notes": {
+    "material_boundary": "Absorbers formed in situ during device fabrication are represented as device components, not claimed to be purchased inputs. Their on-substrate formation remains in sample processing_params. No unavailable independent upstream synthesis is invented.",
+    "original_material_evidence_notes": [
+      {
+        "material": "2-chloro-N-(5-methyl-1,3,4-thiadiazol-2-yl)acetamide (CMTA)",
+        "notes": "Input additive incorporated into the perovskite precursor. The 2 mg/ml dosage is a device-processing parameter, not an intrinsic material state. The supplied main text does not report a synthesis route, supplier or purity; final-film grain size and device PCE are not assigned to CMTA."
+      },
+      {
+        "material": "polyvinyl acetate (PVAC)",
+        "notes": "Surface/interface passivator for CsPbBr3/carbon, not a binder. The 0.6 mg mL−1 treatment concentration belongs to device processing. Molecular weight, solvent, supplier and upstream synthesis are not specified in the supplied main text."
+      },
+      {
+        "material": "RbPb2Br5",
+        "notes": "Pre-synthesized layered Ruddlesden–Popper crystalline additive (CP), not the monomeric powder mixture RbBr + 2PbBr2 (MP). Crystal synthesis is referenced to Fig. S3; its recipe is absent from the supplied XML. The 1.15 μm final perovskite grain size and 1470 nm precursor-colloid size are not the size of this input crystalline powder."
+      },
+      {
+        "material": "FAI/FABr",
+        "notes": "Upstream solution preparation only; downstream spray coating and annealing belong to the specimen. The source reports 0.12 M for the FAI/FABr solution; do not assign 0.12 M separately to each salt or convert feed ratios into a final absorber composition."
+      },
+      {
+        "material": "copper phthalocyanine (CuPc)",
+        "notes": "Input to the second evaporated, dopant-free hole-transport layer. The 25 nm thickness describes the deposited film, not the starting material size. The 10 nm Spiro-OMeTAD interlayer is a different material and deposition step; neither its thickness nor its properties belong to CuPc."
+      },
+      {
+        "material": "potassium bromodifluoroacetate (KBDFA)",
+        "notes": "Purchased interface modifier. No synthesis recipe is supplied. The 5 mg/mL formulation and spray/annealing parameters belong to device processing; the treatment solvent is not specified in the supplied experimental paragraph."
+      }
+    ],
+    "sample_evidence_notes": [
+      {
+        "test_target": "Champion CMTA-treated rigid perovskite solar cell",
+        "notes": "Do not assign the 0.99 cm2 large-area device area, flexible-device values, or the 300 s MPP-test conditions to this J–V result. Detailed fabrication settings are unavailable in the provided main text.",
+        "result_basis": "Champion device, not the mean of 20 devices or stabilized MPP efficiency",
+        "testing_conditions": "Champion J–V result; scan direction, illumination settings and active area are not specified in the supplied main-text passage"
+      },
+      {
+        "test_target": "Champion PVAC-modified HTL-free carbon-based CsPbBr3 solar cell",
+        "notes": "FF is retained as the source fraction 0.85, not 0.85%. IPCE-integrated current 7.70 mA cm−2 is a different measurement. CTAB concentration is inconsistent between p0040 (10 mg mL−1) and p0050 (1.0 mg mL−1); this PVAC example does not resolve or inherit that conflict.",
+        "result_basis": "Champion PVAC device, not the distribution of ten devices or an IPCE-derived current",
+        "testing_conditions": "PVAC concentration 0.6 mg mL−1; champion J–V measurement; scan direction, illuminated area and illumination intensity not specified in the supplied passage"
+      },
+      {
+        "test_target": "Champion CP-based inverted perovskite solar cell",
+        "notes": "Do not substitute EQE-integrated JSC (24.59 mA cm−2), MP-device metrics or 800 h MPP-retention measurements. Crystal synthesis is referenced to Fig. S3; its recipe is unavailable in the provided XML.",
+        "result_basis": "Champion CP device; CP is crystalline RbPb2Br5, not the RbBr + 2PbBr2 monomeric powder MP",
+        "testing_conditions": "Champion CP device; J–V scan direction, active area and illumination settings are not specified in the supplied result passage"
+      },
+      {
+        "test_target": "Champion low-porosity PbI2-template-derived n-i-p perovskite solar cell",
+        "notes": "Retain the reported FF fraction 0.712. The 13.55% stabilized PCE and 18.06 mA/cm2 EQE-integrated current are different measurements. Do not substitute the FTO/SnO2/Perovskite/C60/BCP/Ag electron-only SCLC architecture. Exact perovskite stoichiometry is not inferred from precursor feed ratios.",
+        "result_basis": "Champion low-porosity device, not stabilized output or mean of 20 devices",
+        "testing_conditions": "Reverse scan; AM 1.5 G; 100 mW/cm2; 0.148 cm2 mask aperture"
+      },
+      {
+        "test_target": "Champion TE-S/C solar cell with evaporated Spiro-OMeTAD/CuPc bilayer HTL",
+        "notes": "The same paragraph separately reports average TE-S/C values of 18.43%, 1.08 V, 22.36 mA/cm2 and 76.4%; none replaces the champion values. Do not import dopants from spin-coated SP-S or infer perovskite composition from degradation products.",
+        "result_basis": "Champion TE-S/C device; not TE-C, TE-S, SP-S or the TE-S/C population average",
+        "testing_conditions": "Champion TE-S/C J–V measurement; scan direction, illumination settings and active area not specified in the supplied main-text passage"
+      },
+      {
+        "test_target": "Champion KBDFA-modified small-area semi-transparent CsPbBr3 solar cell",
+        "notes": "Do not combine module values (3.92%, 11.04 V, 0.83 mA cm−2, 42.9%) with this cell. Stabilized PCE 7.64%, EQE-integrated current 6.87 mA cm−2 and AVT 52.63% belong to separate measurements. AM 1.5 G is not added where the supplied characterization paragraph only specifies intensity.",
+        "result_basis": "Champion small-area device; not the 64 cm2 module, stabilized output or EQE measurement",
+        "testing_conditions": "100 mW/cm2, calibrated with a standard silicon solar cell; 0.09 cm2 aperture mask; J–V scan direction not specified in the supplied passage"
+      }
+    ],
+    "original_material_records": [
+      {
+        "material_name": "2-chloro-N-(5-methyl-1,3,4-thiadiazol-2-yl)acetamide (CMTA)",
+        "material_type": "modifier",
+        "material_state": "",
+        "processing_method": null,
+        "processing_params": [],
+        "data_notes": "Input additive incorporated into the perovskite precursor. The 2 mg/ml dosage is a device-processing parameter, not an intrinsic material state. The supplied main text does not report a synthesis route, supplier or purity; final-film grain size and device PCE are not assigned to CMTA."
+      },
+      {
+        "material_name": "polyvinyl acetate (PVAC)",
+        "material_type": "modifier",
+        "material_state": "",
+        "processing_method": null,
+        "processing_params": [],
+        "data_notes": "Surface/interface passivator for CsPbBr3/carbon, not a binder. The 0.6 mg mL−1 treatment concentration belongs to device processing. Molecular weight, solvent, supplier and upstream synthesis are not specified in the supplied main text."
+      },
+      {
+        "material_name": "RbPb2Br5",
+        "material_type": "modifier",
+        "material_state": "Crystalline powder",
+        "chemical_formula": "RbPb2Br5",
+        "processing_method": null,
+        "processing_params": [],
+        "data_notes": "Pre-synthesized layered Ruddlesden–Popper crystalline additive (CP), not the monomeric powder mixture RbBr + 2PbBr2 (MP). Crystal synthesis is referenced to Fig. S3; its recipe is absent from the supplied XML. The 1.15 μm final perovskite grain size and 1470 nm precursor-colloid size are not the size of this input crystalline powder."
+      },
+      {
+        "material_name": "FAI/FABr",
+        "material_type": "precursor",
+        "material_state": "Solution in IPA",
+        "processing_method": "Solution preparation",
+        "processing_params": [
+          {
+            "FAI/FABr solution preparation": {
+              "solutes": "Formamidinium iodide (FAI) and formamidinium bromide (FABr)",
+              "molar ratio": "FAI:FABr = 1:1",
+              "reported solution concentration": "0.12 M",
+              "solvent": "Isopropanol (IPA)"
+            }
+          }
+        ],
+        "data_notes": "Upstream solution preparation only; downstream spray coating and annealing belong to the specimen. The source reports 0.12 M for the FAI/FABr solution; do not assign 0.12 M separately to each salt or convert feed ratios into a final absorber composition."
+      },
+      {
+        "material_name": "copper phthalocyanine (CuPc)",
+        "material_type": "transport_material",
+        "material_state": "",
+        "processing_method": null,
+        "processing_params": [],
+        "data_notes": "Input to the second evaporated, dopant-free hole-transport layer. The 25 nm thickness describes the deposited film, not the starting material size. The 10 nm Spiro-OMeTAD interlayer is a different material and deposition step; neither its thickness nor its properties belong to CuPc."
+      },
+      {
+        "material_name": "potassium bromodifluoroacetate (KBDFA)",
+        "material_type": "modifier",
+        "material_state": "",
+        "chemical_formula": "CF2BrCOOK",
+        "supplier": "Alfa Aesar",
+        "purity": "95%",
+        "processing_method": null,
+        "processing_params": [],
+        "data_notes": "Purchased interface modifier. No synthesis recipe is supplied. The 5 mg/mL formulation and spray/annealing parameters belong to device processing; the treatment solvent is not specified in the supplied experimental paragraph."
+      }
+    ]
+  }
+}
